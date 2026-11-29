@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Nov 28, 09:35 PM ET
+
+- **PayPal**: [Mobile Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
+- **PayPal**: [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
+
 ## Nov 27, 10:05 PM ET
 
 - **Draper**: [Simulation Engineer Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) - Cambridge, MA _(Simplify)_
@@ -1495,8 +1500,3 @@
 ## Oct 29, 05:35 AM ET
 
 - **Capital de Recherche Tower**: [Software Developer Intern](https://www.tower-research.ca/postes-vacants/?gh_jid=8212194) - Montreal, QC, Canada _(Simplify)_
-
-## Oct 29, 05:05 AM ET
-
-- **West Monroe**: [Software Engineering Consultant Intern - AI Concentration](https://westmonroe.com/careers/job-details-students?gh_jid=6181199004) - NYC _(Simplify)_
-- **Qualcomm**: [Design Automation & Quality Assurance Engineer Intern](https://qualcomm.eightfold.ai/careers/job/446721349404) - Toronto, ON, Canada _(Simplify)_
