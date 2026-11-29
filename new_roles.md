@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Nov 28, 10:35 PM ET
+
+- **TTM Technologies**: [Software Engineer Intern](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253) - Syracuse, NY _(Simplify)_
+- **TTM Technologies**: [Software Engineer Intern](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948) - Farmingdale, NY _(Simplify)_
+
 ## Nov 28, 09:35 PM ET
 
 - **PayPal**: [Mobile Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
@@ -1495,8 +1500,3 @@
 
 ## Oct 29, 06:35 AM ET
 
-- **KLA**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineer-Intern_2642721) - Milpitas, CA _(Simplify)_
-
-## Oct 29, 05:35 AM ET
-
-- **Capital de Recherche Tower**: [Software Developer Intern](https://www.tower-research.ca/postes-vacants/?gh_jid=8212194) - Montreal, QC, Canada _(Simplify)_
