@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Nov 29, 09:35 PM ET
+
+- **Micron Technology**: [Product Development AI Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) - Boise, ID _(Simplify)_
+
 ## Nov 28, 10:35 PM ET
 
 - **TTM Technologies**: [Software Engineer Intern](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253) - Syracuse, NY _(Simplify)_
@@ -1495,8 +1499,4 @@
 - **Adobe**: [Technical Support Consultant Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785) - San Jose, CA _(Simplify)_
 
 ## Oct 29, 08:35 AM ET
-
-- **KLA Corporation**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1) - Milpitas, CA _(Simplify)_
-
-## Oct 29, 06:35 AM ET
 
