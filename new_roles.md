@@ -1,5 +1,26 @@
 # New internships, newest first
 
+## Nov 30, 06:35 PM ET
+
+- **Honeywell**: [Software Engineer Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336) - Des Moines, IA _(Simplify)_
+- **BCM One**: [AI Automation Intern](https://bcmone.bamboohr.com/careers/628/) - Grand Rapids, MI / Alpharetta, GA / Blue Bell, PA / Herndon, VA _(Simplify)_
+- **Qualcomm**: [Embedded Software Engineering Intern - Interim Engineering Intern - Systems](https://qualcomm.eightfold.ai/careers/job/446722433802) - Markham, ON, Canada _(Simplify)_
+- **Paccar**: [Advanced Controls Automated Vehicle Diagnostics Intern 1](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors) - Mount Vernon, WA _(Simplify)_
+- **Ralliant**: [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) - Beaverton, OR _(Simplify)_
+- **Ralliant**: [Software Platform Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) - Beaverton, OR _(Simplify)_
+- **Amazon**: [Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) - San Jose, CA / San José Province, San José, Costa Rica _(Simplify)_
+- **Keysight Technologies**: [Signal Monitoring & Signal Intelligence Intern](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) - Santa Rosa, CA _(Simplify)_
+- **KPMG**: [AI Builder Intern/Co-op](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) - Montreal, QC, Canada / Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada _(Simplify)_
+- **Intuitive Surgical**: [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059) - Sunnyvale, CA _(Simplify)_
+- **CareSource**: [Software Engineer Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) - Remote in USA _(Simplify)_
+- **Mariner Finance**: [.NET Developer Intern](https://careers-marinerfinance.icims.com/jobs/2644/job?mobile=true&needsRedirect=false) - Nottingham, MD _(Simplify)_
+- **Dairyland Power Cooperative**: [Software Engineer Intern](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) - La Crosse, WI _(Simplify)_
+- **CIBC**: [Software Engineer Intern](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135-1) - Chicago, IL _(Simplify)_
+- **CIBC**: [Software Engineer Intern](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135) - Chicago, IL _(Simplify)_
+- **Nightwing Intelligence Solutions**: [Cyber Engineering Intern](https://nwis.wd12.myworkdayjobs.com/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293) - Greenville, SC _(Simplify)_
+- **Nightwing Intelligence Solutions**: [Cyber Engineer Intern](https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294) - Sterling, VA _(Simplify)_
+- **Barclays**: [Technology Analyst Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498) - Northampton, UK _(Simplify)_
+
 ## Nov 30, 12:45 PM ET
 
 - **IBM**: [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=145992) - New York, US _(careers page)_
@@ -1479,24 +1500,3 @@
 - **NVIDIA**: [AI Systems Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170) - Austin, TX _(Simplify)_
 - **NVIDIA**: [Compiler Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) - Redmond, WA _(Simplify)_
 - **Garda Capital Partners**: [Software Engineer Intern - C#](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) - Wayzata, MN _(Simplify)_
-
-## Oct 29, 06:35 PM ET
-
-- **Qualcomm**: [AI Software Systems Co-op Intern](https://qualcomm.eightfold.ai/careers/job/446721862430) - Toronto, ON, Canada _(Simplify)_
-- **Qualcomm**: [AI Software Engineering Co-op Intern](https://qualcomm.eightfold.ai/careers/job/446721862429) - Toronto, ON, Canada _(Simplify)_
-- **Golden Analytics**: [Software Engineer Intern](https://ats.rippling.com/golden/jobs/2ba326f7-9259-47df-9f54-bef4ce5c5fb5) - Bellevue, WA _(Simplify)_
-- **Interco**: [Software Development Intern - Software Development - React](https://jobs.smartrecruiters.com/Interco/744000158581114) - St. Louis, MO _(Simplify)_
-- **Centene**: [AI Engineer Intern](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Engineer-Intern--Undergraduate---Summer-2027-_1667739) - Missouri _(Simplify)_
-- **KLA**: [Software Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Intern_2642700-1) - Milpitas, CA _(Simplify)_
-- **Schweitzer Engineering Laboratories**: [Software Engineer Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Engineering-Intern_2026-23468) - Charlotte, NC _(Simplify)_
-- **Valeris**: [IT Intern](https://valeris.wd108.myworkdayjobs.com/Valeris/job/Remote-Kentucky/Intern--IT_JR971) - Kentucky _(Simplify)_
-- **General Motors**: [AI/ML Engineer Intern - Autonomous Vehicles](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439) - Seattle, WA / Sunnyvale, CA _(Simplify)_
-- **Danaher**: [Application Integration Developer Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/Intern---Application-Integration-Developer_R1316677) - Brea, CA _(Simplify)_
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--Summer-2027-_01885791) - Sterling, VA _(Simplify)_
-- **KLA Corporation**: [Software Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700) - Milpitas, CA _(Simplify)_
-- **Altera**: [Software Engineer Intern - Factory Apps](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer---Factory-Apps---Intern_R03384) - Toronto, ON, Canada _(Simplify)_
-- **Tyler Technologies**: [Software Development Intern](https://jobs.jobvite.com/tylertech/job/oQFRAfwG?nl=1&nl=1&fr=false) - Troy, MI / Overland Park, KS _(Simplify)_
-
-## Oct 29, 11:05 AM ET
-
-- **Two Six Technologies**: [Systems Software Engineer Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004) - Arlington County, Arlington, VA _(Simplify)_
