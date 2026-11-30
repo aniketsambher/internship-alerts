@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Nov 30, 03:05 AM ET
+
+- **Nucor**: [Software Engineer Intern](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors) - Rock Hill, SC _(Simplify)_
+
 ## Nov 30, 02:35 AM ET
 
 - **Trimble**: [Software Engineer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214) - Lake Oswego, OR _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Riverlane**: [Software Engineering Intern](https://www.riverlane.com/jobs?gh_jid=5000786101#vacancies) - Cambridge, UK _(Simplify)_
 - **Advanced Space**: [Software Engineer Intern](https://job-boards.greenhouse.io/advancedspace/jobs/4324855009) - Westminster, CO _(Simplify)_
 - **Quantiq**: [Software Developer Intern](https://job-boards.greenhouse.io/quantiq/jobs/4287936009) - Austin, TX _(Simplify)_
-
-## Oct 29, 09:35 AM ET
-
-- **Adobe**: [Technical Support Consultant Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172786) - San Jose, CA _(Simplify)_
