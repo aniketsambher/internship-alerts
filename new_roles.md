@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Nov 30, 02:35 AM ET
+
+- **Trimble**: [Software Engineer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214) - Lake Oswego, OR _(Simplify)_
+
 ## Nov 29, 09:35 PM ET
 
 - **Micron Technology**: [Product Development AI Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) - Boise, ID _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Oct 29, 09:35 AM ET
 
 - **Adobe**: [Technical Support Consultant Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172786) - San Jose, CA _(Simplify)_
-- **Adobe**: [Technical Support Consultant Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785) - San Jose, CA _(Simplify)_
-
-## Oct 29, 08:35 AM ET
-
