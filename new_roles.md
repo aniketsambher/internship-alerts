@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Nov 30, 11:05 AM ET
+
+- **RTX**: [Software Developer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) - Tewksbury, MA _(Simplify)_
+- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065) - Portsmouth, RI _(Simplify)_
+
 ## Nov 30, 10:35 AM ET
 
 - **Rochester Regional Health**: [Web Applications Co-op](https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333) - Rochester, NY / Remote in USA _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Burns Engineering**: [Software Engineer Intern](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) - Pittsburgh, PA _(Simplify)_
 - **Qube Research & Technologies**: [Technology Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8870423002) - Chicago, IL / NYC _(Simplify)_
 - **OneEthos**: [Research and Development Intern](https://job-boards.greenhouse.io/oneethos/jobs/4459193009) - Remote in USA _(Simplify)_
-- **Netcraft**: [Software Engineer Intern](https://job-boards.eu.greenhouse.io/netcraft/jobs/4975674101) - London, UK / Bath, UK / Manchester, UK _(Simplify)_
-
-## Oct 29, 10:35 AM ET
-
-- **JM Family**: [Software Engineer Intern](https://jmfamily.wd1.myworkdayjobs.com/jmfamily_external/job/Florida---Deerfield-Beach/Software-Engineer-Intern_JR105158) - Deerfield Beach, FL _(Simplify)_
