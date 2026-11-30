@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Nov 30, 12:45 PM ET
+
+- **IBM**: [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=145992) - New York, US _(careers page)_
+
 ## Nov 30, 11:05 AM ET
 
 - **RTX**: [Software Developer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) - Tewksbury, MA _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Oct 29, 11:05 AM ET
 
 - **Two Six Technologies**: [Systems Software Engineer Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004) - Arlington County, Arlington, VA _(Simplify)_
-- **OLIX**: [Software Engineer Intern](https://jobs.ashbyhq.com/olix/a2365ad7-3b5d-4f6e-a917-2586efc6a07e/application?embed=true) - London, UK _(Simplify)_
-- **Burns Engineering**: [Software Engineer Intern](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) - Pittsburgh, PA _(Simplify)_
-- **Qube Research & Technologies**: [Technology Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8870423002) - Chicago, IL / NYC _(Simplify)_
-- **OneEthos**: [Research and Development Intern](https://job-boards.greenhouse.io/oneethos/jobs/4459193009) - Remote in USA _(Simplify)_
