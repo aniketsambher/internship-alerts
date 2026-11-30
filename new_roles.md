@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Nov 30, 10:35 AM ET
+
+- **Rochester Regional Health**: [Web Applications Co-op](https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333) - Rochester, NY / Remote in USA _(Simplify)_
+
 ## Nov 30, 03:05 AM ET
 
 - **Nucor**: [Software Engineer Intern](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors) - Rock Hill, SC _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Oct 29, 10:35 AM ET
 
 - **JM Family**: [Software Engineer Intern](https://jmfamily.wd1.myworkdayjobs.com/jmfamily_external/job/Florida---Deerfield-Beach/Software-Engineer-Intern_JR105158) - Deerfield Beach, FL _(Simplify)_
-- **Riverlane**: [PhD Research Intern](https://www.riverlane.com/jobs?gh_jid=5001381101#vacancies) - Cambridge, UK _(Simplify)_
-- **Riverlane**: [Software Engineering Intern](https://www.riverlane.com/jobs?gh_jid=5000786101#vacancies) - Cambridge, UK _(Simplify)_
-- **Advanced Space**: [Software Engineer Intern](https://job-boards.greenhouse.io/advancedspace/jobs/4324855009) - Westminster, CO _(Simplify)_
-- **Quantiq**: [Software Developer Intern](https://job-boards.greenhouse.io/quantiq/jobs/4287936009) - Austin, TX _(Simplify)_
