@@ -1,5 +1,17 @@
 # New internships, newest first
 
+## Nov 30, 07:05 PM ET
+
+- **Gusto**: [Software Engineer Intern](https://job-boards.greenhouse.io/gusto/jobs/8415853) - SF / NYC _(Simplify)_
+- **University Corporation for Atmospheric Research**: [EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) - Boulder, CO _(Simplify)_
+- **Netic**: [Software Engineer Intern](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true) - SF _(Simplify)_
+- **Trimble**: [Software Engineering Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965) - Portsmouth, NH _(Simplify)_
+- **Blacksmith**: [Software Engineer Intern](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374/application?embed=true) - NYC _(Simplify)_
+- **Jonas Software**: [Software Engineer Intern](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584) - Remote in USA _(Simplify)_
+- **Signet Jewelers**: [AWS Developer Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) - Dallas, TX _(Simplify)_
+- **Signet Jewelers**: [Developer Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) - Dallas, TX _(Simplify)_
+- **Stand Insurance**: [Applied Science Software Engineer Intern](https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true) - SF _(Simplify)_
+
 ## Nov 30, 06:35 PM ET
 
 - **Honeywell**: [Software Engineer Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336) - Des Moines, IA _(Simplify)_
@@ -1488,15 +1500,3 @@
 
 - **Overland AI**: [Software Engineering Intern](https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e) - Seattle, WA _(Simplify)_
 - **Waggoner Financial**: [Software Engineer Intern](https://apply.workable.com/waggoner-financial/j/FA0B644142/apply) - Lansing, MI _(Simplify)_
-- **Samsung**: [Systems Software Engineer Intern](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003) - San Jose, CA _(Simplify)_
-- **Genius AI**: [Engineering Intern](https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application?embed=true) - NYC _(Simplify)_
-- **Baker Hughes**: [Software Engineer Intern](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Engineering---2027_R171503) - Cramlington, UK _(Simplify)_
-- **SOTI**: [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611) - Mississauga, ON, Canada _(Simplify)_
-- **Leidos**: [Software Developer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00195829) - Annapolis Junction, MD _(Simplify)_
-- **PTC**: [Arena Engineering Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/USA-San-Mateo-CA/Arena-Engineering-Intern_JR112955) - San Mateo, CA _(Simplify)_
-- **Great American Insurance Company**: [Content Publishing Developer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813) - Cincinnati, OH _(Simplify)_
-- **Great American Insurance Company**: [Extreme Programming Engineer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821) - Cincinnati, OH _(Simplify)_
-- **Great American Insurance Company**: [DevOps Developer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826) - Cincinnati, OH _(Simplify)_
-- **NVIDIA**: [AI Systems Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170) - Austin, TX _(Simplify)_
-- **NVIDIA**: [Compiler Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) - Redmond, WA _(Simplify)_
-- **Garda Capital Partners**: [Software Engineer Intern - C#](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) - Wayzata, MN _(Simplify)_
