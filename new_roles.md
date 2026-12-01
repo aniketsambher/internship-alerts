@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 01, 07:05 AM ET
+
+- **Daycos**: [Software Engineer Intern](https://daycos.bamboohr.com/careers/32/) - Norfolk, NE _(Simplify)_
+
 ## Dec 01, 06:35 AM ET
 
 - **Microsoft**: [UX Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557078228) - Redmond, WA _(Simplify)_
@@ -1495,8 +1499,4 @@
 - **Gearset**: [Software Engineer Intern](https://jobs.ashbyhq.com/gearset/637b4805-e079-4bbd-91e8-96af81dd288f/application?embed=true) - Cambridge, UK _(Simplify)_
 
 ## Oct 30, 06:05 AM ET
-
-- **Voyager Technologies**: [Software Engineer Intern](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009) - Long Beach, CA _(Simplify)_
-
-## Oct 30, 02:35 AM ET
 
