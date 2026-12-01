@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 01, 07:35 AM ET
+
+- **Intel**: [Compiler Engineer Graduate Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520) - Folsom, CA _(Simplify)_
+
 ## Dec 01, 07:05 AM ET
 
 - **Daycos**: [Software Engineer Intern](https://daycos.bamboohr.com/careers/32/) - Norfolk, NE _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Oct 30, 10:35 AM ET
 
 - **PTC**: [Software Engineering Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Cambridge-United-Kingdom/Software-Engineering-Summer-Internship-2027---Cambridge_JR112998) - Cambridge, UK _(Simplify)_
-- **Gearset**: [Software Engineer Intern](https://jobs.ashbyhq.com/gearset/637b4805-e079-4bbd-91e8-96af81dd288f/application?embed=true) - Cambridge, UK _(Simplify)_
-
-## Oct 30, 06:05 AM ET
-
