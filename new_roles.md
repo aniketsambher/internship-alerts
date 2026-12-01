@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 01, 10:35 AM ET
+
+- **West Bend Insurance**: [IT Intern - IT Software Engineer](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) - Madison, WI / West Bend, WI _(Simplify)_
+
 ## Dec 01, 07:35 AM ET
 
 - **Intel**: [Compiler Engineer Graduate Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520) - Folsom, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Oct 30, 01:35 PM ET
 
 - **IBM**: [Supply Chain Software Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=139797) - San Jose, US _(careers page)_
-
-## Oct 30, 10:35 AM ET
-
-- **PTC**: [Software Engineering Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Cambridge-United-Kingdom/Software-Engineering-Summer-Internship-2027---Cambridge_JR112998) - Cambridge, UK _(Simplify)_
