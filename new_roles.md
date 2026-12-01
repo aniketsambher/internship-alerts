@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Nov 30, 09:35 PM ET
+
+- **Uber Freight**: [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) - Chicago, IL _(Simplify)_
+
 ## Nov 30, 07:35 PM ET
 
 - **Zynga**: [Technical Art Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004) - Toronto, ON, Canada _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Oct 29, 09:35 PM ET
 
 - **Apple**: [Swift Runtime Engineer Intern - Swift Runtimes](https://jobs.apple.com/en-us/details/200692438) - London, UK _(Simplify)_
-- **Dee Zee**: [Software Development Intern](https://deezee.wd108.myworkdayjobs.com/DeeZee_Careers/job/Des-Moines/Software-Development-Intern_REQ00471) - Des Moines, IA _(Simplify)_
-
-## Oct 29, 08:05 PM ET
-
