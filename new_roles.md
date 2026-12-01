@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 01, 03:05 AM ET
+
+- **RaceTrac**: [Software Developer Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) - Atlanta, GA _(Simplify)_
+
 ## Nov 30, 09:35 PM ET
 
 - **Uber Freight**: [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) - Chicago, IL _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Oct 29, 10:05 PM ET
 
 - **Axon**: [Software Engineer Intern](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8037922003) - Seattle, WA / Arlington County, Arlington, VA _(Simplify)_
-
-## Oct 29, 09:35 PM ET
-
-- **Apple**: [Swift Runtime Engineer Intern - Swift Runtimes](https://jobs.apple.com/en-us/details/200692438) - London, UK _(Simplify)_
