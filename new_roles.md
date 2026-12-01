@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 01, 11:35 AM ET
+
+- **University of Virginia**: [Undergraduate / Graduate Research Assistant Intern - VR/AR Developer](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) - Charlottesville, VA _(Simplify)_
+
 ## Dec 01, 11:05 AM ET
 
 - **Tokio Marine North America Services**: [Information Technology Intern](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209) - Bala Cynwyd, PA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045791) - Ontario, Canada _(Simplify)_
 - **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045793) - Ontario, Canada _(Simplify)_
 - **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045794) - Ontario, Canada _(Simplify)_
-- **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045792) - Ontario, Canada _(Simplify)_
-- **Dow Jones**: [Software Engineer Intern](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Summer-2027-Internship-Program---Software-Engineering-Intern_Job_Req_55892) - NYC _(Simplify)_
-- **Protagonist**: [Software Engineer Intern](https://job-boards.greenhouse.io/protagonist/jobs/6236620004) - Washington, DC _(Simplify)_
-- **Royal Bank of Canada**: [Capital Markets Intern - Quantitative Technology Services](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/8081-ARCO-CORPORATE-DRIVERALEIGH/XMLNAME-2027-Capital-Markets--Quantitative-Technology-Services-Summer--Raleigh_R-0000189675) - Raleigh, NC _(Simplify)_
