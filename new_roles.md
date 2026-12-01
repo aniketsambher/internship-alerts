@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 01, 06:35 AM ET
+
+- **Microsoft**: [UX Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557078228) - Redmond, WA _(Simplify)_
+
 ## Dec 01, 06:05 AM ET
 
 - **Robinhood**: [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735) - Menlo Park, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 ## Oct 30, 02:35 AM ET
 
-- **Ncino**: [Software Engineer Intern](https://job-boards.greenhouse.io/ncinoearlytalent/jobs/4403506009) - Lehi, UT _(Simplify)_
-- **F&G**: [IT Software Engineer Intern - Summer](https://www.fglife.com/about/careers/intern/apply.html?gh_jid=7996103003) - Des Moines, IA _(Simplify)_
-- **C3.ai**: [Software Engineer Intern](https://job-boards.greenhouse.io/c3ascend/jobs/8739036002) - Redwood City, CA _(Simplify)_
-- **RTX**: [Software Engineer Intern - Summer 2027](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineering-Intern--Summer-2027-_01867129) - Cedar Rapids, IA _(Simplify)_
