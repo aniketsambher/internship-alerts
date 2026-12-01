@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 01, 11:05 AM ET
+
+- **Tokio Marine North America Services**: [Information Technology Intern](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209) - Bala Cynwyd, PA _(Simplify)_
+- **QTS**: [Software Engineering & DevOps Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) - Ashburn, VA _(Simplify)_
+- **ASML**: [Software Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) - San Diego, CA _(Simplify)_
+
 ## Dec 01, 10:35 AM ET
 
 - **West Bend Insurance**: [IT Intern - IT Software Engineer](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) - Madison, WI / West Bend, WI _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **Dow Jones**: [Software Engineer Intern](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Summer-2027-Internship-Program---Software-Engineering-Intern_Job_Req_55892) - NYC _(Simplify)_
 - **Protagonist**: [Software Engineer Intern](https://job-boards.greenhouse.io/protagonist/jobs/6236620004) - Washington, DC _(Simplify)_
 - **Royal Bank of Canada**: [Capital Markets Intern - Quantitative Technology Services](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/8081-ARCO-CORPORATE-DRIVERALEIGH/XMLNAME-2027-Capital-Markets--Quantitative-Technology-Services-Summer--Raleigh_R-0000189675) - Raleigh, NC _(Simplify)_
-- **Brain Co.**: [AI Platform Engineer Intern](https://jobs.ashbyhq.com/brainco/2db4339e-79c8-4e97-9c94-92753b49e20a/application?embed=true) - SF _(Simplify)_
-- **Brain Co.**: [AI Product Intern](https://jobs.ashbyhq.com/brainco/28c6cd2f-b609-4ca6-a2f6-adfa3d679d0b/application?embed=true) - SF _(Simplify)_
-
-## Oct 30, 01:35 PM ET
-
-- **IBM**: [Supply Chain Software Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=139797) - San Jose, US _(careers page)_
