@@ -1,5 +1,21 @@
 # New internships, newest first
 
+## Dec 01, 06:35 PM ET
+
+- **Direct Agents**: [AI Development Intern](https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern) - NYC _(Simplify)_
+- **Keysight Technologies**: [Software Engineer Intern](https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us) - Santa Rosa, CA _(Simplify)_
+- **Solidigm**: [Competitive Intelligence Undergraduate Intern](https://jobs.smartrecruiters.com/Solidigm/744000164654760) - Rancho Cordova, CA _(Simplify)_
+- **Formlabs**: [Business Systems Engineer Intern](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) - Somerville, MA _(Simplify)_
+- **Moloco**: [Software Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220100003) - Seattle, WA / Menlo Park, CA _(Simplify)_
+- **PricewaterhouseCoopers (PwC)**: [State and Local Tax Intern - Salt - Data Engineering](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) - Houston, TX / Washington, DC / Dallas, TX / Rosemont, IL / Chicago, IL / NYC _(Simplify)_
+- **Centene**: [Software Engineer Intern - Undergraduate](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1) - Missouri _(Simplify)_
+- **Proofpoint**: [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069) - Pittsburgh, PA _(Simplify)_
+- **By Light Professional IT Services**: [AI Intern](https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false) - Orlando, FL _(Simplify)_
+- **ASML**: [Virtual Training Simulation Engineering Intern - Virtual Training Development](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) - San Diego, CA _(Simplify)_
+- **Simpson Strong-Tie**: [Continuous Improvement Intern](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/West-Chicago-IL/Continuous-Improvement---Intern_R8054) - West Chicago, IL _(Simplify)_
+- **Live Oak Bank**: [Architecture/Engineering Intern](https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/Live_Oak/job/Wilmington-NC/Summer-2027-Intern--Architecture-Engineering_R-002630) - Wilmington, NC _(Simplify)_
+- **Enact Mortgage Insurance**: [Software Engineer Intern](https://gnw.wd1.myworkdayjobs.com/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367) - Raleigh, NC _(Simplify)_
+
 ## Dec 01, 11:35 AM ET
 
 - **University of Virginia**: [Undergraduate / Graduate Research Assistant Intern - VR/AR Developer](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) - Charlottesville, VA _(Simplify)_
@@ -1484,19 +1500,3 @@
 
 - **Amazon**: [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10593872/software-development-engineer) - Cupertino, CA _(Simplify)_
 - **VSP Vision**: [AI, Agentic & Machine Learning Development Intern - AI, Agentic & Machine Learning Development](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--AI---Agentic---Machine-Learning-Development_R-10072) - Remote in USA _(Simplify)_
-- **Hewlett Packard Enterprise**: [Software Engineer Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineering-Intern_1214146) - Sunnyvale, CA _(Simplify)_
-- **Altera**: [FPGA Development Tools Intern](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Development-Tools---Intern_R03394) - Toronto, ON, Canada _(Simplify)_
-- **AiDash**: [Software Engineer Intern - Backend](https://job-boards.greenhouse.io/aidashinc/jobs/4436057009) - Palo Alto, CA _(Simplify)_
-- **Farmers Mutual Hail**: [Software Developer Intern](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4403596009) - West Des Moines, IA _(Simplify)_
-
-## Oct 30, 06:35 PM ET
-
-- **Amazon**: [Software Engineer Intern - Machine Learning/Automated Reasoning](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) - Boston, MA / Seattle, WA / Austin, TX / Irvine, CA / Arlington County, Arlington, VA / NYC / Bellevue, WA / Sunnyvale, CA / San Diego, CA _(Simplify)_
-- **Nokia**: [Software Engineer Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41339) - United States _(Simplify)_
-- **Sophinea**: [Mobile App Developer Intern](https://apply.workable.com/sophinea/j/B392177653/apply) - Manassas, VA _(Simplify)_
-- **Obsidian Entertainment**: [Gameplay Engineer Intern](https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship) - Irvine, CA _(Simplify)_
-- **The New York Times**: [Backend Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4748483005) - NYC _(Simplify)_
-- **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045795) - Ontario, Canada _(Simplify)_
-- **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045791) - Ontario, Canada _(Simplify)_
-- **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045793) - Ontario, Canada _(Simplify)_
-- **Revvity**: [Full-stack AI Developer Intern](https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-stack-AI-Developer-Intern_JR-045794) - Ontario, Canada _(Simplify)_
