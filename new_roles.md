@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 02, 09:45 AM ET
+
+- **IBM**: [Confluent Software Engineering Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=147693) - Multiple Cities _(careers page)_
+
 ## Dec 02, 05:05 AM ET
 
 - **Renishaw**: [Work Experience Intern](https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513) - New Mills, High Peak, UK / Miskin, Pontyclun, UK _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **TRG**: [Full Stack Application Developer Intern](https://secure7.saashr.com/ta/6203759.careers?ShowJob=638057422&lang=en-US) - Dallas, TX _(Simplify)_
 
 ## Nov 01, 06:35 AM ET
-
-- **Goldman Sachs**: [Engineer Apprentice](https://higher.gs.com/roles/174815?type=students) - Birmingham, UK _(Simplify)_
-
-## Oct 31, 05:05 AM ET
