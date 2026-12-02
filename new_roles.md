@@ -1,5 +1,17 @@
 # New internships, newest first
 
+## Dec 02, 06:35 PM ET
+
+- **Synopsys**: [Computational Mechanics & Meshing Intern](https://synopsys.avature.net/careers/JobDetail/19909) - Sunnyvale, CA _(Simplify)_
+- **Synopsys**: [R&D Intern - Hav](https://synopsys.avature.net/careers/JobDetail/19943) - Sunnyvale, CA _(Simplify)_
+- **Eaton**: [Software Development Intern - Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687240602537) - Brossard, QC, Canada _(Simplify)_
+- **Tesla**: [CAE Engineer Intern - Drive Systems](https://www.tesla.com/careers/search/job/291767) - Palo Alto, CA _(Simplify)_
+- **Helcim**: [Software Intern](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) - Calgary, AB, Canada _(Simplify)_
+- **Texas Capital Bank**: [Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) - Richardson, TX _(Simplify)_
+- **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1) - Chandler, AZ _(Simplify)_
+- **M&T Bank**: [Technology Intern](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) - Buffalo, NY _(Simplify)_
+- **Northrop Grumman**: [Software Engineer Intern - Aeronautics Systems](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255) - Melbourne, FL _(Simplify)_
+
 ## Dec 02, 11:05 AM ET
 
 - **General Dynamics Mission Systems**: [Engineer Intern](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
@@ -1488,15 +1500,3 @@
 - **KION Group**: [Real-Time Software Engineer Intern](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Stockport-United-Kingdom/Campus-visit-Dematic---Placement-student_JR-0082859) - Westhill, UK / Stockport, UK _(Simplify)_
 - **Tecsys**: [Developer Intern](https://apply.workable.com/tecsys/j/D61D5FB9AB/apply) - Montreal, QC, Canada _(Simplify)_
 - **ParetoHealth**: [Software Engineer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4726117006) - Philadelphia, PA _(Simplify)_
-- **Entrust**: [AI Developer Intern](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397) - Remote in Germany / Shakopee, MN _(Simplify)_
-- **Tyler Technologies**: [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) - Yarmouth, ME / Orono, ME / Falmouth, ME _(Simplify)_
-
-## Nov 02, 03:05 AM ET
-
-- **Microsoft**: [Explore Program Engineering Intern](https://apply.careers.microsoft.com/careers/job/1970393556925823) - Redmond, WA _(Simplify)_
-
-## Nov 02, 02:35 AM ET
-
-- **Roku**: [Software Engineer Intern - AI Engineering](https://www.weareroku.com/jobs/8258241?gh_jid=8258241) - San Jose, CA _(Simplify)_
-
-## Nov 01, 06:35 PM ET
