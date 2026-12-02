@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 02, 10:35 AM ET
+
+- **First PREMIER Bank**: [Software Development Intern](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) - Sioux Falls, SD _(Simplify)_
+
 ## Dec 02, 09:45 AM ET
 
 - **IBM**: [Confluent Software Engineering Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=147693) - Multiple Cities _(careers page)_
@@ -1496,7 +1500,3 @@
 - **KnowBe4**: [Software Engineer Intern](https://job-boards.greenhouse.io/knowbe4/jobs/8919280002) - Clearwater, FL _(Simplify)_
 
 ## Nov 01, 10:35 AM ET
-
-- **TRG**: [Full Stack Application Developer Intern](https://secure7.saashr.com/ta/6203759.careers?ShowJob=638057422&lang=en-US) - Dallas, TX _(Simplify)_
-
-## Nov 01, 06:35 AM ET
