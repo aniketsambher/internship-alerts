@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 01, 09:35 PM ET
+
+- **Intuitive Surgical**: [AI Solutions Engineer Intern - Global Operations](https://jobs.smartrecruiters.com/Intuitive/744000164668000) - Sunnyvale, CA _(Simplify)_
+- **Intuitive Surgical**: [Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668929) - Sunnyvale, CA _(Simplify)_
+- **Proofpoint**: [Software Engineer Intern - Agentic Security](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072) - Sunnyvale, CA _(Simplify)_
+- **ASML**: [Operational Efficiency Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) - San Diego, CA _(Simplify)_
+
 ## Dec 01, 07:35 PM ET
 
 - **Genworth Financial**: [Software Engineer Intern](https://gnw.wd1.myworkdayjobs.com/GNW/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1) - Raleigh, NC _(Simplify)_
@@ -1493,10 +1500,3 @@
 - **Intercontinental Exchange**: [Software Engineer Intern](https://ice.jibeapply.com/jobs/14077?icims=1) - Jacksonville, FL _(Simplify)_
 - **Intercontinental Exchange**: [Software Engineer Intern - Java](https://ice.jibeapply.com/jobs/14078?icims=1) - Jacksonville, FL _(Simplify)_
 - **Intercontinental Exchange**: [Regulatory Products Intern](https://ice.jibeapply.com/jobs/14101?icims=1) - NYC _(Simplify)_
-- **Intercontinental Exchange**: [Trading System Development Intern](https://ice.jibeapply.com/jobs/14102?icims=1) - NYC _(Simplify)_
-- **Intercontinental Exchange**: [Software Engineer Intern](https://ice.jibeapply.com/jobs/14105?icims=1) - NYC _(Simplify)_
-- **Intercontinental Exchange**: [Integration Intern](https://ice.jibeapply.com/jobs/14071?icims=1) - Jacksonville, FL _(Simplify)_
-- **Intercontinental Exchange**: [Software Engineering Intern](https://ice.jibeapply.com/jobs/14075?icims=1) - Jacksonville, FL _(Simplify)_
-- **Peraton**: [Mission Systems Software and Edge Computing Intern](https://peraton.jibeapply.com/jobs/172378?icims=1) - Oklahoma _(Simplify)_
-- **Peraton**: [Software Developer Intern](https://peraton.jibeapply.com/jobs/172061?icims=1) - Topeka, KS _(Simplify)_
-- **Cambridge Consultants**: [Cloud Software Engineer Intern](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101) - United Kingdom _(Simplify)_
