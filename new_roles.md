@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 02, 11:05 AM ET
+
+- **General Dynamics Mission Systems**: [Engineer Intern](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
+
 ## Dec 02, 10:35 AM ET
 
 - **First PREMIER Bank**: [Software Development Intern](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) - Sioux Falls, SD _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Roku**: [Software Engineer Intern - AI Engineering](https://www.weareroku.com/jobs/8258241?gh_jid=8258241) - San Jose, CA _(Simplify)_
 
 ## Nov 01, 06:35 PM ET
-
-- **KnowBe4**: [Software Engineer Intern](https://job-boards.greenhouse.io/knowbe4/jobs/8919280002) - Clearwater, FL _(Simplify)_
-
-## Nov 01, 10:35 AM ET
