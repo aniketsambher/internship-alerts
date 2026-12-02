@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 02, 05:05 AM ET
+
+- **Renishaw**: [Work Experience Intern](https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513) - New Mills, High Peak, UK / Miskin, Pontyclun, UK _(Simplify)_
+
 ## Dec 02, 03:05 AM ET
 
 - **NVIDIA**: [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) - Toronto, ON, Canada / Canada / Remote in Canada _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Goldman Sachs**: [Engineer Apprentice](https://higher.gs.com/roles/174815?type=students) - Birmingham, UK _(Simplify)_
 
 ## Oct 31, 05:05 AM ET
-
-- **incident.io**: [Product Engineer New Grad](https://jobs.ashbyhq.com/incident/743b1624-7267-49a9-84a0-6223e414fbf0/application?embed=true) - London, UK _(Simplify)_
-
-## Oct 31, 03:05 AM ET
