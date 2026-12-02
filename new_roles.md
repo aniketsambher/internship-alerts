@@ -1,5 +1,17 @@
 # New internships, newest first
 
+## Dec 01, 07:05 PM ET
+
+- **Ralliant**: [Software Architecture Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) - Beaverton, OR _(Simplify)_
+- **Vertiv**: [Software Engineering Placement Student Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865) - Londonderry, UK _(Simplify)_
+- **Tensordyne**: [System Software / Embedded Intern](https://job-boards.greenhouse.io/tensordyne/jobs/8967812002) - Sunnyvale, CA _(Simplify)_
+- **Engelhart**: [AI & Agentic Platform Intern](https://job-boards.greenhouse.io/engelhart/jobs/8429849) - London, UK _(Simplify)_
+- **Curtiss-Wright**: [Systems Engineer Intern](https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR14355) - Idaho Falls, ID _(Simplify)_
+- **Leidos**: [Aviation Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1) - Huntsville, AL _(Simplify)_
+- **S&P Global**: [Summer Intern - Index Design](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) - Dallas, TX _(Simplify)_
+- **Simons Foundation**: [Software Engineer Intern](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210) - NYC _(Simplify)_
+- **RaceTrac**: [Retail Technologies Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) - Atlanta, GA _(Simplify)_
+
 ## Dec 01, 06:35 PM ET
 
 - **Direct Agents**: [AI Development Intern](https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern) - NYC _(Simplify)_
@@ -1488,15 +1500,3 @@
 - **Peraton**: [Software Engineer Intern](https://peraton.jibeapply.com/jobs/169665?icims=1) - Blacksburg, VA / Herndon, VA _(Simplify)_
 
 ## Oct 31, 02:35 AM ET
-
-- **Pretium**: [AI, Data & Innovation Intern](https://job-boards.greenhouse.io/pretiuminternships2027/jobs/8868243002) - NYC _(Simplify)_
-- **Publicis Groupe**: [Software Engineer Intern](https://publicisgroupe.jibeapply.com/jobs/172577?icims=1) - Boston, MA _(Simplify)_
-- **Publicis Groupe**: [Software Engineer Intern](https://publicisgroupe.jibeapply.com/jobs/173034?icims=1) - Irving, TX _(Simplify)_
-- **Publicis Groupe**: [Software Engineer Intern](https://publicisgroupe.jibeapply.com/jobs/173032?icims=1) - Chicago, IL _(Simplify)_
-- **Blackhawk Network Holdings**: [Technology Intern](https://blackhawknetwork.jibeapply.com/jobs/26866?icims=1) - Coppell, TX _(Simplify)_
-- **Blackhawk Network Holdings**: [Technology Intern](https://blackhawknetwork.jibeapply.com/jobs/26867?icims=1) - Pleasanton, CA _(Simplify)_
-
-## Oct 30, 07:05 PM ET
-
-- **Amazon**: [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10593872/software-development-engineer) - Cupertino, CA _(Simplify)_
-- **VSP Vision**: [AI, Agentic & Machine Learning Development Intern - AI, Agentic & Machine Learning Development](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--AI---Agentic---Machine-Learning-Development_R-10072) - Remote in USA _(Simplify)_
