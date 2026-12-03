@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 02, 09:35 PM ET
+
+- **GoFundMe**: [Software Engineer Intern](https://job-boards.greenhouse.io/gofundme/jobs/8380406) - SF _(Simplify)_
+
 ## Dec 02, 07:35 PM ET
 
 - **Podium**: [Software Engineer Intern](https://job-boards.greenhouse.io/podium81/jobs/8396524) - Lehi, UT _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138652) - Multiple Cities _(careers page)_
 
-## Nov 02, 12:25 PM ET
-
-- **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138657) - Austin, US _(careers page)_
-- **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138650) - Multiple Cities _(careers page)_
