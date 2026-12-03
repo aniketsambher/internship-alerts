@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 02, 07:35 PM ET
+
+- **Podium**: [Software Engineer Intern](https://job-boards.greenhouse.io/podium81/jobs/8396524) - Lehi, UT _(Simplify)_
+- **SOTI**: [Software Developer Intern - Full-Stack Development](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) - Mississauga, ON, Canada _(Simplify)_
+- **Blackberry**: [Open Source Software Developer Co-op](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369) - Ottawa, ON, Canada _(Simplify)_
+- **T-Mobile**: [Software Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974) - Atlanta, GA _(Simplify)_
+- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981) - Overland Park, KS _(Simplify)_
+
 ## Dec 02, 07:05 PM ET
 
 - **Twin Labs**: [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) - Remote in Finland / Remote in Poland / Remote in Portugal / Remote in Russia / Remote in Czechia / Remote in Slovenia / Remote in Germany / Remote in Belgium / Remote in North Macedonia / Paris, France / Remote in Norway / Remote in Slovakia / Remote in Belarus / Remote in Iceland / Remote in Monaco / Remote in Guernsey / Remote in Jersey / Remote in UK / Remote in Ireland / Remote in Ukraine / Remote in Greece / Remote in Faroe Islands / Remote in Andorra / Remote in Netherlands / Remote in Svalbard and Jan Mayen / Remote in Liechtenstein / Remote in Hungary / Remote in San Marino / Remote in Holy See (Vatican City State) / Remote in Bulgaria / Remote in Denmark / Remote in Malta / Remote in Albania / Remote in Serbia / Remote in Moldova / Remote in Isle of Man / Remote in Spain / Remote in Luxembourg / Remote in Sweden / Remote in Switzerland / Remote in Åland Islands / Remote in Gibraltar / Remote in Croatia / Remote in Montenegro / Remote in Romania / Remote in Latvia / Remote in Bosnia and Herzegovina / Remote in Austria / Remote in Italy / Remote in Lithuania / Remote in Estonia / Remote in France _(Simplify)_
@@ -1492,11 +1500,3 @@
 
 - **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138657) - Austin, US _(careers page)_
 - **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138650) - Multiple Cities _(careers page)_
-- **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138651) - Multiple Cities _(careers page)_
-- **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138648) - Multiple Cities _(careers page)_
-- **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138654) - Austin, US _(careers page)_
-
-## Nov 02, 11:05 AM ET
-
-- **Barclays**: [Technology Developer Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Technology-Developer-Summer-Internship-Programme-Glasgow_JR-0000129387) - Glasgow, UK _(Simplify)_
-- **Barclays**: [Technology Developer Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Technology-Developer-Summer-Internship-Programme-London_JR-0000129397) - London, UK _(Simplify)_
