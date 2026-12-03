@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 03, 06:35 PM ET
+
+- **Glencore**: [Industrial Placement Programme Intern - Commercial Engineering](https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101) - London, UK _(Simplify)_
+- **Blackberry**: [Open Source Software Developer Co-op](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370) - Ottawa, ON, Canada _(Simplify)_
+
 ## Dec 03, 01:10 PM ET
 
 - **Oracle**: [OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) - Nashville, TN, United States _(careers page)_
@@ -1495,8 +1500,3 @@
 - **Costco**: [CDS Intern - Powerapps Developer - ECM Digital Workflow](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11001) - Issaquah, WA _(Simplify)_
 - **Resideo**: [Mobile Software Engineer Intern](https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19816) - Austin, TX _(Simplify)_
 - **Wellmark**: [Software Engineer Intern - AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670) - Des Moines, IA _(Simplify)_
-- **Tria Federal**: [Growth Operations Intern](https://triafed.com/jobs/?gh_jid=5470246008) - Arlington County, Arlington, VA _(Simplify)_
-- **Merck**: [Future Talent Program Co-op - Patient Data Learning](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526) - Cambridge, MA _(Simplify)_
-- **Northrop Grumman**: [Engineering Intern - Multiple Teams](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Engineering-Intern--Software-Mission-Assurance-Quality----Chandler-AZ_R10258848) - Chandler, AZ _(Simplify)_
-- **JM Family**: [Software Engineer Intern](https://jmfamily.wd1.myworkdayjobs.com/jmfamily_external/job/Florida---Deerfield-Beach/Software-Engineer-Intern_JR105182) - Deerfield Beach, FL _(Simplify)_
-- **Constellation Brands**: [Full Stack Engineer Intern](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Full-Stack-Engineer_R-41600) - Rochester, NY _(Simplify)_
