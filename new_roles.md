@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 03, 06:05 AM ET
+
+- **Rivian and Volkswagen Group Technologies**: [Software Engineer Intern - Applications - Infotainment & Mobile](https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true) - Palo Alto, CA / Irvine, CA _(Simplify)_
+
 ## Dec 03, 05:35 AM ET
 
 - **Rivian and Volkswagen Group Technologies**: [Software Engineer Intern - Applications - Infotainment & Mobile](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) - Palo Alto, CA / Irvine, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Sierra Nevada Corporation**: [Software Engineer Intern](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Southern-Pines-NC/Software-Engineer-Intern--Summer-2027-_R0031230) - Southern Pines, NC _(Simplify)_
 - **Aries Global**: [Software Engineer Intern](https://jobs.ashbyhq.com/ariesglobal/f5f204ad-8b51-4aee-a269-9a5d2ee7e3b8/application?embed=true) - London, UK _(Simplify)_
 - **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/Summer-2027-Software-Engineering-Internship_REQ380886) - NYC _(Simplify)_
-- **Sierra Nevada Corporation**: [Software Engineer Intern](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Southern-Pines-NC/Software-Engineer-Intern--Summer-2027-_R0031229) - Southern Pines, NC _(Simplify)_
-- **LabCorp**: [Full-Stack Life Sciences Software Engineer Co-op](https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Co-op---Full-Stack-Life-Sciences-Engineer_2639083) - Durham, NC / Burlington, NC _(Simplify)_
-- **Cincinnati Children’s Hospital and Medical Center**: [Software Engineering Developer Intern](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Remote/Student-II---Software-Engineering-Developer--B-_JR226743) - Remote in USA _(Simplify)_
-- **Motorola Solutions**: [Software Engineer Cybersecurity Services Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Virginia-Remote-Work/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R69250) - Salt Lake City, UT / Remote in USA / Chicago, IL / Ashburn, VA / Schaumburg, IL / Plantation, FL _(Simplify)_
