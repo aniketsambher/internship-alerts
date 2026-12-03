@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 03, 11:05 AM ET
+
+- **General Dynamics Information Technology**: [Software Development Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1) - Falls Church, VA _(Simplify)_
+- **Harris Computer**: [Stagiaire agent de soutien en informatique Intern](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158) - Rimouski, QC, Canada _(Simplify)_
+
 ## Dec 03, 10:35 AM ET
 
 - **Cell Signaling Technology**: [Automation Intern](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) - Danvers, MA / Beverly, MA _(Simplify)_
@@ -1495,8 +1500,3 @@
 
 - **Staples**: [Software Engineer Intern - Marketplace Platform](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77076) - Framingham, MA _(Simplify)_
 - **Paccar**: [AI-Driven Vehicle Definition Intern](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-AI-Driven-Vehicle-Definition-TX-76205-7864/1453573733/?ats=successfactors) - Denton, TX _(Simplify)_
-- **Zebra Technologies**: [Software/AI Engineer Intern - Handheld Mobile Computers](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-AI-Engineer--Handheld-Mobile-Computers-_JR103632) - Holtsville, NY _(Simplify)_
-- **Zebra Technologies**: [Software Engineer Intern - US](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626) - Holtsville, NY _(Simplify)_
-- **Zebra Technologies**: [Intern - AI](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----AI_JR103639) - Lincolnshire, IL _(Simplify)_
-- **KLA Corporation**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineering-Intern_2642004) - Austin, TX _(Simplify)_
-- **KLA Corporation**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Totowa-NJ/Software-Engineer-Intern_2642151) - Totowa, NJ _(Simplify)_
