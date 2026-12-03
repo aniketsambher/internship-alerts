@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 03, 11:35 AM ET
+
+- **iCapital Network**: [Pre-Investments Technology Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) - NYC _(Simplify)_
+- **Podium Automation**: [Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true) - NYC _(Simplify)_
+- **Northrop Grumman**: [Computer Systems Analyst Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887) - Linthicum Heights, MD _(Simplify)_
+
 ## Dec 03, 11:05 AM ET
 
 - **General Dynamics Information Technology**: [Software Development Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1) - Falls Church, VA _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **The Aerospace Corporation**: [Software Engineering Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Engineering-Grad-Intern_R017101) - El Segundo, CA _(Simplify)_
 - **Costco**: [Software Developer Intern - Software Engineer - Costco Travel](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11021) - Issaquah, WA _(Simplify)_
 - **Costco**: [CDS Intern - ECM Platform Management](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11010) - Issaquah, WA _(Simplify)_
-- **Microsoft**: [Software Engineer Intern - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393556951950) - Redmond, WA _(Simplify)_
-
-## Nov 02, 06:35 PM ET
-
-- **Staples**: [Software Engineer Intern - Marketplace Platform](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77076) - Framingham, MA _(Simplify)_
-- **Paccar**: [AI-Driven Vehicle Definition Intern](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-AI-Driven-Vehicle-Definition-TX-76205-7864/1453573733/?ats=successfactors) - Denton, TX _(Simplify)_
