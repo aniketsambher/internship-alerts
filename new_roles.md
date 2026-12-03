@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 03, 10:35 AM ET
+
+- **Cell Signaling Technology**: [Automation Intern](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) - Danvers, MA / Beverly, MA _(Simplify)_
+
 ## Dec 03, 06:05 AM ET
 
 - **Rivian and Volkswagen Group Technologies**: [Software Engineer Intern - Applications - Infotainment & Mobile](https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true) - Palo Alto, CA / Irvine, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Zebra Technologies**: [Intern - AI](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----AI_JR103639) - Lincolnshire, IL _(Simplify)_
 - **KLA Corporation**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineering-Intern_2642004) - Austin, TX _(Simplify)_
 - **KLA Corporation**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Totowa-NJ/Software-Engineer-Intern_2642151) - Totowa, NJ _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Philadelphia-Pennsylvania/Summer-2027-Software-Engineering-Internship_REQ380882) - Philadelphia, PA _(Simplify)_
-- **Sierra Nevada Corporation**: [Software Engineer Intern](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Southern-Pines-NC/Software-Engineer-Intern--Summer-2027-_R0031230) - Southern Pines, NC _(Simplify)_
-- **Aries Global**: [Software Engineer Intern](https://jobs.ashbyhq.com/ariesglobal/f5f204ad-8b51-4aee-a269-9a5d2ee7e3b8/application?embed=true) - London, UK _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/Summer-2027-Software-Engineering-Internship_REQ380886) - NYC _(Simplify)_
