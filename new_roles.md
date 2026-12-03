@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 02, 10:05 PM ET
+
+- **Rivian and Volkswagen Group Technologies**: [Software Engineer Intern - Connected Systems](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) - Palo Alto, CA / Irvine, CA _(Simplify)_
+
 ## Dec 02, 09:35 PM ET
 
 - **GoFundMe**: [Software Engineer Intern](https://job-boards.greenhouse.io/gofundme/jobs/8380406) - SF _(Simplify)_
@@ -1495,8 +1499,4 @@
 - **Cincinnati Children’s Hospital and Medical Center**: [Software Engineer Intern](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Remote/Student-II---Software-Engineering-Developer--A-_JR226736) - Remote in USA _(Simplify)_
 - **KLA Corporation**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1) - Austin, TX _(Simplify)_
 - **Epic Games**: [Tools Programmer Intern - Graphics](https://epicgames.com/careers/jobs/6239259004?gh_jid=6239259004) - Cary, NC _(Simplify)_
-
-## Nov 02, 12:30 PM ET
-
-- **IBM**: [Confluent - Software Developer - Intern Conversion](https://careers.ibm.com/careers/JobDetail?jobId=138652) - Multiple Cities _(careers page)_
 
