@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 03, 05:35 AM ET
+
+- **Rivian and Volkswagen Group Technologies**: [Software Engineer Intern - Applications - Infotainment & Mobile](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) - Palo Alto, CA / Irvine, CA _(Simplify)_
+
 ## Dec 02, 10:05 PM ET
 
 - **Rivian and Volkswagen Group Technologies**: [Software Engineer Intern - Connected Systems](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) - Palo Alto, CA / Irvine, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **LabCorp**: [Full-Stack Life Sciences Software Engineer Co-op](https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Co-op---Full-Stack-Life-Sciences-Engineer_2639083) - Durham, NC / Burlington, NC _(Simplify)_
 - **Cincinnati Children’s Hospital and Medical Center**: [Software Engineering Developer Intern](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Remote/Student-II---Software-Engineering-Developer--B-_JR226743) - Remote in USA _(Simplify)_
 - **Motorola Solutions**: [Software Engineer Cybersecurity Services Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Virginia-Remote-Work/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R69250) - Salt Lake City, UT / Remote in USA / Chicago, IL / Ashburn, VA / Schaumburg, IL / Plantation, FL _(Simplify)_
-- **Cincinnati Children’s Hospital and Medical Center**: [Software Engineer Intern](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Remote/Student-II---Software-Engineering-Developer--A-_JR226736) - Remote in USA _(Simplify)_
-- **KLA Corporation**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1) - Austin, TX _(Simplify)_
-- **Epic Games**: [Tools Programmer Intern - Graphics](https://epicgames.com/careers/jobs/6239259004?gh_jid=6239259004) - Cary, NC _(Simplify)_
-
