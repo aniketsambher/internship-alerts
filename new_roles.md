@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 04, 02:35 AM ET
+
+- **Synopsys**: [Software Engineering Intern - Year in Industry](https://synopsys.avature.net/careers/JobDetail/19805) - Horsham, UK _(Simplify)_
+
 ## Dec 03, 10:35 PM ET
 
 - **Toyota Research Institute**: [Robotics Intern - Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) - Los Altos, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Two Six Technologies**: [Research Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004) - Arlington County, Arlington, VA _(Simplify)_
 
 ## Nov 03, 06:35 AM ET
-
-- **KION Group**: [Real-Time Software Engineer Intern](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Stockport-United-Kingdom/Campus-visit-Dematic---Placement-student_JR-0082859-1) - Westhill, UK / Stockport, UK _(Simplify)_
-
-## Nov 03, 03:05 AM ET
