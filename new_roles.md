@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 04, 11:05 AM ET
+
+- **Bloomberg Industry Group**: [Engineering Intern - News Automation](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) - Arlington County, Arlington, VA _(Simplify)_
+
 ## Dec 04, 10:35 AM ET
 
 - **Chick-fil-A**: [Digital Transformation and Technology Software Engineer Intern - Summer 2027](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) - Atlanta, GA _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 03, 06:25 PM ET
 
 - **IBM**: [Software Developer Intern/Tucson-AZ](https://careers.ibm.com/careers/JobDetail?jobId=130092) - TUCSON, US _(careers page)_
-
-## Nov 03, 03:25 PM ET
-
-- **IBM**: [AI Native Systems Research Scientist Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132423) - Yorktown Heights, US _(careers page)_
