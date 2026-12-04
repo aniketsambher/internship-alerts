@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 04, 10:35 AM ET
+
+- **Chick-fil-A**: [Digital Transformation and Technology Software Engineer Intern - Summer 2027](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) - Atlanta, GA _(Simplify)_
+- **CareBridge**: [Engineering Graduate Intern](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2) - Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH / Atlanta, GA _(Simplify)_
+- **CareBridge**: [Engineering Intern](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2) - Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH / Atlanta, GA _(Simplify)_
+
 ## Dec 04, 03:05 AM ET
 
 - **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229) - Boulder, CO _(Simplify)_
@@ -1494,9 +1500,3 @@
 ## Nov 03, 03:25 PM ET
 
 - **IBM**: [AI Native Systems Research Scientist Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132423) - Yorktown Heights, US _(careers page)_
-
-## Nov 03, 12:40 PM ET
-
-- **IBM**: [AI Foundations - Technical Product Management - Internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=139968) - Cambridge, US _(careers page)_
-
-## Nov 03, 11:05 AM ET
