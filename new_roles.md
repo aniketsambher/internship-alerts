@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 03, 10:35 PM ET
+
+- **Toyota Research Institute**: [Robotics Intern - Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) - Los Altos, CA _(Simplify)_
+
 ## Dec 03, 09:35 PM ET
 
 - **Tesla**: [Software Engineer Intern - Robotaxi](https://www.tesla.com/careers/search/job/291830) - Austin, TX _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **KION Group**: [Real-Time Software Engineer Intern](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Stockport-United-Kingdom/Campus-visit-Dematic---Placement-student_JR-0082859-1) - Westhill, UK / Stockport, UK _(Simplify)_
 
 ## Nov 03, 03:05 AM ET
-
-- **Paccar**: [Software Developer Intern](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Software-Developer-TX-76205-7864/1453615433/?ats=successfactors) - Denton, TX _(Simplify)_
-- **NVIDIA**: [AI Compiler and Kernel Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1) - Austin, TX _(Simplify)_
-
