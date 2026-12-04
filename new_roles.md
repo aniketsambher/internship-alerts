@@ -1,5 +1,14 @@
 # New internships, newest first
 
+## Dec 04, 06:35 PM ET
+
+- **McKinstry**: [AI Software Development Intern](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) - Seattle, WA _(Simplify)_
+- **Tesla**: [Service Engineer Intern - Product Support Engineer - Service Engineering](https://www.tesla.com/careers/search/job/292179) - Palo Alto, CA _(Simplify)_
+- **Auburn University**: [Student Web Assistant Intern](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) - Auburn, AL _(Simplify)_
+- **DLH**: [AI & Technology Support Intern](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) - Remote in USA _(Simplify)_
+- **Integration Innovation (i3)**: [Software Engineering Intern](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) - Huntsville, AL _(Simplify)_
+- **US Foods**: [Application Developer Intern](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) - Rosemont, IL _(Simplify)_
+
 ## Dec 04, 11:35 AM ET
 
 - **Ralliant**: [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) - Beaverton, OR _(Simplify)_
@@ -1491,12 +1500,3 @@
 - **Highmark Health**: [AI Services and Platforms Software Engineer Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-AI-Services-and-Platforms-Software-Engineer-Graduate-Intern_J288322) - New Mexico / Washington / Kansas / Pennsylvania / North Dakota / Oregon / Delaware / Iowa / California / Washington, DC / Vermont / Wyoming / Connecticut / Texas / Montana / Florida / New Hampshire / Nevada / South Carolina / South Dakota / Georgia / Arizona / Mississippi / Tennessee / Virginia / Arkansas / Minnesota / Colorado / Nebraska / Rhode Island / Utah / Kentucky / West Virginia / NYC / Maryland / Hawaii / Wisconsin / Maine / Massachusetts / North Carolina / Oklahoma / Missouri / Ohio / New Jersey / Indiana / Louisiana / Alaska / Michigan / Illinois / Alabama / Idaho _(Simplify)_
 - **HP Inc.**: [Software Engineer Intern - Product & Developer Productivity](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803) - SF _(Simplify)_
 - **Arch Capital Group**: [Originations Portal IT Intern](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Originations-Portal-IT-Intern_R26_1135) - Greensboro, NC _(Simplify)_
-- **Zebra Technologies**: [Software Engineer Intern](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103638) - Holtsville, NY _(Simplify)_
-- **Blackberry**: [Software Development Co-op](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Software-Development-Student_20260343) - Ottawa, ON, Canada _(Simplify)_
-- **Blackberry**: [Software Developer Student Intern](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Software-Developer-Student_20260342) - Ottawa, ON, Canada _(Simplify)_
-- **Arrowstreet Capital**: [Software Engineer Intern](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561) - Boston, MA _(Simplify)_
-
-## Nov 03, 06:30 PM ET
-
-- **IBM**: [Microarchitecture / Software Intern  2027 - AI Accelerators Research](https://careers.ibm.com/careers/JobDetail?jobId=132416) - Yorktown Heights, US _(careers page)_
-- **IBM**: [Firmware and Systems Developer Intern 2027 -Poughkeepsie, NY](https://careers.ibm.com/careers/JobDetail?jobId=130059) - POUGHKEEPSIE, US _(careers page)_
