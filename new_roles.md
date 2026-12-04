@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 04, 03:05 AM ET
+
+- **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229) - Boulder, CO _(Simplify)_
+- **Proofpoint**: [AI GTM Engineer Intern - Marketing Intelligence](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080) - Sunnyvale, CA _(Simplify)_
+
 ## Dec 04, 02:35 AM ET
 
 - **Synopsys**: [Software Engineering Intern - Year in Industry](https://synopsys.avature.net/careers/JobDetail/19805) - Horsham, UK _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **IBM**: [AI Foundations - Technical Product Management - Internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=139968) - Cambridge, US _(careers page)_
 
 ## Nov 03, 11:05 AM ET
-
-- **American Express**: [Campus Undergraduate Summer Internship Program - Software Engineer 2027 - Enterprise Technology Services](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015722) - Sunnyvale, CA _(Simplify)_
-- **Two Six Technologies**: [Research Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004) - Arlington County, Arlington, VA _(Simplify)_
-
-## Nov 03, 06:35 AM ET
