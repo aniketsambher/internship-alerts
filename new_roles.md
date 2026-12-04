@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 03, 09:35 PM ET
+
+- **Tesla**: [Software Engineer Intern - Robotaxi](https://www.tesla.com/careers/search/job/291830) - Austin, TX _(Simplify)_
+
 ## Dec 03, 07:35 PM ET
 
 - **Synopsys**: [Research and Development Intern](https://synopsys.avature.net/careers/JobDetail/19962) - Marlborough, MA _(Simplify)_
@@ -1495,8 +1499,4 @@
 
 - **Paccar**: [Software Developer Intern](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Software-Developer-TX-76205-7864/1453615433/?ats=successfactors) - Denton, TX _(Simplify)_
 - **NVIDIA**: [AI Compiler and Kernel Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1) - Austin, TX _(Simplify)_
-
-## Nov 02, 10:05 PM ET
-
-- **GenMD**: [Member of Technical Staff Intern - Applied AI](https://jobs.ashbyhq.com/genmd/47c4fc76-f21f-402b-9d5c-45bafe30aa2c/application?embed=true) - Palo Alto, CA _(Simplify)_
 
