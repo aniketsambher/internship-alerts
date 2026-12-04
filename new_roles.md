@@ -1,5 +1,14 @@
 # New internships, newest first
 
+## Dec 03, 07:05 PM ET
+
+- **Sonatype**: [Software Engineer Intern](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply) - Atlanta, GA _(Simplify)_
+- **Pacific Defense**: [Software Engineer Intern](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) - Mukilteo, WA _(Simplify)_
+- **RTX**: [Software Engineer Co-op](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003) - Remote in USA _(Simplify)_
+- **Jabil**: [Software Engineer Intern - Power Electronics](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637) - St. Petersburg, FL _(Simplify)_
+- **Waters**: [IT Intern - AI Center of Excellence](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) - Milford, MA _(Simplify)_
+- **Lazard**: [AI Engineer Intern](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606) - NYC _(Simplify)_
+
 ## Dec 03, 06:35 PM ET
 
 - **Glencore**: [Industrial Placement Programme Intern - Commercial Engineering](https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101) - London, UK _(Simplify)_
@@ -1491,12 +1500,3 @@
 - **NVIDIA**: [Math Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) - Canada / Santa Clara, CA / United States _(Simplify)_
 
 ## Nov 02, 07:05 PM ET
-
-- **Microsoft**: [Software Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557044764) - United States _(Simplify)_
-- **Costco**: [CDS Intern - Innovation](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10998) - Issaquah, WA _(Simplify)_
-- **Costco**: [Software Engineer Intern - International Depot](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10993) - Issaquah, WA _(Simplify)_
-- **Costco**: [CDS Intern - Software Engineer - IT Retail Media](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11013) - Issaquah, WA _(Simplify)_
-- **Costco**: [Costco Digital Services Intern - Infosec AI/ML](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10994) - Issaquah, WA _(Simplify)_
-- **Costco**: [CDS Intern - Powerapps Developer - ECM Digital Workflow](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11001) - Issaquah, WA _(Simplify)_
-- **Resideo**: [Mobile Software Engineer Intern](https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19816) - Austin, TX _(Simplify)_
-- **Wellmark**: [Software Engineer Intern - AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670) - Des Moines, IA _(Simplify)_
