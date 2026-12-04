@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 03, 07:35 PM ET
+
+- **Synopsys**: [Research and Development Intern](https://synopsys.avature.net/careers/JobDetail/19962) - Marlborough, MA _(Simplify)_
+- **The Andersons**: [Application Development Intern - Information Services](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469) - Maumee, OH _(Simplify)_
+
 ## Dec 03, 07:05 PM ET
 
 - **Sonatype**: [Software Engineer Intern](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply) - Atlanta, GA _(Simplify)_
@@ -1495,8 +1500,3 @@
 
 - **GenMD**: [Member of Technical Staff Intern - Applied AI](https://jobs.ashbyhq.com/genmd/47c4fc76-f21f-402b-9d5c-45bafe30aa2c/application?embed=true) - Palo Alto, CA _(Simplify)_
 
-## Nov 02, 09:35 PM ET
-
-- **NVIDIA**: [Math Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) - Canada / Santa Clara, CA / United States _(Simplify)_
-
-## Nov 02, 07:05 PM ET
