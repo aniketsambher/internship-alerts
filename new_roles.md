@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 04, 10:05 PM ET
+
+- **NVIDIA**: [Agentic AI Engineer Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) - Canada / Santa Clara, CA / United States _(Simplify)_
+
 ## Dec 04, 09:35 PM ET
 
 - **Starfish Space**: [Software Engineer Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) - Tukwila, WA _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Saronic**: [Enterprise Technology Intern - AI and Automation](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application?embed=true) - Austin, TX _(Simplify)_
 
-## Nov 03, 07:05 PM ET
-
-- **Microsoft**: [Software Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557037859) - Redmond, WA _(Simplify)_
-- **Electronic Arts**: [Anticheat Engineer Intern](https://jobs.ea.com/en_US/careers/JobDetail/Anticheat-Engineer-Intern-Summer-2027/216242) - Austin, TX _(Simplify)_
