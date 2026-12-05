@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 04, 09:35 PM ET
+
+- **Starfish Space**: [Software Engineer Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) - Tukwila, WA _(Simplify)_
+
 ## Dec 04, 07:35 PM ET
 
 - **TerraPower**: [Digital Twin Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) - Bellevue, WA _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Microsoft**: [Software Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557037859) - Redmond, WA _(Simplify)_
 - **Electronic Arts**: [Anticheat Engineer Intern](https://jobs.ea.com/en_US/careers/JobDetail/Anticheat-Engineer-Intern-Summer-2027/216242) - Austin, TX _(Simplify)_
-- **Nex**: [Software Engineer Intern - Sports & Fitness - Game Development](https://job-boards.greenhouse.io/nex/jobs/5421056008) - San Jose, CA _(Simplify)_
-- **Northrop Grumman**: [Ground Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Ground-Software-Engineer-Intern---Redondo-Beach-CA_R10259057) - Redondo Beach, CA _(Simplify)_
-- **Northrop Grumman**: [Flight Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Flight-Software-Engineer-Intern---Redondo-Beach-CA_R10259032) - Manhattan Beach, CA _(Simplify)_
-- **T-Mobile**: [Software Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380652) - Atlanta, GA _(Simplify)_
