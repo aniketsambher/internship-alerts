@@ -1,5 +1,15 @@
 # New internships, newest first
 
+## Dec 04, 07:05 PM ET
+
+- **Tactile Medical**: [Salesforce Software Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) - Minneapolis, MN _(Simplify)_
+- **Crane Co.**: [Software Engineer Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) - Lynnwood, WA _(Simplify)_
+- **Rescale**: [Software Engineer Intern - AI](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true) - Remote in USA _(Simplify)_
+- **University Corporation for Atmospheric Research**: [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) - Remote in USA / Boulder, CO _(Simplify)_
+- **NCR Voyix**: [Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) - Atlanta, GA _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982) - Dublin, OH _(Simplify)_
+- **OCLC**: [Test Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980) - Dublin, OH _(Simplify)_
+
 ## Dec 04, 06:35 PM ET
 
 - **McKinstry**: [AI Software Development Intern](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) - Seattle, WA _(Simplify)_
@@ -1490,13 +1500,3 @@
 - **Trimble**: [AI Developer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195) - Dayton, OH _(Simplify)_
 - **Engramme**: [Back-End Software Engineer Co-op Intern](https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696/application?embed=true) - SF _(Simplify)_
 - **Engramme**: [Full-Stack Software Engineer Co-op Intern](https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2/application?embed=true) - SF _(Simplify)_
-- **Dell Technologies**: [Software Engineer Intern - Client Solutions Group Engineering](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/298217) - Austin, TX _(Simplify)_
-
-## Nov 03, 06:35 PM ET
-
-- **Commonwealth Fusion Systems**: [Software Engineer Intern](https://jobs.lever.co/cfsenergy/f71bb176-75b9-4a30-8b2a-e3078b45505d/apply) - Devens, MA _(Simplify)_
-- **Staples**: [Software Engineer Intern - SDS e-Commerce Team](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77133) - Framingham, MA _(Simplify)_
-- **Samsung Research America**: [Agentic AI Solutions Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8926019002) - Mountain View, CA _(Simplify)_
-- **Highmark Health**: [AI Services and Platforms Software Engineer Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-AI-Services-and-Platforms-Software-Engineer-Graduate-Intern_J288322) - New Mexico / Washington / Kansas / Pennsylvania / North Dakota / Oregon / Delaware / Iowa / California / Washington, DC / Vermont / Wyoming / Connecticut / Texas / Montana / Florida / New Hampshire / Nevada / South Carolina / South Dakota / Georgia / Arizona / Mississippi / Tennessee / Virginia / Arkansas / Minnesota / Colorado / Nebraska / Rhode Island / Utah / Kentucky / West Virginia / NYC / Maryland / Hawaii / Wisconsin / Maine / Massachusetts / North Carolina / Oklahoma / Missouri / Ohio / New Jersey / Indiana / Louisiana / Alaska / Michigan / Illinois / Alabama / Idaho _(Simplify)_
-- **HP Inc.**: [Software Engineer Intern - Product & Developer Productivity](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803) - SF _(Simplify)_
-- **Arch Capital Group**: [Originations Portal IT Intern](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Originations-Portal-IT-Intern_R26_1135) - Greensboro, NC _(Simplify)_
