@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 06, 06:05 AM ET
+
+- **Intel**: [GPU Compiler Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517) - Hillsboro, OR / Folsom, CA _(Simplify)_
+- **Skyworks**: [Software Engineer Intern](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern-NC-27409/1444250500/?ats=successfactors) - United States _(Simplify)_
+- **Skyworks**: [Database Intern](https://careers.skyworksinc.com/job/Apopka-Database-Intern-FL-32703/1443734000/?ats=successfactors) - United States _(Simplify)_
+
 ## Dec 06, 04:35 AM ET
 
 - **Skyworks**: [Software Engineer Intern - Software R&D](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors) - United States _(Simplify)_
@@ -1494,9 +1500,3 @@
 
 ## Nov 04, 06:05 AM ET
 
-- **Roku**: [AI Engineering Intern](https://www.weareroku.com/jobs/8345954?gh_jid=8345954) - Manchester, UK _(Simplify)_
-- **Roku**: [AI Engineering Intern](https://www.weareroku.com/jobs/8345947?gh_jid=8345947) - Cambridge, UK _(Simplify)_
-
-## Nov 04, 05:35 AM ET
-
-- **William Blair**: [Agentic AI Development Intern](https://www.williamblair.com/Careers/job-description?gh_jid=5242282007) - Chicago, IL _(Simplify)_
