@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 06, 04:35 AM ET
+
+- **Skyworks**: [Software Engineer Intern - Software R&D](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors) - United States _(Simplify)_
+- **Skyworks**: [Software Engineer Intern](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors) - United States _(Simplify)_
+
 ## Dec 04, 10:05 PM ET
 
 - **NVIDIA**: [Agentic AI Engineer Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) - Canada / Santa Clara, CA / United States _(Simplify)_
@@ -1495,8 +1500,3 @@
 ## Nov 04, 05:35 AM ET
 
 - **William Blair**: [Agentic AI Development Intern](https://www.williamblair.com/Careers/job-description?gh_jid=5242282007) - Chicago, IL _(Simplify)_
-
-## Nov 04, 04:40 AM ET
-
-- **Saronic**: [Enterprise Technology Intern - AI and Automation](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application?embed=true) - Austin, TX _(Simplify)_
-
