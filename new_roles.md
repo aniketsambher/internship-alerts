@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 07, 05:30 PM ET
+
+- **Snap**: [Software Engineer Intern, Summer 2027](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI-1) - 4 Locations _(careers page)_
+
 ## Dec 07, 11:35 AM ET
 
 - **Textron**: [Software Engineer 1 Intern](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) - Hunt Valley, Cockeysville, MD _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Waymo**: [Depot Automation Intern](https://careers.withwaymo.com/jobs?gh_jid=8350687) - SF _(Simplify)_
 - **Figma**: [PhD Intern - Software Engineer - Interaction Design](https://boards.greenhouse.io/figma/jobs/6241542004) - SF / NYC _(Simplify)_
 - **Wells Fargo**: [Software Engineer Intern](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Technology-Internship-Program_R-581607) - London, UK _(Simplify)_
-- **Baird**: [Automation & AI Solutions Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1) - Milwaukee, WI _(Simplify)_
-- **Logiqal**: [Quantum Error Correction and Architecture Intern](https://jobs.ashbyhq.com/logiqal/2ee3439f-b612-408e-ad7c-1012362c640f/application?embed=true) - Princeton, NJ _(Simplify)_
-
-## Nov 04, 11:05 AM ET
