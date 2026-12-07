@@ -1,5 +1,14 @@
 # New internships, newest first
 
+## Dec 07, 11:35 AM ET
+
+- **Textron**: [Software Engineer 1 Intern](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) - Hunt Valley, Cockeysville, MD _(Simplify)_
+- **Booz Allen**: [Quantum Computing Research Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831) - Washington, DC _(Simplify)_
+- **Booz Allen**: [Quantum Computing Research Intern - University](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832) - Washington, DC _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987) - Dublin, OH _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1) - Dublin, OH _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985) - Dublin, OH _(Simplify)_
+
 ## Dec 07, 05:35 AM ET
 
 - **Microsoft**: [Software Engineer Intern - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114913) - SF / Redmond, WA / NYC _(Simplify)_
@@ -1491,12 +1500,3 @@
 - **Logiqal**: [Quantum Error Correction and Architecture Intern](https://jobs.ashbyhq.com/logiqal/2ee3439f-b612-408e-ad7c-1012362c640f/application?embed=true) - Princeton, NJ _(Simplify)_
 
 ## Nov 04, 11:05 AM ET
-
-- **Nutanix**: [Software Engineer Intern](https://jobs.jobvite.com/nutanix/job/otr1Afwf?nl=1&nl=1&fr=false) - Cambridge, UK _(Simplify)_
-
-## Nov 04, 10:35 AM ET
-
-- **Roku**: [Software Engineer Intern](https://www.weareroku.com/jobs/8345967?gh_jid=8345967) - Manchester, UK _(Simplify)_
-- **Roku**: [Software Engineer Intern](https://www.weareroku.com/jobs/8345963?gh_jid=8345963) - Cambridge, UK _(Simplify)_
-- **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Software-Engineering-Intern---Roy-UT_R10259181) - Roy, UT _(Simplify)_
-- **Zebra Technologies**: [Systems Engineer Intern](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Germantown-Maryland/XMLNAME-2027-Summer-Internship--US----Systems-Engineer_JR103659) - Germantown, MD _(Simplify)_
