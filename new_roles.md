@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 07, 05:35 AM ET
+
+- **Microsoft**: [Software Engineer Intern - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114913) - SF / Redmond, WA / NYC _(Simplify)_
+
 ## Dec 06, 06:05 AM ET
 
 - **Intel**: [GPU Compiler Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517) - Hillsboro, OR / Folsom, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Roku**: [Software Engineer Intern](https://www.weareroku.com/jobs/8345963?gh_jid=8345963) - Cambridge, UK _(Simplify)_
 - **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Software-Engineering-Intern---Roy-UT_R10259181) - Roy, UT _(Simplify)_
 - **Zebra Technologies**: [Systems Engineer Intern](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Germantown-Maryland/XMLNAME-2027-Summer-Internship--US----Systems-Engineer_JR103659) - Germantown, MD _(Simplify)_
-- **Zebra Technologies**: [Software Engineer Intern - AI Features & Product Convergence](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Kennesaw-Georgia/XMLNAME-2027-Summer-Internship--US----Software-Engineer--AI-Features---Product-Convergence--Zebra-Task-Manager_JR103636) - Kennesaw, GA _(Simplify)_
-
-## Nov 04, 06:05 AM ET
-
