@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 08, 05:05 AM ET
+
+- **Thorlabs**: [Graduate Software Engineering Scholarship Programme Intern](https://apply.workable.com/thorlabs/j/B8F04DB426/apply) - Ely, UK _(Simplify)_
+
 ## Dec 07, 10:05 PM ET
 
 - **ByteDance**: [Software Engineer Intern - Infrastructure Distributed Storage](https://jobs.bytedance.com/en/position/7714139341548554501/detail) - San Jose, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Intercontinental Exchange**: [Trading System Development Intern](https://careers-ice.icims.com/jobs/14102/job?mobile=true&needsRedirect=false) - NYC _(Simplify)_
 - **Intercontinental Exchange**: [Software Engineer Intern - Java](https://careers-ice.icims.com/jobs/14078/job?mobile=true&needsRedirect=false) - Jacksonville, FL _(Simplify)_
 - **Intercontinental Exchange**: [Software Engineer Intern](https://careers-ice.icims.com/jobs/14075/job?mobile=true&needsRedirect=false) - Jacksonville, FL _(Simplify)_
-- **Intercontinental Exchange**: [Software Developer Intern](https://careers-ice.icims.com/jobs/14076/job?mobile=true&needsRedirect=false) - Jacksonville, FL _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75775/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
-- **General Dynamics Mission Systems**: [Engineer Intern - Multiple Teams](https://careers-gdms.icims.com/jobs/75636/job?mobile=true&needsRedirect=false) - United States _(Simplify)_
-- **General Dynamics Mission Systems**: [Engineer Intern](https://careers-gdms.icims.com/jobs/75533/job?mobile=true&needsRedirect=false) - Pittsfield, MA _(Simplify)_
