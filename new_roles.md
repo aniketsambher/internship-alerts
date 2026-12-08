@@ -1,5 +1,16 @@
 # New internships, newest first
 
+## Dec 08, 06:35 PM ET
+
+- **Williams International**: [Full Stack Developer Intern](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5) - Pontiac, MI _(Simplify)_
+- **Boston Scientific**: [Software Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602813542891) - Arden Hills, MN _(Simplify)_
+- **Lucid Motors**: [IT AI Engineering Intern](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) - Newark, CA _(Simplify)_
+- **ASML**: [Proto Operations Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) - Wilton, CT _(Simplify)_
+- **Viavi Solutions**: [Software Engineer Intern](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) - Indianapolis, IN _(Simplify)_
+- **The American Housing Corporation**: [Software Engineering Intern](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true) - Austin, TX _(Simplify)_
+- **Kentucky Farm Bureau**: [Application Programmer Analyst Intern](https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false) - Louisville, KY _(Simplify)_
+- **University of Nevada, Reno**: [Junior Web Developer Intern - Student Worker](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) - Reno, NV _(Simplify)_
+
 ## Dec 08, 06:05 PM ET
 
 - **Geoprobe Systems**: [Software Development Intern](https://apply.workable.com/geoprobe/j/C17B5D6E69/apply) - Salina, KS _(Simplify)_
@@ -1489,14 +1500,3 @@
 ## Nov 05, 11:16 AM ET
 
 - **JM Family**: [Software Analyst Intern](https://jmfamily.wd1.myworkdayjobs.com/jmfamily_external/job/Florida---Deerfield-Beach/Software-Analyst-Intern_JR105187) - Deerfield Beach, FL _(Simplify)_
-- **JM Family**: [Software Engineer Intern](https://jmfamily.wd1.myworkdayjobs.com/jmfamily_external/job/Florida---Deerfield-Beach/Software-Engineer-Intern_JR105199) - Deerfield Beach, FL _(Simplify)_
-
-## Nov 05, 10:35 AM ET
-
-- **Hearst**: [Software Engineer Intern](https://job-boards.greenhouse.io/hearst/jobs/4466334009) - Carmel, IN _(Simplify)_
-- **BiblioCommons**: [Junior Full-Stack Engineer Intern](https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72456) - Ontario, Canada _(Simplify)_
-- **BiblioCommons**: [Junior Full-Stack Engineer Intern](https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454) - Ontario, Canada _(Simplify)_
-- **Markel Group**: [AI Automation Intern](https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers/job/Woodland-Hills-CA/Markel-AI-Automation-Intern_R0024277) - Woodland Hills, LA _(Simplify)_
-
-## Nov 05, 09:25 AM ET
-
