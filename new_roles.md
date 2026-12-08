@@ -1,5 +1,20 @@
 # New internships, newest first
 
+## Dec 07, 07:05 PM ET
+
+- **RAVE Aerospace**: [Software Engineering Intern](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) - Brea, CA _(Simplify)_
+- **University of Phoenix**: [Application Engineer Intern](https://uop.avature.net/careers/JobDetail/26100) - Remote in USA _(Simplify)_
+- **Trace3**: [Software Engineer Intern](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) - Colorado Springs, CO _(Simplify)_
+- **Nebo**: [Full Stack Engineer Intern](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) - Atlanta, GA _(Simplify)_
+- **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499) - Boulder, CO _(Simplify)_
+- **HeartFlow**: [Software Development Intern - Reporting and Visualization](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) - SF _(Simplify)_
+- **Smartsheet**: [Software Engineering Intern - Table Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) - Bellevue, WA _(Simplify)_
+- **Samsung Research America**: [2027 Spring/Summer Intern - Memory and Personalization](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) - Mountain View, CA _(Simplify)_
+- **Pinterest**: [Software Engineer Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) - Remote in USA _(Simplify)_
+- **Ally Financial**: [Technology Intern - Software Engineering](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501) - Detroit, MI / Charlotte, NC _(Simplify)_
+- **Cooper Standard**: [AI & Digital Tools Intern - Fluids Product Development](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) - Northville, MI _(Simplify)_
+- **Parspec**: [Application Engineer Intern](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true) - San Mateo, CA _(Simplify)_
+
 ## Dec 07, 06:35 PM ET
 
 - **GM Financial**: [Robotic Process Automation Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) - Irving, TX _(Simplify)_
@@ -1485,18 +1500,3 @@
 - **Wolf & Company**: [AI & Automation Intern](https://career-portal-wolfandco.icims.com/jobs/1599/job?mobile=true&needsRedirect=false) - Boston, MA _(Simplify)_
 - **Barrios**: [Data and Computer Engineering/Computer Science Intern](https://careers-barrios.icims.com/jobs/2897/job?mobile=true&needsRedirect=false) - Houston, TX _(Simplify)_
 
-## Nov 05, 03:05 AM ET
-
-- **Blackhawk Network Holdings**: [Technology Intern](https://careers-blackhawknetwork.icims.com/jobs/26866/job?mobile=true&needsRedirect=false) - Coppell, TX _(Simplify)_
-
-## Nov 05, 02:35 AM ET
-
-- **SDSU Research Foundation**: [Computer Science Intern](https://careers-sdsurf.icims.com/jobs/21086/job?mobile=true&needsRedirect=false) - San Diego, CA _(Simplify)_
-- **Peraton**: [Mission Systems Software and Edge Computing Intern](https://careers-peraton.icims.com/jobs/172378/job?mobile=true&needsRedirect=false) - Oklahoma _(Simplify)_
-
-## Nov 04, 10:05 PM ET
-
-- **PayPal**: [Mobile Engineer Intern](https://paypal.eightfold.ai/careers/job/274922982818) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
-- **PayPal**: [Software Engineer Intern](https://paypal.eightfold.ai/careers/job/274922982814) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
-- **Zebra Technologies**: [Software Engineer Intern](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103657) - Holtsville, NY _(Simplify)_
-- **Leidos**: [Software Engineering & AI Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220) - Remote in USA / Shiloh, IL / Odenton, MD _(Simplify)_
