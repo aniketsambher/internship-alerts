@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 07, 09:35 PM ET
+
+- **Smartsheet**: [Software Engineering Intern - Vsactual](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) - Bellevue, WA _(Simplify)_
+- **Smartsheet**: [Software Engineer Intern - Find Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) - Bellevue, WA _(Simplify)_
+- **Bristol Myers Squibb**: [Agentic AI & Enterprise Workflow Automation Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336) - Remote in USA / Princeton, NJ _(Simplify)_
+
 ## Dec 07, 07:35 PM ET
 
 - **Synopsys**: [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19910) - Austin, TX _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **Docusign**: [Software Engineer Intern](https://careers.docusign.com/jobs/30488?icims=1) - Seattle, WA _(Simplify)_
 - **Docusign**: [Software Engineer Intern](https://careers.docusign.com/jobs/30496?icims=1) - Seattle, WA _(Simplify)_
 - **Constellation Energy**: [IT Development Intern](https://jobs.constellationenergy.com/jobs/140300?icims=1&lang=en-us) - San Diego, CA _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineer for Crypto & Cross Domain Solutions Intern](https://careers-gdms.icims.com/jobs/75477/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
-- **SimVentions**: [Software Development Intern](https://careers-simventions.icims.com/jobs/1631/job?mobile=true&needsRedirect=false) - Fredericksburg, VA _(Simplify)_
-
-## Nov 05, 03:35 AM ET
-
-- **General Dynamics Mission Systems**: [Software Engineering Intern](https://careers-gdms.icims.com/jobs/75128/job?mobile=true&needsRedirect=false) - Manassas, VA _(Simplify)_
