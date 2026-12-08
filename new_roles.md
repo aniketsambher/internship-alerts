@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 08, 10:35 AM ET
+
+- **Medpace**: [Software Development Co-op](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) - Cincinnati, OH _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994) - Dublin, OH _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996) - Dublin, OH _(Simplify)_
+
 ## Dec 08, 05:05 AM ET
 
 - **Thorlabs**: [Graduate Software Engineering Scholarship Programme Intern](https://apply.workable.com/thorlabs/j/B8F04DB426/apply) - Ely, UK _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75626/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
 - **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75752/job?mobile=true&needsRedirect=false) - Dedham, MA _(Simplify)_
 - **Intercontinental Exchange**: [Integration Intern](https://careers-ice.icims.com/jobs/14071/job?mobile=true&needsRedirect=false) - Jacksonville, FL _(Simplify)_
-- **Intercontinental Exchange**: [Regulatory Products Intern](https://careers-ice.icims.com/jobs/14101/job?mobile=true&needsRedirect=false) - NYC _(Simplify)_
-- **Intercontinental Exchange**: [Software Engineering Intern](https://careers-ice.icims.com/jobs/14077/job?mobile=true&needsRedirect=false) - Jacksonville, FL _(Simplify)_
-- **Intercontinental Exchange**: [Software Engineer Intern](https://careers-ice.icims.com/jobs/14105/job?mobile=true&needsRedirect=false) - NYC _(Simplify)_
-- **Intercontinental Exchange**: [Trading System Development Intern](https://careers-ice.icims.com/jobs/14102/job?mobile=true&needsRedirect=false) - NYC _(Simplify)_
-- **Intercontinental Exchange**: [Software Engineer Intern - Java](https://careers-ice.icims.com/jobs/14078/job?mobile=true&needsRedirect=false) - Jacksonville, FL _(Simplify)_
-- **Intercontinental Exchange**: [Software Engineer Intern](https://careers-ice.icims.com/jobs/14075/job?mobile=true&needsRedirect=false) - Jacksonville, FL _(Simplify)_
