@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 08, 11:35 AM ET
+
+- **Marmon Holdings**: [AI Development Intern - Data Services](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) - Chicago, IL _(Simplify)_
+
 ## Dec 08, 11:05 AM ET
 
 - **Innovative Defense Technologies**: [Tactical Software Engineer Intern](https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq) - Mt Laurel Township, NJ _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 ## Nov 05, 04:05 AM ET
 
-- **Constellation Energy**: [Renewable Energy Intern](https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us) - Houston, TX _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/78349/job?mobile=true&needsRedirect=false) - Port Orchard, WA _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75755/job?mobile=true&needsRedirect=false) - Taunton, MA _(Simplify)_
-- **General Dynamics Mission Systems**: [Engineer Intern - Multiple Teams](https://careers-gdms.icims.com/jobs/76785/job?mobile=true&needsRedirect=false) - United States _(Simplify)_
