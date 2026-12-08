@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 08, 04:30 PM ET
+
+- **LinkedIn**: [Information Security Engineering Intern (Detection & Response), Summer 2027](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249) - Sunnyvale, CA, United States _(careers page)_
+
 ## Dec 08, 11:35 AM ET
 
 - **Marmon Holdings**: [AI Development Intern - Data Services](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) - Chicago, IL _(Simplify)_
@@ -1495,8 +1499,4 @@
 - **IBM**: [Software Engineer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=140102) - Austin, US _(careers page)_
 
 ## Nov 05, 04:35 AM ET
-
-- **Susquehanna International Group**: [Technology Co-op](https://careers-sig.icims.com/jobs/11654/job?mobile=true&needsRedirect=false) - Bala Cynwyd, PA _(Simplify)_
-
-## Nov 05, 04:05 AM ET
 
