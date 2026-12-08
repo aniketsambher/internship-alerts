@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 08, 06:05 PM ET
+
+- **Geoprobe Systems**: [Software Development Intern](https://apply.workable.com/geoprobe/j/C17B5D6E69/apply) - Salina, KS _(Simplify)_
+
 ## Dec 08, 04:30 PM ET
 
 - **LinkedIn**: [Information Security Engineering Intern (Detection & Response), Summer 2027](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249) - Sunnyvale, CA, United States _(careers page)_
@@ -1495,8 +1499,4 @@
 - **Markel Group**: [AI Automation Intern](https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers/job/Woodland-Hills-CA/Markel-AI-Automation-Intern_R0024277) - Woodland Hills, LA _(Simplify)_
 
 ## Nov 05, 09:25 AM ET
-
-- **IBM**: [Software Engineer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=140102) - Austin, US _(careers page)_
-
-## Nov 05, 04:35 AM ET
 
