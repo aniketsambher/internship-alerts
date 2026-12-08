@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 07, 07:35 PM ET
+
+- **Synopsys**: [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19910) - Austin, TX _(Simplify)_
+- **Woven**: [Software Engineer Intern - Data Search](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587/apply) - London, UK _(Simplify)_
+- **Proofpoint**: [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) - Toronto, ON, Canada / Pittsburgh, PA / Draper, UT _(Simplify)_
+- **Proofpoint**: [AI Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099) - Sunnyvale, CA _(Simplify)_
+- **Bristol Myers Squibb**: [Data Science Intern - Data Science - Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) - Cambridge, MA / Princeton, NJ _(Simplify)_
+
 ## Dec 07, 07:05 PM ET
 
 - **RAVE Aerospace**: [Software Engineering Intern](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) - Brea, CA _(Simplify)_
@@ -1492,11 +1500,3 @@
 ## Nov 05, 03:35 AM ET
 
 - **General Dynamics Mission Systems**: [Software Engineering Intern](https://careers-gdms.icims.com/jobs/75128/job?mobile=true&needsRedirect=false) - Manassas, VA _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineering Intern](https://careers-gdms.icims.com/jobs/75131/job?mobile=true&needsRedirect=false) - Lakewood, OH _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75040/job?mobile=true&needsRedirect=false) - Colorado Springs, CO / Huntsville, AL _(Simplify)_
-- **IDeaS**: [Software Developer Intern](https://ideas-sas.icims.com/jobs/42665/job?mobile=true&needsRedirect=false) - Bloomington, MN _(Simplify)_
-- **Alaska Air Group**: [VR Development Intern](https://corporatejobs-alaskaair.icims.com/jobs/21281/job?mobile=true&needsRedirect=false) - Renton, WA _(Simplify)_
-- **Alaska Air Group**: [Software Engineer Intern](https://corporatejobs-alaskaair.icims.com/jobs/21277/job?mobile=true&needsRedirect=false) - SeaTac, WA _(Simplify)_
-- **Wolf & Company**: [AI & Automation Intern](https://career-portal-wolfandco.icims.com/jobs/1599/job?mobile=true&needsRedirect=false) - Boston, MA _(Simplify)_
-- **Barrios**: [Data and Computer Engineering/Computer Science Intern](https://careers-barrios.icims.com/jobs/2897/job?mobile=true&needsRedirect=false) - Houston, TX _(Simplify)_
-
