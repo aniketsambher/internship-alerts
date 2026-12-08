@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 07, 10:05 PM ET
+
+- **ByteDance**: [Software Engineer Intern - Infrastructure Distributed Storage](https://jobs.bytedance.com/en/position/7714139341548554501/detail) - San Jose, CA _(Simplify)_
+
 ## Dec 07, 09:35 PM ET
 
 - **Smartsheet**: [Software Engineering Intern - Vsactual](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) - Bellevue, WA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75775/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
 - **General Dynamics Mission Systems**: [Engineer Intern - Multiple Teams](https://careers-gdms.icims.com/jobs/75636/job?mobile=true&needsRedirect=false) - United States _(Simplify)_
 - **General Dynamics Mission Systems**: [Engineer Intern](https://careers-gdms.icims.com/jobs/75533/job?mobile=true&needsRedirect=false) - Pittsfield, MA _(Simplify)_
-- **Docusign**: [Software Engineer Intern](https://careers.docusign.com/jobs/30470?icims=1) - Chicago, IL _(Simplify)_
-- **Docusign**: [Software Engineer Intern](https://careers.docusign.com/jobs/30488?icims=1) - Seattle, WA _(Simplify)_
-- **Docusign**: [Software Engineer Intern](https://careers.docusign.com/jobs/30496?icims=1) - Seattle, WA _(Simplify)_
-- **Constellation Energy**: [IT Development Intern](https://jobs.constellationenergy.com/jobs/140300?icims=1&lang=en-us) - San Diego, CA _(Simplify)_
