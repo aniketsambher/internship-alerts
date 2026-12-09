@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 09, 03:05 AM ET
+
+- **Emerson Electric**: [Cloud Software Engineer Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) - Austin, TX _(Simplify)_
+
 ## Dec 08, 07:35 PM ET
 
 - **GEICO**: [TDP Software and AI Intern](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) - Palo Alto, CA / NYC / Bethesda, MD _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Palantir**: [Software Engineer Intern - Sovereign AI Systems](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) - NYC _(Simplify)_
 - **Palantir**: [Software Engineer Intern - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply) - London, UK _(Simplify)_
-- **Lumbermen's**: [Software Developer Intern](https://job-boards.greenhouse.io/lumbermens/jobs/5474346008) - Grand Rapids, MI _(Simplify)_
-- **CrowdStrike**: [Intelligence Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Intelligence-Intern---Summer-2027_R30605) - Arlington County, Arlington, VA _(Simplify)_
-- **Shield AI**: [Software Engineer Intern Co-op](https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true) - Dallas, TX _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380650) - Atlanta, GA _(Simplify)_
