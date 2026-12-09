@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 09, 06:45 PM ET
+
+- **IBM**: [Software Developer Intern 2027 SVL](https://careers.ibm.com/careers/JobDetail?jobId=133139) - San Jose, US _(careers page)_
+
 ## Dec 09, 06:35 PM ET
 
 - **Amazon**: [Robotics Software Development Engineer Intern](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) - Toronto, ON, Canada _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Waymo**: [Software Engineer Intern](https://careers.withwaymo.com/jobs?gh_jid=8350832) - SF _(Simplify)_
 - **T-Mobile**: [Software Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380734) - Overland Park, KS _(Simplify)_
 - **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380739) - Overland Park, KS _(Simplify)_
-- **SAS**: [Data Scientist Intern](https://careers-sas.icims.com/jobs/42786/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
-
-## Nov 06, 10:35 AM ET
-
