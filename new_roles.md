@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 09, 06:35 AM ET
+
+- **Ascension**: [Technology Analyst Intern](https://jobs.ascension.org/us/en/job/33927) - Remote in USA _(Simplify)_
+- **Javelin Global Commodities**: [Software Engineering Intern](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply) - London, UK _(Simplify)_
+
 ## Dec 09, 03:05 AM ET
 
 - **Emerson Electric**: [Cloud Software Engineer Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) - Austin, TX _(Simplify)_
@@ -1495,8 +1500,3 @@
 ## Nov 05, 09:35 PM ET
 
 - **Light & Wonder**: [Software Engineer Intern](https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Reno-NV/Intern-Software-Engineering_R322885) - Reno, NV _(Simplify)_
-
-## Nov 05, 07:05 PM ET
-
-- **Palantir**: [Software Engineer Intern - Sovereign AI Systems](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) - NYC _(Simplify)_
-- **Palantir**: [Software Engineer Intern - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply) - London, UK _(Simplify)_
