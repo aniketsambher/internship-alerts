@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 08, 07:35 PM ET
+
+- **GEICO**: [TDP Software and AI Intern](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) - Palo Alto, CA / NYC / Bethesda, MD _(Simplify)_
+- **Generac**: [Software Engineer Co-op](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063) - Toronto, ON, Canada _(Simplify)_
+
 ## Dec 08, 07:05 PM ET
 
 - **Tesla**: [Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering](https://www.tesla.com/careers/search/job/291577) - Palo Alto, CA / Fremont, CA / California _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **CrowdStrike**: [Intelligence Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Intelligence-Intern---Summer-2027_R30605) - Arlington County, Arlington, VA _(Simplify)_
 - **Shield AI**: [Software Engineer Intern Co-op](https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true) - Dallas, TX _(Simplify)_
 - **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380650) - Atlanta, GA _(Simplify)_
-- **Apex**: [Ground Software Intern - Spring or Summer 2027](https://jobs.ashbyhq.com/apex-technology-inc/2d5ad921-241f-4e7a-b9ff-9d01763da88c/application?embed=true) - LA _(Simplify)_
-
-## Nov 05, 06:35 PM ET
-
-- **Cintas**: [IT Intern – Engineer - Customer Channels](https://careers.cintas.com/job/Mason-IT-Intern-Engineer-Customer-Channels-OH-45040/1448146400/?ats=successfactors) - Mason, OH _(Simplify)_
