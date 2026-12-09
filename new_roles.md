@@ -1,5 +1,16 @@
 # New internships, newest first
 
+## Dec 09, 06:35 PM ET
+
+- **Amazon**: [Robotics Software Development Engineer Intern](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) - Toronto, ON, Canada _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983) - Dublin, OH _(Simplify)_
+- **Roche**: [RDS Sequencing Network Intern - Sequencing Software Chapter](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) - Santa Clara, CA _(Simplify)_
+- **Hypercubic**: [Software Engineer Intern - Backend](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f/application?embed=true) - SF _(Simplify)_
+- **Goaly**: [Applied AI Engineer Intern](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) - Palo Alto, CA _(Simplify)_
+- **Magna**: [AI & Business Process Improvement Intern](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) - Highland Park, MI _(Simplify)_
+- **Baxter International**: [Digital Applications SW-Systems Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) - Raleigh, NC _(Simplify)_
+- **Booz Allen**: [Software Developer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033) - McLean, VA _(Simplify)_
+
 ## Dec 09, 11:05 AM ET
 
 - **Systems Planning and Analysis**: [Full Stack AI Developer Intern](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) - Alexandria, VA _(Simplify)_
@@ -1489,14 +1500,3 @@
 
 ## Nov 06, 10:35 AM ET
 
-- **Tinder**: [iOS Engineer Intern](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply) - Palo Alto, CA / LA _(Simplify)_
-- **Tinder**: [Backend Engineer Intern](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply) - Palo Alto, CA / LA _(Simplify)_
-- **Tinder**: [Android Engineer Intern](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d/apply) - LA _(Simplify)_
-- **The New York Times**: [Interactive News Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751790005) - NYC _(Simplify)_
-
-## Nov 06, 06:05 AM ET
-
-- **Ryan**: [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1) - North York, ON, Canada _(Simplify)_
-- **Ryan**: [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) - North York, ON, Canada _(Simplify)_
-
-## Nov 06, 03:05 AM ET
