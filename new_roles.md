@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 09, 11:05 AM ET
+
+- **Systems Planning and Analysis**: [Full Stack AI Developer Intern](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) - Alexandria, VA _(Simplify)_
+- **OCLC**: [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) - Dublin, OH _(Simplify)_
+- **QTS**: [Software Product Development Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684) - Ashburn, VA _(Simplify)_
+- **Booz Allen**: [Systems Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672) - Fort Walton Beach, FL _(Simplify)_
+
 ## Dec 09, 10:35 AM ET
 
 - **iCapital Network**: [Post-Investments Technology Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002) - NYC _(Simplify)_
@@ -1493,10 +1500,3 @@
 - **Ryan**: [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) - North York, ON, Canada _(Simplify)_
 
 ## Nov 06, 03:05 AM ET
-
-- **ASM International**: [Product Intelligence Engineering Intern - AI/ML](https://www.asm.com/open-vacancies/?gh_jid=5029228101) - Phoenix, AZ _(Simplify)_
-
-## Nov 05, 10:05 PM ET
-
-- **Zoox**: [Software Engineer Intern - Software Systems](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply) - Foster City, CA _(Simplify)_
-- **Zoox**: [Software Engineer Intern - Software Platforms & Product](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply) - Foster City, CA _(Simplify)_
