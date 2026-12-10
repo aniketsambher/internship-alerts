@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 10, 11:35 AM ET
+
+- **Universal Health Services**: [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) - King of Prussia, PA _(Simplify)_
+
 ## Dec 10, 11:05 AM ET
 
 - **ClearEdge**: [Software Engineer Intern - Artificial Intelligence/Machine Learning](https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply) - Annapolis Junction, MD _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Zoox**: [AI Workflows & Safety Decision Making Intern](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1/apply) - Foster City, CA _(Simplify)_
 
 ## Nov 06, 09:35 PM ET
-
-- **TikTok**: [Software Engineer Intern](https://lifeattiktok.com/search/7705012688944810245) - San Jose, CA _(Simplify)_
-
-## Nov 06, 07:05 PM ET
