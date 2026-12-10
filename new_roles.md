@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 09, 09:35 PM ET
+
+- **AstraZeneca**: [Research Assistant Intern - AI Drug Discovery in Preclinical Hematology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) - Cambridge, MA _(Simplify)_
+
 ## Dec 09, 07:35 PM ET
 
 - **DFX5**: [AWS Developer Intern](https://dfx5hq.bamboohr.com/careers/69/) - Toronto, ON, Canada _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380917) - Bellevue, WA _(Simplify)_
 - **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380768) - Bellevue, WA _(Simplify)_
 - **Notion**: [Software Engineer Intern - Frontend](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true) - NYC _(Simplify)_
-- **Notion**: [Software Engineer Intern - iOS](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application?embed=true) - NYC _(Simplify)_
-
-## Nov 06, 06:35 PM ET
-
