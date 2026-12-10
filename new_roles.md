@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 10, 06:35 PM ET
+
+- **Southwest Power Pool**: [IT Corporate Applications Internship - Programmer/Developer](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) - Little Rock, AR _(Simplify)_
+- **Samsung Research America**: [Software Engineer Intern - Knox Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) - Mountain View, CA _(Simplify)_
+- **Smartsheet**: [Software Engineer Intern - Resource Management Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) - Bellevue, WA _(Simplify)_
+- **General Dynamics Mission Systems**: [Systems Engineer Intern](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) - Dedham, MA _(Simplify)_
+
 ## Dec 10, 11:35 AM ET
 
 - **Universal Health Services**: [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) - King of Prussia, PA _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 ## Nov 07, 03:05 AM ET
 
-- **Category Labs**: [Research Intern](https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075/application?embed=true) - NYC _(Simplify)_
-
-## Nov 06, 10:05 PM ET
-
-- **Zoox**: [AI Workflows & Safety Decision Making Intern](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1/apply) - Foster City, CA _(Simplify)_
-
-## Nov 06, 09:35 PM ET
