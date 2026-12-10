@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 10, 11:05 AM ET
+
+- **ClearEdge**: [Software Engineer Intern - Artificial Intelligence/Machine Learning](https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply) - Annapolis Junction, MD _(Simplify)_
+- **Royal Bank of Canada**: [Wealth Management Technology/Developer Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) - Toronto, ON, Canada / Vancouver, BC, Canada _(Simplify)_
+- **Johnson Controls**: [Software Engineer Intern](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) - Glendale, WI _(Simplify)_
+
 ## Dec 10, 12:45 AM ET
 
 - **IBM**: [Software Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=148480) - Multiple Cities _(careers page)_
@@ -1494,9 +1500,3 @@
 - **TikTok**: [Software Engineer Intern](https://lifeattiktok.com/search/7705012688944810245) - San Jose, CA _(Simplify)_
 
 ## Nov 06, 07:05 PM ET
-
-- **Enovation Controls**: [Manufacturing Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416) - Tulsa, OK _(Simplify)_
-- **Niural**: [AI Product Operator Intern](https://jobs.ashbyhq.com/niural/0daacf58-a15d-4c6f-bfa0-0fc069e4956e/application?embed=true) - NYC _(Simplify)_
-- **Keysight Technologies**: [Agentic AI PhD Intern - Autonomous AI Agent](https://jobs.keysight.com/jobs/54741?icims=1&lang=en-us) - Santa Rosa, CA / Calabasas, CA _(Simplify)_
-- **L.L.Bean**: [Software Developer Intern](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Freeport-ME/Software-Developer-Intern--Summer-2027-_JR11274-1) - Freeport, ME _(Simplify)_
-- **T-Mobile**: [AI Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ381198) - Bellevue, WA _(Simplify)_
