@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 09, 07:35 PM ET
+
+- **DFX5**: [AWS Developer Intern](https://dfx5hq.bamboohr.com/careers/69/) - Toronto, ON, Canada _(Simplify)_
+- **ViaSat**: [Full-Stack Software Engineer Intern](https://careers.viasat.com/jobs/13019?icims=1&lang=en-us) - Carlsbad, CA _(Simplify)_
+- **Waymo**: [Software Engineer Intern - Multiple Teams](https://careers.withwaymo.com/jobs?gh_jid=8465430) - Mountain View, CA _(Simplify)_
+- **Smartsheet**: [Software Engineer Intern - Agent Engineering](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) - Bellevue, WA _(Simplify)_
+
 ## Dec 09, 07:05 PM ET
 
 - **Halyard**: [AI Operator Co-op](https://halyard.bamboohr.com/careers/171/) - Toronto, ON, Canada _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 ## Nov 06, 06:35 PM ET
 
-- **Deeplocal**: [Creative Technology Intern](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) - Pittsburgh, PA _(Simplify)_
-- **Docusign**: [Agentic AI Engineer Intern](https://careers.docusign.com/jobs/30587?icims=1&lang=en-us) - SF _(Simplify)_
-- **The New York Times**: [Backend Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751973005) - NYC _(Simplify)_
-- **The New York Times**: [Android Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751917005) - NYC _(Simplify)_
-- **The New York Times**: [Full-Stack Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751907005) - NYC _(Simplify)_
-- **The New York Times**: [Frontend Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751909005) - NYC _(Simplify)_
-- **The New York Times**: [iOS Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751919005) - NYC _(Simplify)_
