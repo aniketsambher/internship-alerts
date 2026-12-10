@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 10, 12:45 AM ET
+
+- **IBM**: [Software Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=148480) - Multiple Cities _(careers page)_
+
 ## Dec 09, 09:35 PM ET
 
 - **AstraZeneca**: [Research Assistant Intern - AI Drug Discovery in Preclinical Hematology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) - Cambridge, MA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Keysight Technologies**: [Agentic AI PhD Intern - Autonomous AI Agent](https://jobs.keysight.com/jobs/54741?icims=1&lang=en-us) - Santa Rosa, CA / Calabasas, CA _(Simplify)_
 - **L.L.Bean**: [Software Developer Intern](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Freeport-ME/Software-Developer-Intern--Summer-2027-_JR11274-1) - Freeport, ME _(Simplify)_
 - **T-Mobile**: [AI Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ381198) - Bellevue, WA _(Simplify)_
-- **T-Mobile**: [AI Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765) - Bellevue, WA _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380917) - Bellevue, WA _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380768) - Bellevue, WA _(Simplify)_
-- **Notion**: [Software Engineer Intern - Frontend](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true) - NYC _(Simplify)_
