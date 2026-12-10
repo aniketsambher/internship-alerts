@@ -1,5 +1,19 @@
 # New internships, newest first
 
+## Dec 09, 07:05 PM ET
+
+- **Halyard**: [AI Operator Co-op](https://halyard.bamboohr.com/careers/171/) - Toronto, ON, Canada _(Simplify)_
+- **M.C. Dean**: [Software Engineer Intern](https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us) - Tysons, VA _(Simplify)_
+- **Forward Networks**: [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) - Santa Clara, CA _(Simplify)_
+- **Forward Networks**: [Software Engineer Intern - Java - Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) - Santa Clara, CA _(Simplify)_
+- **Forward Networks**: [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) - Santa Clara, CA _(Simplify)_
+- **General Dynamics Mission Systems**: [Engineer Intern](https://careers-gdms.icims.com/jobs/85035/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
+- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/88962/job?mobile=true&needsRedirect=false) - Dedham, MA _(Simplify)_
+- **General Dynamics Mission Systems**: [Software Intern Engineer for Crypto and Cross Domain Solutions](https://careers-gdms.icims.com/jobs/88302/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
+- **Motorola Solutions**: [Software Engineer Co-op](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169) - Gatineau, QC, Canada _(Simplify)_
+- **Leidos**: [Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836) - Lawton, OK _(Simplify)_
+- **Axon**: [Software Engineer Intern](https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003) - Boston, MA / Seattle, WA _(Simplify)_
+
 ## Dec 09, 06:45 PM ET
 
 - **IBM**: [Software Developer Intern 2027 SVL](https://careers.ibm.com/careers/JobDetail?jobId=133139) - San Jose, US _(careers page)_
@@ -1486,17 +1500,3 @@
 - **The New York Times**: [Full-Stack Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751907005) - NYC _(Simplify)_
 - **The New York Times**: [Frontend Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751909005) - NYC _(Simplify)_
 - **The New York Times**: [iOS Engineer Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751919005) - NYC _(Simplify)_
-- **DataRobot**: [Software Design Engineer Intern](https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764) - Boston, MA / Seattle, WA / SF / Ontario, Canada _(Simplify)_
-- **Leidos**: [AI/Automation Development Intern - Assessment & Authorization](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00195319) - Remote in USA _(Simplify)_
-- **KLA**: [Software Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642954) - Milpitas, CA _(Simplify)_
-- **KLA Corporation**: [Software Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Intern_2642954-1) - Milpitas, CA _(Simplify)_
-
-## Nov 06, 11:30 AM ET
-
-- **Samsara**: [Software Engineering Internship - San Francisco ](https://www.samsara.com/company/careers/roles/8358786?gh_jid=8358786) - San Francisco - SF9 _(careers page)_
-
-## Nov 06, 11:05 AM ET
-
-- **Waymo**: [Software Engineer Intern](https://careers.withwaymo.com/jobs?gh_jid=8350832) - SF _(Simplify)_
-- **T-Mobile**: [Software Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380734) - Overland Park, KS _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380739) - Overland Park, KS _(Simplify)_
