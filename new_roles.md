@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 11, 10:35 AM ET
+
+- **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) - Chantilly, VA _(Simplify)_
+
 ## Dec 11, 06:35 AM ET
 
 - **Universal Health Services**: [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) - King of Prussia, PA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **GE Vernova**: [Energy Optimization Software Engineer Intern - Summer 2027](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Energy-Optimization-Software-Engineer-Intern---Summer-2027_R5050022-2) - Bellevue, WA _(Simplify)_
 - **GE Vernova**: [Energy Optimization Software Engineer Intern - Summer 2027](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Energy-Optimization-Software-Engineer-Intern---Summer-2027_R5050022-1) - Bellevue, WA _(Simplify)_
 
-## Nov 09, 07:05 PM ET
-
-- **Cirrus Logic**: [Applied AI Engineering Intern](https://jobs.eu.lever.co/cirrus/beaa562f-5ec2-447f-8175-8a2833a401d8/apply) - Austin, TX _(Simplify)_
-- **DreamWorks Animation**: [Software Engineer Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459) - NYC _(Simplify)_
