@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 11, 11:35 AM ET
+
+- **Amazon**: [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) - Edinburgh, UK _(Simplify)_
+
 ## Dec 11, 11:05 AM ET
 
 - **Genius Sports**: [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003) - NYC _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **REGENT**: [Mission Software Engineering Intern](https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application?embed=true) - North Kingstown, RI _(Simplify)_
 - **Altera**: [Software Engineer Intern](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer----Intern_R03414) - Toronto, ON, Canada _(Simplify)_
-- **Trimble**: [Software Engineer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineer-Intern_R58171) - Portland, OR _(Simplify)_
-
-## Nov 09, 09:35 PM ET
-
