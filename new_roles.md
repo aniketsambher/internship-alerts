@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 11, 12:40 PM ET
+
+- **IBM**: [Data Science and AI Intern - Austin 2027](https://careers.ibm.com/careers/JobDetail?jobId=149123) - Austin, US _(careers page)_
+
 ## Dec 11, 11:35 AM ET
 
 - **Amazon**: [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) - Edinburgh, UK _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Auburn University**: [Information Technology Co-op](https://jobs.auburn.edu/jobs/9874?icims=1&lang=en-us) - Auburn, AL _(Simplify)_
 - **Auburn University**: [Student Web Development Assistant Intern](https://jobs.auburn.edu/jobs/9684?icims=1&lang=en-us) - Alabama _(Simplify)_
 
-## Nov 09, 10:05 PM ET
-
-- **REGENT**: [Mission Software Engineering Intern](https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application?embed=true) - North Kingstown, RI _(Simplify)_
-- **Altera**: [Software Engineer Intern](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer----Intern_R03414) - Toronto, ON, Canada _(Simplify)_
