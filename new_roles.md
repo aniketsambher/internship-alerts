@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 11, 06:05 AM ET
+
+- **Allianz**: [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) - Minneapolis, MN _(Simplify)_
+
 ## Dec 11, 05:35 AM ET
 
 - **Atlas Copco Group**: [Applications Engineer Intern - AI](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) - Houston, TX _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Scout Motors**: [Digital Products Intern](https://job-boards.greenhouse.io/scoutmotors/jobs/5287137007) - Charlotte, NC _(Simplify)_
 - **DreamWorks Animation**: [Media Tech: Product & Engineering Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809) - NYC _(Simplify)_
 - **DreamWorks Animation**: [Digital Transformation AR/VR Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000160647460) - Universal City, LA _(Simplify)_
-- **UiPath**: [AI Engineer Intern](https://jobs.ashbyhq.com/uipath/f6857594-645c-4833-aa5b-763e9759b555/application?embed=true) - Bellevue, WA _(Simplify)_
-- **UiPath**: [Software Engineer Intern](https://jobs.ashbyhq.com/uipath/4983eab7-099d-4c77-9a5a-8dde72084c04/application?embed=true) - Bellevue, WA _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/79755/job?mobile=true&needsRedirect=false) - Manassas, VA _(Simplify)_
-- **ASML**: [AI Engineer Co-op Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Co-Op--AI-Engineer_J-00355628) - San Diego, CA _(Simplify)_
