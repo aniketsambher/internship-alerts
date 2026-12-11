@@ -1,5 +1,14 @@
 # New internships, newest first
 
+## Dec 10, 07:05 PM ET
+
+- **IDEMIA**: [Full Stack Software Engineer Intern](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) - Eden Prairie, MN _(Simplify)_
+- **Tactile Medical**: [Integration Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) - Minneapolis, MN _(Simplify)_
+- **Sphere Entertainment Co.**: [Technology Operations Graduate Student Associate Intern](https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007) - Burbank, CA _(Simplify)_
+- **Winklevoss Capital**: [Software Engineer Intern](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true) - NYC _(Simplify)_
+- **AeroVironment**: [Software Quality Assurance Engineering Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) - Melbourne, FL _(Simplify)_
+- **Amentum**: [Software Programmer Intern](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0177692) - Tullahoma, TN _(Simplify)_
+
 ## Dec 10, 06:35 PM ET
 
 - **Southwest Power Pool**: [IT Corporate Applications Internship - Programmer/Developer](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) - Little Rock, AR _(Simplify)_
@@ -1491,12 +1500,3 @@
 - **CIBC**: [Associate Technology Leadership Advancement Program Intern](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-Technology-Leadership-Advancement-Program---Summer-2027_2623078-1) - Toronto, ON, Canada _(Simplify)_
 
 ## Nov 08, 06:35 PM ET
-
-- **Shield AI**: [Engineer 2 New Grad - Multiple Teams](https://jobs.lever.co/shieldai/88f7b66e-3412-40c8-b74d-aafc462405ff/apply) - Washington, DC _(Simplify)_
-
-## Nov 07, 05:35 AM ET
-
-- **West Monroe**: [Software Engineering Consultant Intern - AI Concentration](https://westmonroe.com/careers/job-details-students?gh_jid=6183029004) - Seattle, WA _(Simplify)_
-
-## Nov 07, 03:05 AM ET
-
