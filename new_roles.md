@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 10, 09:35 PM ET
+
+- **Planet Labs**: [Software Engineer Intern - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) - SF _(Simplify)_
+- **Booz Allen**: [Systems Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) - Fort Walton Beach, FL _(Simplify)_
+
 ## Dec 10, 07:35 PM ET
 
 - **General Dynamics Information Technology**: [Cloud Developer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) - Falls Church, VA _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Zoetis Services**: [AI Assistant Development Intern](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1) - Parsippany-Troy Hills, NJ _(Simplify)_
 
 ## Nov 09, 06:30 PM ET
-
-- **IBM**: [Cloud Developer Intern - Storage - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=131207) - Austin, US _(careers page)_
-
-## Nov 09, 11:06 AM ET
-
