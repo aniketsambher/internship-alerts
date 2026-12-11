@@ -1,5 +1,16 @@
 # New internships, newest first
 
+## Dec 10, 07:35 PM ET
+
+- **General Dynamics Information Technology**: [Cloud Developer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) - Falls Church, VA _(Simplify)_
+- **General Dynamics Information Technology**: [Software Development Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) - Chantilly, VA _(Simplify)_
+- **Royal Bank of Canada**: [Software Developer Co-op](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849) - Toronto, ON, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Technology & Operations Co-op - Technical Systems Analyst](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) - Toronto, ON, Canada _(Simplify)_
+- **FormFactor**: [Automation Software Engineer Intern](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588) - Livermore, CA _(Simplify)_
+- **Royal Bank of Canada**: [Software Developer Co-op](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627) - Montreal, QC, Canada / Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada _(Simplify)_
+- **Leidos**: [Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Engineering-Intern_R-00198842) - Lawton, OK _(Simplify)_
+- **Proofpoint**: [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) - Toronto, ON, Canada _(Simplify)_
+
 ## Dec 10, 07:05 PM ET
 
 - **IDEMIA**: [Full Stack Software Engineer Intern](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) - Eden Prairie, MN _(Simplify)_
@@ -1489,14 +1500,3 @@
 
 ## Nov 09, 11:06 AM ET
 
-- **Citi**: [Summer Analyst Intern - Application Development](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Technology---Application-Development--Summer-Analyst--United-Kingdom---London--2027_261007037) - London, UK _(Simplify)_
-- **Atrium Hospitality**: [AI & Automation Intern](https://atriumhospitality.wd5.myworkdayjobs.com/atriumhospitality/job/Alpharetta-GA/AI---Automation-Intern_R50811) - Alpharetta, GA _(Simplify)_
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020) - Sterling, VA _(Simplify)_
-
-## Nov 09, 10:35 AM ET
-
-- **General Dynamics Mission Systems**: [Full-Stack Application Development Intern](https://careers-gdms.icims.com/jobs/75971/job?mobile=true&needsRedirect=false) - Chantilly, VA / Pittsfield, MA / Scottsdale, AZ _(Simplify)_
-- **General Dynamics Mission Systems**: [Full-Stack Software Engineer Intern](https://careers-gdms.icims.com/jobs/75970/job?mobile=true&needsRedirect=false) - Chantilly, VA / Pittsfield, MA / Scottsdale, AZ _(Simplify)_
-- **CIBC**: [Associate Technology Leadership Advancement Program Intern](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-Technology-Leadership-Advancement-Program---Summer-2027_2623078-1) - Toronto, ON, Canada _(Simplify)_
-
-## Nov 08, 06:35 PM ET
