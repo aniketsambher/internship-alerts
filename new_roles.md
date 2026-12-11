@@ -1,5 +1,17 @@
 # New internships, newest first
 
+## Dec 11, 06:35 PM ET
+
+- **APEX Analytix**: [Application Developer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) - Greensboro, NC _(Simplify)_
+- **Smartsheet**: [Software Engineer Intern - AI Experience Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) - Bellevue, WA _(Simplify)_
+- **Mastercard**: [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) - Toronto, ON, Canada _(Simplify)_
+- **KLA**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) - Ann Arbor, MI _(Simplify)_
+- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437) - Atlanta, GA _(Simplify)_
+- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171) - Overland Park, KS _(Simplify)_
+- **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952) - Melbourne, FL _(Simplify)_
+- **T-Mobile**: [Fintech Platforms Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) - Frisco, TX _(Simplify)_
+- **Genentech**: [Technical Development Intern - Pharma - Engineering and Computer Science Focus](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522) - South SF _(Simplify)_
+
 ## Dec 11, 12:40 PM ET
 
 - **IBM**: [Data Science and AI Intern - Austin 2027](https://careers.ibm.com/careers/JobDetail?jobId=149123) - Austin, US _(careers page)_
@@ -1487,16 +1499,4 @@
 
 - **Selective Insurance**: [IT Claims Application Delivery Intern](https://jobs.selective.com/jobs/5750?icims=1&lang=en-us) - Charlotte, NC _(Simplify)_
 - **Selective Insurance**: [IT Commercial Lines Summer Intern](https://jobs.selective.com/jobs/5701?icims=1&lang=en-us) - Charlotte, NC / Hartford, CT _(Simplify)_
-
-## Nov 10, 03:05 AM ET
-
-- **Trilogy Health Services**: [Information Systems Developer of AI and Automated Solutions Intern](https://jobs.trilogyhs.com/jobs/214624?icims=1&lang=en-us) - Louisville, KY _(Simplify)_
-- **Republic Finance**: [React Developer Intern](https://jobs.republicfinance.com/jobs/15411?icims=1&lang=en-us) - Plano, TX _(Simplify)_
-- **Klaviyo**: [AI Engineer Intern](https://jobs.ashbyhq.com/f40d14d9-07f4-403d-802b-37453deccf0a/d1752b32-eebe-4edd-9e51-3ef06a3b75a2/application?embed=true) - Boston, MA _(Simplify)_
-
-## Nov 10, 02:35 AM ET
-
-- **Auburn University**: [LabVIEW Research Support Assistant Intern](https://jobs.auburn.edu/jobs/10846?icims=1&lang=en-us) - Auburn, AL _(Simplify)_
-- **Auburn University**: [Information Technology Co-op](https://jobs.auburn.edu/jobs/9874?icims=1&lang=en-us) - Auburn, AL _(Simplify)_
-- **Auburn University**: [Student Web Development Assistant Intern](https://jobs.auburn.edu/jobs/9684?icims=1&lang=en-us) - Alabama _(Simplify)_
 
