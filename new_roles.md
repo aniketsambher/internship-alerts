@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 11, 06:35 AM ET
+
+- **Universal Health Services**: [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) - King of Prussia, PA _(Simplify)_
+
 ## Dec 11, 06:05 AM ET
 
 - **Allianz**: [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) - Minneapolis, MN _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Cirrus Logic**: [Applied AI Engineering Intern](https://jobs.eu.lever.co/cirrus/beaa562f-5ec2-447f-8175-8a2833a401d8/apply) - Austin, TX _(Simplify)_
 - **DreamWorks Animation**: [Software Engineer Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459) - NYC _(Simplify)_
-- **DreamWorks Animation**: [Software Engineer Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000160659379) - Universal City, LA _(Simplify)_
-- **Scout Motors**: [Digital Products Intern](https://job-boards.greenhouse.io/scoutmotors/jobs/5287137007) - Charlotte, NC _(Simplify)_
-- **DreamWorks Animation**: [Media Tech: Product & Engineering Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809) - NYC _(Simplify)_
-- **DreamWorks Animation**: [Digital Transformation AR/VR Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000160647460) - Universal City, LA _(Simplify)_
