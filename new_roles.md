@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 11, 03:35 AM ET
+
+- **BNSF Railway**: [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) - Remote in USA / Fort Worth, TX _(Simplify)_
+
 ## Dec 11, 03:05 AM ET
 
 - **Adobe**: [Design Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) - SF / San Jose, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Radiance Technologies**: [Software Engineer Intern](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Software-Engineer-Intern-Spring-Summer-2027_HR102562) - Beavercreek, OH _(Simplify)_
 
 ## Nov 09, 06:35 PM ET
-
-- **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10597379/software-development-engineer-intern-summer-2027) - Boston, MA / Seattle, WA / Austin, TX / Arlington County, Arlington, VA / Denver, CO _(Simplify)_
-- **Art of Problem Solving**: [Software Engineer Intern](https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003) - San Diego, CA _(Simplify)_
-- **Lila Sciences**: [Applied AI Platform Engineer Co-op](https://job-boards.greenhouse.io/lilasciences/jobs/4472540009) - SF _(Simplify)_
