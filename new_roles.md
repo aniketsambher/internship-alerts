@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 10, 10:05 PM ET
+
+- **Synopsys**: [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20003) - Sunnyvale, CA _(Simplify)_
+- **Hewlett Packard Enterprise**: [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) - Sunnyvale, CA _(Simplify)_
+
 ## Dec 10, 09:35 PM ET
 
 - **Planet Labs**: [Software Engineer Intern - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) - SF _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Biodesix**: [AI Research & Development Intern](https://www.biodesix.com/careers/current-openings?gh_jid=4485306009) - Louisville, CO _(Simplify)_
 - **Jane Street**: [Formal Methods Research and Development Intern](https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002) - NYC _(Simplify)_
 - **Jane Street**: [Formal Methods Research and Development Intern](https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002) - London, UK _(Simplify)_
-- **Ryan**: [Application Development Intern - Application Development](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Burlington/Summer-2027-Intern--Application-Development_R0020810-1) - Burlington, VT _(Simplify)_
-- **Ryan**: [Application Development Intern - Application Development](https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Burlington/Summer-2027-Intern--Application-Development_R0020810) - Burlington, VT _(Simplify)_
-- **Zoetis Services**: [AI Assistant Development Intern](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1) - Parsippany-Troy Hills, NJ _(Simplify)_
-
-## Nov 09, 06:30 PM ET
