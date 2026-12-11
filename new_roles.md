@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 11, 05:35 AM ET
+
+- **Atlas Copco Group**: [Applications Engineer Intern - AI](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) - Houston, TX _(Simplify)_
+- **Atlas Copco Group**: [Software Engineering Apprentice](https://www.jobs.atlascopcogroup.com/job/Eastbourne-Software-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464179533/?ats=successfactors) - Eastbourne, UK _(Simplify)_
+
 ## Dec 11, 03:35 AM ET
 
 - **BNSF Railway**: [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) - Remote in USA / Fort Worth, TX _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **UiPath**: [Software Engineer Intern](https://jobs.ashbyhq.com/uipath/4983eab7-099d-4c77-9a5a-8dde72084c04/application?embed=true) - Bellevue, WA _(Simplify)_
 - **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/79755/job?mobile=true&needsRedirect=false) - Manassas, VA _(Simplify)_
 - **ASML**: [AI Engineer Co-op Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Co-Op--AI-Engineer_J-00355628) - San Diego, CA _(Simplify)_
-- **ASML**: [AI Engineer Co-op Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00355629) - San Diego, CA _(Simplify)_
-- **Radiance Technologies**: [Software Engineer Intern](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Software-Engineer-Intern-Spring-Summer-2027_HR102563) - Beavercreek, OH _(Simplify)_
-- **Radiance Technologies**: [Software Engineer Intern](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Software-Engineer-Intern-Spring-Summer-2027_HR102562) - Beavercreek, OH _(Simplify)_
-
-## Nov 09, 06:35 PM ET
