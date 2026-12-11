@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 11, 03:05 AM ET
+
+- **Adobe**: [Design Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) - SF / San Jose, CA _(Simplify)_
+
 ## Dec 10, 10:05 PM ET
 
 - **Synopsys**: [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20003) - Sunnyvale, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10597379/software-development-engineer-intern-summer-2027) - Boston, MA / Seattle, WA / Austin, TX / Arlington County, Arlington, VA / Denver, CO _(Simplify)_
 - **Art of Problem Solving**: [Software Engineer Intern](https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003) - San Diego, CA _(Simplify)_
 - **Lila Sciences**: [Applied AI Platform Engineer Co-op](https://job-boards.greenhouse.io/lilasciences/jobs/4472540009) - SF _(Simplify)_
-- **Biodesix**: [Software Development Intern](https://www.biodesix.com/careers/current-openings?gh_jid=4485410009) - Louisville, CO _(Simplify)_
-- **Biodesix**: [AI Research & Development Intern](https://www.biodesix.com/careers/current-openings?gh_jid=4485306009) - Louisville, CO _(Simplify)_
-- **Jane Street**: [Formal Methods Research and Development Intern](https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002) - NYC _(Simplify)_
-- **Jane Street**: [Formal Methods Research and Development Intern](https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002) - London, UK _(Simplify)_
