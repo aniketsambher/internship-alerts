@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 12, 01:40 AM ET
+
+- **Oracle**: [Intern Conversion - Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) - United States _(careers page)_
+- **Oracle**: [Intern Conversion - Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) - United States _(careers page)_
+
 ## Dec 11, 07:35 PM ET
 
 - **The Clearing House**: [Chips Tech Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) - Winston-Salem, NC / NYC _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Jabil**: [AI Agent Developer Intern - Supply Chain IT - AI & Enablement](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/AI-Agent-Developer-Intern--Supply-Chain-IT---AI---Enablement-_J2469054) - St. Petersburg, FL _(Simplify)_
 - **Entegris**: [Filtration Portfolio Automation Intern](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840) - Billerica, MA _(Simplify)_
 - **McDonald's**: [Software Engineer Intern](https://jobs.mcdonalds.com/job/Chicago-Software-Development-Engineer-Intern-IL-60607/1449052900/?ats=successfactors) - Chicago, IL _(Simplify)_
-- **McDonald's**: [Software Development Engineer Intern](https://jobs.mcdonalds.com/job/Chicago-Software-Development-Engineer-Intern-IL-60607/1449058700/?ats=successfactors) - Chicago, IL _(Simplify)_
-
-## Nov 10, 11:05 AM ET
-
-- **SOTI**: [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677) - Mississauga, ON, Canada _(Simplify)_
