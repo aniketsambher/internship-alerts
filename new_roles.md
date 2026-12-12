@@ -1,5 +1,19 @@
 # New internships, newest first
 
+## Dec 11, 07:05 PM ET
+
+- **Universal Health Services**: [Intern](https://jobs.uhsinc.com/jobs/400404?icims=1&lang=en-us) - Champaign, IL _(Simplify)_
+- **Zebra Technologies**: [Software Engineer Intern](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651) - Lincolnshire, IL _(Simplify)_
+- **CarMax**: [Software Engineering & AI Intern](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) - Richmond, VA _(Simplify)_
+- **CarMax**: [Software Engineer Intern - Pay Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446) - Richmond, VA _(Simplify)_
+- **CarMax**: [Software Engineer Intern - HR Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462) - Richmond, VA _(Simplify)_
+- **General Dynamics Information Technology**: [Artificial Intelligence / Software Developer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) - Sterling, VA _(Simplify)_
+- **University of Ottawa**: [Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) - Ottawa, ON, Canada _(Simplify)_
+- **Motorola Solutions**: [Software Engineer Cybersecurity Services Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1) - Salt Lake City, UT / Remote in USA / Chicago, IL / Ashburn, VA / Schaumburg, IL / Plantation, FL _(Simplify)_
+- **KLA**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1) - Ann Arbor, MI _(Simplify)_
+- **Rescale**: [Software Engineer Intern - Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) - Remote in USA _(Simplify)_
+- **Asana**: [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) - Vancouver, BC, Canada _(Simplify)_
+
 ## Dec 11, 06:35 PM ET
 
 - **APEX Analytix**: [Application Developer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) - Greensboro, NC _(Simplify)_
@@ -1486,17 +1500,3 @@
 - **General Dynamics Mission Systems**: [Systems and Software Development Intern](https://careers-gdms.icims.com/jobs/76099/job?mobile=true&needsRedirect=false) - San Antonio, TX / Scottsdale, AZ _(Simplify)_
 
 ## Nov 10, 10:35 AM ET
-
-- **Matillion**: [Computer Science Intern - Software Engineering with AI](https://jobs.lever.co/matillion/72564dd8-fed7-4fc5-9b16-8c7a2cfd3f22/apply) - Manchester, UK _(Simplify)_
-- **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000160896184) - Boulder, CO _(Simplify)_
-- **GSA Capital**: [Software Developer Intern](https://job-boards.greenhouse.io/gsacapital/jobs/8570668002) - London, UK _(Simplify)_
-
-## Nov 10, 09:05 AM ET
-
-- **Veterans United**: [Software Engineer Intern](https://veteransunited.wd1.myworkdayjobs.com/VUHL/job/Remote-MO/Intern---Software-Engineer---Summer-2027_R6249) - Missouri _(Simplify)_
-
-## Nov 10, 05:35 AM ET
-
-- **Selective Insurance**: [IT Claims Application Delivery Intern](https://jobs.selective.com/jobs/5750?icims=1&lang=en-us) - Charlotte, NC _(Simplify)_
-- **Selective Insurance**: [IT Commercial Lines Summer Intern](https://jobs.selective.com/jobs/5701?icims=1&lang=en-us) - Charlotte, NC / Hartford, CT _(Simplify)_
-
