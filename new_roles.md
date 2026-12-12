@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 11, 07:35 PM ET
+
+- **The Clearing House**: [Chips Tech Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) - Winston-Salem, NC / NYC _(Simplify)_
+- **The Clearing House**: [Real-Time Payments Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) - Winston-Salem, NC / NYC _(Simplify)_
+- **KLA**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2) - Ann Arbor, MI _(Simplify)_
+
 ## Dec 11, 07:05 PM ET
 
 - **Universal Health Services**: [Intern](https://jobs.uhsinc.com/jobs/400404?icims=1&lang=en-us) - Champaign, IL _(Simplify)_
@@ -1494,9 +1500,3 @@
 ## Nov 10, 11:05 AM ET
 
 - **SOTI**: [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677) - Mississauga, ON, Canada _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381225) - Philadelphia, PA _(Simplify)_
-- **NVIDIA**: [AI Operations Intern - AI Clouds](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1) - Santa Clara, CA _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern - T-Ads](https://tmobile.wd1.myworkdayjobs.com/External/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381219) - Philadelphia, PA _(Simplify)_
-- **General Dynamics Mission Systems**: [Systems and Software Development Intern](https://careers-gdms.icims.com/jobs/76099/job?mobile=true&needsRedirect=false) - San Antonio, TX / Scottsdale, AZ _(Simplify)_
-
-## Nov 10, 10:35 AM ET
