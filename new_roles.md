@@ -1,5 +1,26 @@
 # New internships, newest first
 
+## Dec 14, 06:35 PM ET
+
+- **Tesla**: [Content Integration Engineer Intern - Vehicle Firmware](https://www.tesla.com/careers/search/job/292993) - Palo Alto, CA _(Simplify)_
+- **CoServ**: [Software Engineer Intern](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) - Corinth, TX _(Simplify)_
+- **Foot Locker**: [Technology Intern - iOS Mobile Engineering](https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us) - NYC _(Simplify)_
+- **Foot Locker**: [Technology Intern - Merchandising](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) - NYC _(Simplify)_
+- **Foot Locker**: [GenAI & Automation Intern](https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us) - NYC _(Simplify)_
+- **Baxter International**: [Software Systems Engineer Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) - Raleigh, NC _(Simplify)_
+- **Costco**: [Costco Digital Services Intern - Payment Services](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) - Issaquah, WA _(Simplify)_
+- **KLA**: [Software Engineer Intern - Tooling Analytics & Automation](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) - Ann Arbor, MI / Phoenix, AZ _(Simplify)_
+- **Salesforce**: [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) - NYC _(Simplify)_
+- **Capital One**: [Backend Software Engineer Intern - Team BackToTheCRedit](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) - Toronto, ON, Canada _(Simplify)_
+- **Toll Brothers**: [Applied AI Engineer Intern](https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) - Fort Washington, PA _(Simplify)_
+- **Capital One**: [Full Stack Software Engineer Intern](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) - Toronto, ON, Canada _(Simplify)_
+- **Capital One**: [Full Stack Software Engineer Intern - Team Pickle](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) - Toronto, ON, Canada _(Simplify)_
+- **Capital One**: [Full Stack Software Engineer Intern - Team Sprout](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) - Toronto, ON, Canada _(Simplify)_
+- **Toll Brothers**: [Software Engineer Intern](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false) - Fort Washington, PA _(Simplify)_
+- **Capital One**: [Backend Software Engineer Intern - Customer Acquisitions App Experience](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) - Toronto, ON, Canada _(Simplify)_
+- **Capital One**: [Full Stack Software Engineer Intern - Team Integrated Storefront](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) - Toronto, ON, Canada _(Simplify)_
+- **7-Eleven**: [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510) - Irving, TX _(Simplify)_
+
 ## Dec 14, 02:35 PM ET
 
 - **Aptima**: [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) - Fairborn, OH _(Simplify)_
@@ -1479,24 +1500,3 @@
 - **Arcesium**: [Technology Operations Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007) - NYC _(Simplify)_
 - **PTC**: [Creo Graphics Engineering Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970) - Boston, MA _(Simplify)_
 - **PTC**: [Creo Core Geometry Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959) - Boston, MA _(Simplify)_
-- **Shield AI**: [Engineer 2 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true) - United States _(Simplify)_
-
-## Nov 11, 06:35 PM ET
-
-- **McDonald's**: [Global Tech Infrastructure & Operations Intern](https://jobs.mcdonalds.com/job/Chicago-Global-Tech-Infrastructure-&-Operations-Intern-IL-60607/1449562300/?ats=successfactors) - Chicago, IL _(Simplify)_
-- **Bask Health**: [Product Engineering Intern](https://apply.workable.com/bask-health-1/j/1C108B16E2/apply) - Remote in USA _(Simplify)_
-- **Bask Health**: [Backend Engineer Intern - Backend Engineering](https://apply.workable.com/bask-health-1/j/98DB106D88/apply) - Remote in USA _(Simplify)_
-- **Bask Health**: [Software Engineer Intern](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/apply) - Remote in USA _(Simplify)_
-- **WEP Clinical**: [IT Intern - AI & Transformation](https://jobs.lever.co/wepclinical/8d3a77c2-5606-4d32-8532-7dbb1abde1d2/apply) - London, UK _(Simplify)_
-- **NBCUniversal**: [Software Engineer Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529) - Universal City, LA _(Simplify)_
-- **Brex**: [Software Engineer Intern](https://www.brex.com/careers/8936403002?gh_jid=8936403002) - SF _(Simplify)_
-- **Formlabs**: [Manufacturing Test Software Intern - Manufacturing](https://careers.formlabs.com/job/8374598/apply/?gh_jid=8374598) - Somerville, MA _(Simplify)_
-- **Gordon Food Service**: [Software Engineer Intern - Low Code](https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/Software-Engineer-Intern--Low-Code-_R-57375-2) - Wyoming, MI _(Simplify)_
-- **Rockwell Automation**: [Software Developer/Engineering Intern](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1) - Mequon, WI _(Simplify)_
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055) - Cedar Rapids, IA _(Simplify)_
-- **RTX**: [Aftermarket & Sustainment Engineering Methods Engineering Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Aftermarket---Sustainment-Engineering-Methods-Engineering-Intern--Summer-2027--Onsite-_01887864) - East Hartford, CT _(Simplify)_
-
-## Nov 11, 03:57 PM ET
-
-- **IBM**: [QA/Test Automation Developer Intern - Tucson, AZ](https://careers.ibm.com/careers/JobDetail?jobId=142564) - TUCSON, US _(careers page)_
-
