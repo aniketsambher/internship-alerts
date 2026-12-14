@@ -1,5 +1,18 @@
 # New internships, newest first
 
+## Dec 14, 01:35 PM ET
+
+- **NetJets**: [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) - Columbus, OH _(Simplify)_
+- **NetJets**: [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors) - Columbus, OH _(Simplify)_
+- **Interactive Brokers**: [Web Applications Intern](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977) - Greenwich, CT _(Simplify)_
+- **ASRC Federal**: [Software Development Intern - Data Applications](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986) - Aberdeen Proving Ground, MD _(Simplify)_
+- **ASRC Federal**: [Super Intelligence Engineering Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988) - Aberdeen Proving Ground, MD _(Simplify)_
+- **Legence**: [Software Development Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127) - Long Beach, CA _(Simplify)_
+- **Eclipse Automation**: [Automation Service Solutions Co-op](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220) - Cambridge, ON, Canada _(Simplify)_
+- **Eclipse Automation**: [Software Developer Co-op](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225) - Cambridge, ON, Canada _(Simplify)_
+- **Eclipse Automation**: [Software Developer Co-op](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184) - Cambridge, ON, Canada _(Simplify)_
+- **Interactive Brokers**: [Software Developer Intern](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2135) - Greenwich, CT _(Simplify)_
+
 ## Dec 14, 12:05 PM ET
 
 - **City of Greeley**: [AI Development and Testing Intern 2-3](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857) - Greeley, CO _(Simplify)_
@@ -1487,16 +1500,3 @@
 - **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--ISET-IN-2-_01888017) - Sterling, VA _(Simplify)_
 - **Rockwell Automation**: [Software Developer/Engineering Intern](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-2) - Mequon, WI _(Simplify)_
 - **GM financial**: [Software Development Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260818) - Arlington, TX _(Simplify)_
-
-## Nov 11, 06:35 AM ET
-
-- **Apple**: [CAD Virtuoso Engineer Intern](https://jobs.apple.com/en-us/details/200693133) - Swindon, UK _(Simplify)_
-
-## Nov 11, 06:30 AM ET
-
-- **IBM**: [Software Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=140170) - Multiple Cities _(careers page)_
-
-## Nov 11, 03:05 AM ET
-
-- **SHOPLINE**: [AI Skill Developer Intern](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) - United States _(Simplify)_
-- **Elire**: [AI Software Developer Intern - Multiple Teams](https://jobs.jobvite.com/elire/job/oM5LAfwW?nl=1&nl=1&fr=false) - Remote in USA / Minneapolis, MN _(Simplify)_
