@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 14, 02:35 PM ET
+
+- **Aptima**: [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) - Fairborn, OH _(Simplify)_
+- **Propio Language Services**: [AI Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542) - Overland Park, KS _(Simplify)_
+- **Propio Language Services**: [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240) - Overland Park, KS _(Simplify)_
+- **Aspida**: [IT Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111) - Durham, NC _(Simplify)_
+
 ## Dec 14, 02:05 PM ET
 
 - **Illinois Housing Development Authority**: [Software Engineer Intern](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) - Chicago, IL _(Simplify)_
@@ -1492,11 +1499,4 @@
 ## Nov 11, 03:57 PM ET
 
 - **IBM**: [QA/Test Automation Developer Intern - Tucson, AZ](https://careers.ibm.com/careers/JobDetail?jobId=142564) - TUCSON, US _(careers page)_
-
-## Nov 11, 11:05 AM ET
-
-- **The Marzetti Company**: [AI Solutions Intern - Human Resources](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) - Columbus, OH _(Simplify)_
-- **Unisys**: [Software Engineer Intern](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575421) - Eagan, MN _(Simplify)_
-- **DraftKings**: [Software Engineer Intern](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/London-UK/Software-Engineering-Intern--Summer-2027-_JR15150) - London, UK _(Simplify)_
-- **DraftKings**: [Software Engineer Intern](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/London-UK/Software-Engineering-Intern--Summer-2027-_JR15150-1) - London, UK _(Simplify)_
 
