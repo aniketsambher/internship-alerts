@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 14, 02:05 PM ET
+
+- **Illinois Housing Development Authority**: [Software Engineer Intern](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) - Chicago, IL _(Simplify)_
+- **Ascend Learning**: [Software Engineer Intern](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) - Leawood, KS _(Simplify)_
+
 ## Dec 14, 01:35 PM ET
 
 - **NetJets**: [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) - Columbus, OH _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **DraftKings**: [Software Engineer Intern](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/London-UK/Software-Engineering-Intern--Summer-2027-_JR15150) - London, UK _(Simplify)_
 - **DraftKings**: [Software Engineer Intern](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/London-UK/Software-Engineering-Intern--Summer-2027-_JR15150-1) - London, UK _(Simplify)_
 
-## Nov 11, 10:35 AM ET
-
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--ISET-IN-2-_01888017) - Sterling, VA _(Simplify)_
-- **Rockwell Automation**: [Software Developer/Engineering Intern](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-2) - Mequon, WI _(Simplify)_
-- **GM financial**: [Software Development Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260818) - Arlington, TX _(Simplify)_
