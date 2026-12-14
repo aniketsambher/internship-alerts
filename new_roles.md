@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 14, 09:05 AM ET
+
+- **Frazer-Nash Consultancy**: [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) - Leatherhead, UK _(Simplify)_
+
 ## Dec 14, 06:40 AM ET
 
 - **IBM**: [Software Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=148852) - Multiple Cities _(careers page)_
@@ -1496,7 +1500,3 @@
 - **Hunt Oil Company**: [Application Developer Intern](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104) - Dallas, TX _(Simplify)_
 - **Trimble**: [Software Engineer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120) - Knoxville, TN _(Simplify)_
 - **Rambus**: [Forward Deployed Engineer Intern - AI & Enterprise Systems](https://careers-rambus.icims.com/jobs/23109/job?mobile=true&needsRedirect=false) - San Jose, CA _(Simplify)_
-- **JMP Statistical Discovery**: [C++ Software Development Intern](https://jmp-sas.icims.com/jobs/46960/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
-- **Echo Global Logistics**: [Software Engineer Intern](https://echo.wd1.myworkdayjobs.com/en-US/Echo_Logistics/job/Remote/Software-Engineering-Intern--Chicago_R4645-1) - United States _(Simplify)_
-- **Skydio**: [Middleware Software Engineer Intern](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03/application?embed=true) - San Mateo, CA _(Simplify)_
-
