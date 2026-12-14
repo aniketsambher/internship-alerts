@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 14, 11:05 AM ET
+
+- **Genentech**: [Computational Sciences Intern - Center of Excellence](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742) - South SF _(Simplify)_
+- **Royal Bank of Canada**: [AI Engineer Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) - Toronto, ON, Canada _(Simplify)_
+- **Touro University**: [GST Graduate Assistant Intern - Media](https://tcuscareers-touro.icims.com/jobs/14159/job?mobile=true&needsRedirect=false) - NYC _(Simplify)_
+
 ## Dec 14, 10:35 AM ET
 
 - **Tampa International Forest Products**: [AI & Business Systems Development Intern](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) - Tampa, FL _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **Formulary Financial**: [Software Engineer Intern](https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04/application?embed=true) - NYC _(Simplify)_
 
 ## Nov 10, 09:35 PM ET
-
-- **Tesla**: [Software Developer Intern - IT Apps](https://www.tesla.com/careers/search/job/289683) - Fremont, CA _(Simplify)_
-- **Shield AI**: [Software Engineer Intern](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application?embed=true) - San Diego, CA _(Simplify)_
-- **Shield AI**: [Software Engineer Intern Co-op](https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true) - Dallas, TX _(Simplify)_
-- **Shield AI**: [Software Engineer Intern](https://jobs.ashbyhq.com/shield/661d7ac4-51df-454d-82c8-2a0d94852036/application?embed=true) - San Diego, CA _(Simplify)_
-
