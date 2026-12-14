@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 14, 06:40 AM ET
+
+- **IBM**: [Software Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=148852) - Multiple Cities _(careers page)_
+
 ## Dec 14, 03:05 AM ET
 
 - **Royal Bank of Canada**: [Software Developer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2) - Toronto, ON, Canada _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Echo Global Logistics**: [Software Engineer Intern](https://echo.wd1.myworkdayjobs.com/en-US/Echo_Logistics/job/Remote/Software-Engineering-Intern--Chicago_R4645-1) - United States _(Simplify)_
 - **Skydio**: [Middleware Software Engineer Intern](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03/application?embed=true) - San Mateo, CA _(Simplify)_
 
-## Nov 10, 06:35 PM ET
-
-- **Texas Instruments**: [Product Marketing Engineer Intern - Marketing](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019924) - Dallas, TX _(Simplify)_
-- **McDonald's**: [Software Development Engineer Intern](https://jobs.mcdonalds.com/job/Chicago-Software-Development-Engineer-Intern-IL-60607/1449046600/?ats=successfactors) - Chicago, IL _(Simplify)_
