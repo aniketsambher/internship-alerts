@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 14, 12:05 PM ET
+
+- **City of Greeley**: [AI Development and Testing Intern 2-3](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857) - Greeley, CO _(Simplify)_
+- **Mastercard**: [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) - Vancouver, BC, Canada _(Simplify)_
+- **T-Mobile**: [AI Engineering Intern - IntentCX AI Agents Team](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) - Bellevue, WA _(Simplify)_
+- **T-Mobile**: [AI Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) - Bellevue, WA _(Simplify)_
+
 ## Dec 14, 11:05 AM ET
 
 - **Genentech**: [Computational Sciences Intern - Center of Excellence](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742) - South SF _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 - **SHOPLINE**: [AI Skill Developer Intern](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) - United States _(Simplify)_
 - **Elire**: [AI Software Developer Intern - Multiple Teams](https://jobs.jobvite.com/elire/job/oM5LAfwW?nl=1&nl=1&fr=false) - Remote in USA / Minneapolis, MN _(Simplify)_
-
-## Nov 10, 10:05 PM ET
-
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Intern--Summer-2027-_01888049) - Richardson, TX _(Simplify)_
-- **Formulary Financial**: [Software Engineer Intern](https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04/application?embed=true) - NYC _(Simplify)_
-
-## Nov 10, 09:35 PM ET
