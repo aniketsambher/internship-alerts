@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 14, 10:35 AM ET
+
+- **Tampa International Forest Products**: [AI & Business Systems Development Intern](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) - Tampa, FL _(Simplify)_
+- **Baxter International**: [R&D Software Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) - Raleigh, NC _(Simplify)_
+- **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) - Linthicum Heights, MD _(Simplify)_
+- **Freddie Mac**: [Software Engineering and Data Intern](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) - McLean, VA _(Simplify)_
+
 ## Dec 14, 09:05 AM ET
 
 - **Frazer-Nash Consultancy**: [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) - Leatherhead, UK _(Simplify)_
@@ -1493,10 +1500,3 @@
 - **Shield AI**: [Software Engineer Intern Co-op](https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true) - Dallas, TX _(Simplify)_
 - **Shield AI**: [Software Engineer Intern](https://jobs.ashbyhq.com/shield/661d7ac4-51df-454d-82c8-2a0d94852036/application?embed=true) - San Diego, CA _(Simplify)_
 
-## Nov 10, 07:05 PM ET
-
-- **DwyerOmega**: [Applied AI Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662) - Remote in USA _(Simplify)_
-- **General Dynamics Information Technology**: [AI/ML Business Intelligence Development Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935) - Bossier City, LA _(Simplify)_
-- **Hunt Oil Company**: [Application Developer Intern](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104) - Dallas, TX _(Simplify)_
-- **Trimble**: [Software Engineer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120) - Knoxville, TN _(Simplify)_
-- **Rambus**: [Forward Deployed Engineer Intern - AI & Enterprise Systems](https://careers-rambus.icims.com/jobs/23109/job?mobile=true&needsRedirect=false) - San Jose, CA _(Simplify)_
