@@ -1,5 +1,19 @@
 # New internships, newest first
 
+## Dec 14, 03:05 AM ET
+
+- **Royal Bank of Canada**: [Software Developer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2) - Toronto, ON, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Quantitative Technology Services Co-op - Capital Markets](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) - Toronto, ON, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Wealth Management Intern - Technology/Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2) - Toronto, ON, Canada / Vancouver, BC, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Technology & Operations Developer Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2) - Montreal, QC, Canada / Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Quantitative Technology Services Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042-1) - Montreal, QC, Canada _(Simplify)_
+- **Invenergy**: [Applied AI Intern - Enterprise Analytics & AI](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) - Chicago, IL _(Simplify)_
+- **Royal Bank of Canada**: [Technology & Operations Developer Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1) - Montreal, QC, Canada / Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Technology Intern - Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1) - Toronto, ON, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Quantitative Technology Services Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042) - Montreal, QC, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Capital Markets Co-op - QTS - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035) - Toronto, ON, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Developer Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1) - Toronto, ON, Canada _(Simplify)_
+
 ## Dec 12, 01:40 AM ET
 
 - **Oracle**: [Intern Conversion - Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) - United States _(careers page)_
@@ -1486,17 +1500,3 @@
 
 - **Texas Instruments**: [Product Marketing Engineer Intern - Marketing](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019924) - Dallas, TX _(Simplify)_
 - **McDonald's**: [Software Development Engineer Intern](https://jobs.mcdonalds.com/job/Chicago-Software-Development-Engineer-Intern-IL-60607/1449046600/?ats=successfactors) - Chicago, IL _(Simplify)_
-- **Apple**: [Virtualisation Software Engineer Intern - Core OS](https://jobs.apple.com/en-us/details/200694316) - London, UK _(Simplify)_
-- **Palantir**: [Software Engineer Intern - Connectivity Platform and Product](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743/apply) - NYC _(Simplify)_
-- **Palantir**: [Software Engineer Intern - Connectivity Platform - Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply) - Denver, CO _(Simplify)_
-- **Palantir**: [Software Engineer Intern - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a/apply) - NYC _(Simplify)_
-- **Addepar**: [AI Engineer Intern](https://job-boards.greenhouse.io/addepar1/jobs/8927543002) - NYC _(Simplify)_
-- **Addepar**: [Software Engineer Intern](https://job-boards.greenhouse.io/addepar1/jobs/8927531002) - NYC _(Simplify)_
-- **Addepar**: [Software Engineer Intern](https://job-boards.greenhouse.io/addepar1/jobs/8927507002) - Edinburgh, UK _(Simplify)_
-- **General Motors**: [Software Engineer Intern - Machine Learning Engineer - Embodied AI](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034) - Sunnyvale, CA _(Simplify)_
-- **Salesforce**: [Engineer Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Engineering-Intern_JR367683) - London, UK _(Simplify)_
-- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75637/job?mobile=true&needsRedirect=false) - Pittsburgh, PA _(Simplify)_
-- **Investissement Québec**: [Automation and Artificial Intelligence Intern](https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/tudiant---Automatisation-et-intelligence-artificielle--Montral-_R3656) - Montreal, QC, Canada _(Simplify)_
-- **Jabil**: [AI Agent Developer Intern - Supply Chain IT - AI & Enablement](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/AI-Agent-Developer-Intern--Supply-Chain-IT---AI---Enablement-_J2469054) - St. Petersburg, FL _(Simplify)_
-- **Entegris**: [Filtration Portfolio Automation Intern](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840) - Billerica, MA _(Simplify)_
-- **McDonald's**: [Software Engineer Intern](https://jobs.mcdonalds.com/job/Chicago-Software-Development-Engineer-Intern-IL-60607/1449052900/?ats=successfactors) - Chicago, IL _(Simplify)_
