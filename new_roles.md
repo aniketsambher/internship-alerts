@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 15, 01:05 AM ET
+
+- **Infleqtion**: [Software Engineer Intern](https://apply.workable.com/coldquanta/j/762CA7A812/apply) - Madison, WI _(Simplify)_
+- **Infleqtion**: [Software Engineer Intern](https://apply.workable.com/coldquanta/j/C9C9A6A200/apply) - Boulder, CO _(Simplify)_
+- **Marmon Holdings**: [AI Development Intern - Data Services](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460) - Chicago, IL _(Simplify)_
+
 ## Dec 14, 10:06 PM ET
 
 - **Celestica**: [Student Intern - Software & Hardware Engineer](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) - Austin, TX _(Simplify)_
@@ -1493,10 +1499,4 @@
 - **Roche**: [AI & Digitalisation Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Welwyn/AI---Digitalisation-Intern-Graduate-PSD_202610-127162) - Welwyn, UK _(Simplify)_
 
 ## Nov 12, 05:35 AM ET
-
-- **Hudson River Trading**: [Software Engineer Intern - C++ or Python](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) - Austin, TX / Chicago, IL / NYC _(Simplify)_
-
-## Nov 12, 05:05 AM ET
-
-- **Conveo.ai**: [Engineer Intern](https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f/application?embed=true) - London, UK / Antwerp, Belgium _(Simplify)_
 
