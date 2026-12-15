@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 15, 03:05 PM ET
+
+- **Businessolver**: [Software Engineer Intern](https://www.businessolver.com/careers/openings/?gh_jid=8487756) - Remote in USA _(Simplify)_
+- **Air Space Intelligence**: [Software Engineer Intern](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) - Boston, MA _(Simplify)_
+- **Shield AI**: [Software Engineer Co-op - Hardware Test](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) - Seattle, WA _(Simplify)_
+
 ## Dec 15, 02:35 PM ET
 
 - **Scotiabank**: [GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) - Toronto, ON, Canada _(Simplify)_
@@ -1494,9 +1500,3 @@
 
 - **Muon Space**: [Software Engineer Intern - Information Systems](https://job-boards.greenhouse.io/muonspace/jobs/5293973007) - San Jose, CA _(Simplify)_
 - **Lightmatter**: [Data & AI Platform Intern](https://boards.greenhouse.io/lightmatter/jobs/5474807008) - Boston, MA _(Simplify)_
-- **General Dynamics Information Technology**: [Programmer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-NC-Raleigh/Professional-Programmer---Intern_RQ232030) - Raleigh, NC _(Simplify)_
-- **CrowdStrike**: [Intelligence Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/United-Kingdom---Reading/Intelligence-Launch-Intern---Summer-2027_R30500) - London, UK / Reading, UK _(Simplify)_
-- **Motorola Solutions**: [Systems Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/North-America--NA--Systems-Engineering-Operations-Internship----2027_R70657) - Chicago, IL _(Simplify)_
-- **Leidos**: [Junior Software Engineer / Data Scientist Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Tucson-AZ/Junior-Software-Engineer---Data-Scientist-Intern_R-00196510) - Tucson, AZ _(Simplify)_
-- **Wolters Kluwer**: [Product Software Engineer Intern](https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Waltham-MA/Product-Software-Engineer_R0061394) - Waltham, MA _(Simplify)_
-
