@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 15, 02:35 PM ET
+
+- **Scotiabank**: [GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) - Toronto, ON, Canada _(Simplify)_
+- **PricewaterhouseCoopers (PwC)**: [Tax Technology Enabled Delivery Co-op - Non-Cpa](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) - Toronto, ON, Canada _(Simplify)_
+- **Silna Health**: [Applied AI Engineer Intern](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true) - NYC _(Simplify)_
+
 ## Dec 15, 12:40 PM ET
 
 - **IBM**: [SW Developer Intern | Enterprise Platform-as-a-Service - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=131195) - Austin, US _(careers page)_
@@ -1493,10 +1499,4 @@
 - **Motorola Solutions**: [Systems Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/North-America--NA--Systems-Engineering-Operations-Internship----2027_R70657) - Chicago, IL _(Simplify)_
 - **Leidos**: [Junior Software Engineer / Data Scientist Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Tucson-AZ/Junior-Software-Engineer---Data-Scientist-Intern_R-00196510) - Tucson, AZ _(Simplify)_
 - **Wolters Kluwer**: [Product Software Engineer Intern](https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Waltham-MA/Product-Software-Engineer_R0061394) - Waltham, MA _(Simplify)_
-
-## Nov 12, 06:30 PM ET
-
-- **IBM**: [IBM Z Engineering System Test QA/Test Developer Intern - Poughkeepsie, NY - 2027](https://careers.ibm.com/careers/JobDetail?jobId=129927) - POUGHKEEPSIE, US _(careers page)_
-
-## Nov 12, 11:02 AM ET
 
