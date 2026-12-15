@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 15, 06:35 PM ET
+
+- **Ralliant**: [AI Product Quality & Innovation Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) - Beaverton, OR _(Simplify)_
+- **ORAU**: [Applied Super Intelligence Intern - SI](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) - Oak Ridge, TN _(Simplify)_
+
 ## Dec 15, 04:30 PM ET
 
 - **Instacart**: [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) - United States - Remote _(careers page)_
@@ -1495,8 +1500,3 @@
 
 - **Cintas**: [IT OT Software Engineer Intern](https://careers.cintas.com/job/Mason-IT-Intern-OT-Software-Engineer-OH-45040/1450367200/?ats=successfactors) - Mason, OH _(Simplify)_
 - **Bask Health**: [AI Engineering Intern](https://apply.workable.com/bask-health-1/j/F0E122E877/apply) - Remote in USA _(Simplify)_
-- **Octant Bio**: [Software Engineering Intern](https://www.octant.bio/jobs?gh_jid=6260895004) - Emeryville, CA _(Simplify)_
-- **General Dynamics Mission Systems**: [Software/Systems Engineering Intern](https://careers-gdms.icims.com/jobs/75808/job?mobile=true&needsRedirect=false) - Middletown, RI _(Simplify)_
-- **Vital Lyfe**: [Software Engineer Intern](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true) - Torrance, CA _(Simplify)_
-- **CareSource**: [Software Engineer Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14136) - Remote in USA _(Simplify)_
-- **Cardinal Health**: [Technology Intern](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/OH-Dublin-Cardinal-Place/Technology-Internship--Summer-2027-_20189610-1) - Dublin, OH _(Simplify)_
