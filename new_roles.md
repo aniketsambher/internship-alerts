@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 15, 12:40 PM ET
+
+- **IBM**: [SW Developer Intern | Enterprise Platform-as-a-Service - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=131195) - Austin, US _(careers page)_
+
 ## Dec 15, 11:35 AM ET
 
 - **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) - Dedham, MA _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 ## Nov 12, 11:02 AM ET
 
-- **Fresenius Medical Care**: [Agentic AI Analytics Co-op](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/Agentic-AI-Analytics-Co-op_R0277797) - Lawrence, MA _(Simplify)_
-- **Chatham Financial**: [Software Engineer Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348) - Kennett Square, PA _(Simplify)_
-- **Chatham Financial**: [Software Engineer Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349) - Denver, CO _(Simplify)_
-- **Illinois Tool Works**: [Software Engineer Intern - Application Software](https://itw.wd5.myworkdayjobs.com/external/job/MTS-Headquarters/Summer-2027-Software-Engineer-Intern--Application-Software-_JR10491-1) - Eden Prairie, MN _(Simplify)_
