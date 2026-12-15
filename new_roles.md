@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 15, 08:05 AM ET
+
+- **Unisys**: [Software Engineer Intern](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) - Eagan, MN _(Simplify)_
+
 ## Dec 15, 05:05 AM ET
 
 - **Judi Health**: [AI Solutions Intern](https://job-boards.greenhouse.io/judihealth/jobs/5477146008) - NYC _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Visa**: [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---London-United-Kingdom/Software-Engineer-Intern_REF090469W) - London, UK _(Simplify)_
 - **Plusgrade**: [Applied AI Engineer Intern](https://plusgrade.wd10.myworkdayjobs.com/Plusgrade_External_Site/job/CAN---Toronto/Applied-AI-Engineer-Intern_JR100233) - Toronto, ON, Canada _(Simplify)_
 - **Greystone**: [Full Stack Engineer Intern](https://greyco.wd108.myworkdayjobs.com/GTI/job/Warrenton-VA/Summer-2027---Full-Stack-Engineer-Internship_JR0000145) - Warrenton, VA _(Simplify)_
-- **Bracco**: [Software Engineer Intern/Co-op - R&D Sustaining](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineering-Intern--Co-op--R-D-Sustaining-_JR100327) - Eden Prairie, MN _(Simplify)_
-
-## Nov 12, 07:05 AM ET
-
