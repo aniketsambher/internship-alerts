@@ -1,5 +1,19 @@
 # New internships, newest first
 
+## Dec 14, 07:05 PM ET
+
+- **Bombardier**: [Software Engineer Intern](https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors) - Wichita, KS _(Simplify)_
+- **Crocs**: [Applied AI Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors) - Broomfield, CO _(Simplify)_
+- **Synopsys**: [AI Engineer Intern](https://synopsys.avature.net/careers/JobDetail/20050) - Sunnyvale, CA _(Simplify)_
+- **Staples**: [Marketing Technology Software Engineer Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) - Framingham, MA _(Simplify)_
+- **Starkey**: [Software Engineer Intern](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7) - Eden Prairie, MN _(Simplify)_
+- **Guardify**: [Software Engineer Intern](https://guardify.recruitee.com/o/software-engineering-intern-1) - Omaha, NE _(Simplify)_
+- **Skydio**: [Wireless Software Engineer Intern](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true) - San Mateo, CA _(Simplify)_
+- **Heron Power**: [Software Engineer Intern - Connected Systems](http://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f/application?embed=true) - Scotts Valley, CA _(Simplify)_
+- **Royal Bank of Canada**: [AI Engineer Intern - HR](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) - Toronto, ON, Canada _(Simplify)_
+- **Salesforce**: [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300) - NYC _(Simplify)_
+- **York Space Systems**: [Ground Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902) - Greenwood Village, CO _(Simplify)_
+
 ## Dec 14, 06:35 PM ET
 
 - **Tesla**: [Content Integration Engineer Intern - Vehicle Firmware](https://www.tesla.com/careers/search/job/292993) - Palo Alto, CA _(Simplify)_
@@ -1486,17 +1500,3 @@
 - **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineering-Intern--Summer-2027-_01886446-1) - West Valley City, UT _(Simplify)_
 - **Hewlett Packard Enterprise**: [Systems Architecture Research Associate Intern - Systems Architecture Lab](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Systems-Architecture-Lab-Research-Associate-Intern_1218728) - Milpitas, CA _(Simplify)_
 - **Nasdaq**: [Back End Software Developer Co-op Intern](https://job-boards.greenhouse.io/nasdaq/jobs/4453620009) - Toronto, ON, Canada _(Simplify)_
-
-## Nov 11, 09:36 PM ET
-
-- **Shield AI**: [Engineer 2 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true) - United States _(Simplify)_
-
-## Nov 11, 07:05 PM ET
-
-- **Shive-Hattery**: [Software Developer Intern - Software Development](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4619793) - Iowa City, IA _(Simplify)_
-- **Zotec Partners**: [Software Engineer Intern](https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern) - Carmel, IN _(Simplify)_
-- **Zotec Partners**: [Software Engineer Intern - Rci](https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI) - Carmel, IN _(Simplify)_
-- **Riot Games**: [Technical Game Design Intern - League of Legends and Teamfight Tactics](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) - LA _(Simplify)_
-- **Arcesium**: [Technology Operations Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007) - NYC _(Simplify)_
-- **PTC**: [Creo Graphics Engineering Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970) - Boston, MA _(Simplify)_
-- **PTC**: [Creo Core Geometry Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959) - Boston, MA _(Simplify)_
