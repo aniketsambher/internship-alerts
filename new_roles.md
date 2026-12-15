@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 15, 05:05 AM ET
+
+- **Judi Health**: [AI Solutions Intern](https://job-boards.greenhouse.io/judihealth/jobs/5477146008) - NYC _(Simplify)_
+
 ## Dec 15, 01:05 AM ET
 
 - **Infleqtion**: [Software Engineer Intern](https://apply.workable.com/coldquanta/j/762CA7A812/apply) - Madison, WI _(Simplify)_
@@ -1495,8 +1499,4 @@
 - **Bracco**: [Software Engineer Intern/Co-op - R&D Sustaining](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineering-Intern--Co-op--R-D-Sustaining-_JR100327) - Eden Prairie, MN _(Simplify)_
 
 ## Nov 12, 07:05 AM ET
-
-- **Roche**: [AI & Digitalisation Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Welwyn/AI---Digitalisation-Intern-Graduate-PSD_202610-127162) - Welwyn, UK _(Simplify)_
-
-## Nov 12, 05:35 AM ET
 
