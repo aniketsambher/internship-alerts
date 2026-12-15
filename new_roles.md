@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 15, 11:05 AM ET
+
+- **Motorola Solutions**: [Software Developer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) - Utah _(Simplify)_
+- **Ribbon**: [Software Engineering Co-op - Cloud SaaS Applications](https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090) - Westford, MA _(Simplify)_
+- **Mackenzie Investments**: [Investment Management Intern - AI Fixed Income](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) - Montreal, QC, Canada _(Simplify)_
+
 ## Dec 15, 10:35 AM ET
 
 - **CACI**: [Software Development/Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) - Remote in USA _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **Multimatic**: [Application Engineering Co-op](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Application-Engineering-Co-op_JR103259) - East Gwillimbury, ON, Canada _(Simplify)_
 - **Illinois Tool Works**: [Software Engineer Intern](https://itw.wd5.myworkdayjobs.com/external/job/Appleton-822-Comm/Software-Engineering-Intern---PWS_JR9516) - Appleton, WI _(Simplify)_
 
-## Nov 12, 10:35 AM ET
-
-- **Visa**: [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa/job/GB---London-United-Kingdom/Software-Engineer-Intern_REF090469W-1) - London, UK _(Simplify)_
-- **Visa**: [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-1) - Cambridge, UK _(Simplify)_
-- **Visa**: [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Reading-United-Kingdom/Software-Engineer-Intern_REF090466W-2) - Reading, UK _(Simplify)_
-- **Visa**: [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W) - Cambridge, UK _(Simplify)_
