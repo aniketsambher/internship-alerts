@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 15, 11:35 AM ET
+
+- **General Dynamics Mission Systems**: [Software Engineer Intern](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) - Dedham, MA _(Simplify)_
+
 ## Dec 15, 11:05 AM ET
 
 - **Motorola Solutions**: [Software Developer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) - Utah _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Chatham Financial**: [Software Engineer Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348) - Kennett Square, PA _(Simplify)_
 - **Chatham Financial**: [Software Engineer Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349) - Denver, CO _(Simplify)_
 - **Illinois Tool Works**: [Software Engineer Intern - Application Software](https://itw.wd5.myworkdayjobs.com/external/job/MTS-Headquarters/Summer-2027-Software-Engineer-Intern--Application-Software-_JR10491-1) - Eden Prairie, MN _(Simplify)_
-- **Illinois Tool Works**: [Software Engineer Intern](https://itw.wd5.myworkdayjobs.com/external/job/MTS-Headquarters/Software-Engineering-Intern_JR10261) - United States _(Simplify)_
-- **Multimatic**: [Application Engineering Co-op](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Application-Engineering-Co-op_JR103259) - East Gwillimbury, ON, Canada _(Simplify)_
-- **Illinois Tool Works**: [Software Engineer Intern](https://itw.wd5.myworkdayjobs.com/external/job/Appleton-822-Comm/Software-Engineering-Intern---PWS_JR9516) - Appleton, WI _(Simplify)_
-
