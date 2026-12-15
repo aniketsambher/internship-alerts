@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 14, 07:35 PM ET
+
+- **Commonwealth of Massachusetts**: [AI Engineering Co-op Intern](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) - Boston, MA _(Simplify)_
+- **KLA**: [Software Engineer Intern - Tooling Analytics & Automation](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517) - Ann Arbor, MI / Phoenix, AZ _(Simplify)_
+- **Intel**: [Software Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) - Hillsboro, OR _(Simplify)_
+- **Lilly USA**: [PhD Visual Analytics PhD Intern](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758) - Indianapolis, IN _(Simplify)_
+- **Robinhood**: [Software Engineer Intern - Android - Summer 2027](https://boards.greenhouse.io/robinhood/jobs/8142961) - Menlo Park, CA / NYC _(Simplify)_
+
 ## Dec 14, 07:05 PM ET
 
 - **Bombardier**: [Software Engineer Intern](https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors) - Wichita, KS _(Simplify)_
@@ -1492,11 +1500,3 @@
 - **Nintendo**: [Software Engineer Intern - Audio](https://careers.nintendo.com/?gh_jid=4470048009) - Redmond, WA _(Simplify)_
 - **Nintendo**: [Software Engineer Intern - CPU Profiler](https://careers.nintendo.com/?gh_jid=4469762009) - Redmond, WA _(Simplify)_
 - **Nintendo**: [Software Engineer Intern - CPU Debugger - NTD](https://careers.nintendo.com/?gh_jid=4471972009) - Redmond, WA _(Simplify)_
-
-## Nov 12, 02:35 AM ET
-
-- **Bask Health**: [Frontend Engineer Intern - Frontend Engineering](https://apply.workable.com/bask-health-1/j/9C2964C7CD/apply) - Remote in USA _(Simplify)_
-- **Bask Health**: [Creative Engineering Intern](https://apply.workable.com/bask-health-1/j/24DD93E3BA/apply) - Remote in USA _(Simplify)_
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineering-Intern--Summer-2027-_01886446-1) - West Valley City, UT _(Simplify)_
-- **Hewlett Packard Enterprise**: [Systems Architecture Research Associate Intern - Systems Architecture Lab](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Systems-Architecture-Lab-Research-Associate-Intern_1218728) - Milpitas, CA _(Simplify)_
-- **Nasdaq**: [Back End Software Developer Co-op Intern](https://job-boards.greenhouse.io/nasdaq/jobs/4453620009) - Toronto, ON, Canada _(Simplify)_
