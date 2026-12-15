@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 14, 09:35 PM ET
+
+- **Airbus**: [Engineering Applications Developer Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) - Wichita, KS _(Simplify)_
+
 ## Dec 14, 07:35 PM ET
 
 - **Commonwealth of Massachusetts**: [AI Engineering Co-op Intern](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) - Boston, MA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Nintendo**: [Software Engineer Intern - Performance Tools](https://careers.nintendo.com/?gh_jid=4473568009) - Redmond, WA _(Simplify)_
 - **Nintendo**: [Software Engineer Intern - Graphics](https://careers.nintendo.com/?gh_jid=4473550009) - Redmond, WA _(Simplify)_
 - **Nintendo**: [Software Engineer Intern - Connectivity](https://careers.nintendo.com/?gh_jid=4472147009) - Redmond, WA _(Simplify)_
-- **Nintendo**: [Software Engineer Intern - Platform Security](https://careers.nintendo.com/?gh_jid=4469778009) - Redmond, WA _(Simplify)_
-- **Nintendo**: [Software Engineer Intern - Audio](https://careers.nintendo.com/?gh_jid=4470048009) - Redmond, WA _(Simplify)_
-- **Nintendo**: [Software Engineer Intern - CPU Profiler](https://careers.nintendo.com/?gh_jid=4469762009) - Redmond, WA _(Simplify)_
-- **Nintendo**: [Software Engineer Intern - CPU Debugger - NTD](https://careers.nintendo.com/?gh_jid=4471972009) - Redmond, WA _(Simplify)_
