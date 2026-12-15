@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 14, 10:06 PM ET
+
+- **Celestica**: [Student Intern - Software & Hardware Engineer](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) - Austin, TX _(Simplify)_
+- **Celestica**: [AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) - Ontario, Canada _(Simplify)_
+- **AMETEK**: [Engineering Automation and AI Intern](https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors) - San Diego, CA _(Simplify)_
+- **AMETEK**: [Software Engineer Intern](https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors) - Leicester, UK _(Simplify)_
+- **Sun Life**: [Associate Software Engineer](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614) - Waterloo, ON, Canada _(Simplify)_
+
 ## Dec 14, 09:35 PM ET
 
 - **Airbus**: [Engineering Applications Developer Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) - Wichita, KS _(Simplify)_
@@ -1492,11 +1500,3 @@
 
 - **Conveo.ai**: [Engineer Intern](https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f/application?embed=true) - London, UK / Antwerp, Belgium _(Simplify)_
 
-## Nov 12, 03:05 AM ET
-
-- **TikTok**: [Software Engineer Intern - TikTok Search](https://lifeattiktok.com/search/7704696088079010053) - San Jose, CA _(Simplify)_
-- **Apple**: [Framebuffer Driver Engineer Intern](https://jobs.apple.com/en-us/details/200694489) - London, UK _(Simplify)_
-- **Apple**: [Camera Software Intern](https://jobs.apple.com/en-us/details/200694477) - Cambridge, UK _(Simplify)_
-- **Nintendo**: [Software Engineer Intern - Performance Tools](https://careers.nintendo.com/?gh_jid=4473568009) - Redmond, WA _(Simplify)_
-- **Nintendo**: [Software Engineer Intern - Graphics](https://careers.nintendo.com/?gh_jid=4473550009) - Redmond, WA _(Simplify)_
-- **Nintendo**: [Software Engineer Intern - Connectivity](https://careers.nintendo.com/?gh_jid=4472147009) - Redmond, WA _(Simplify)_
