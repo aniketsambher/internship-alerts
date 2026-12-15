@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 15, 03:35 PM ET
+
+- **CACI**: [Application Developer Intern](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) - King George, VA _(Simplify)_
+
 ## Dec 15, 03:05 PM ET
 
 - **Businessolver**: [Software Engineer Intern](https://www.businessolver.com/careers/openings/?gh_jid=8487756) - Remote in USA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Carlisle Companies**: [AI & Data Science Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016774046) - Carlisle, PA _(Simplify)_
 - **CME Group**: [Software Engineering Fellow](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Software-Engineering-Fellowship---Summer-2027_34824) - Chicago, IL _(Simplify)_
 
-## Nov 12, 06:35 PM ET
-
-- **Muon Space**: [Software Engineer Intern - Information Systems](https://job-boards.greenhouse.io/muonspace/jobs/5293973007) - San Jose, CA _(Simplify)_
-- **Lightmatter**: [Data & AI Platform Intern](https://boards.greenhouse.io/lightmatter/jobs/5474807008) - Boston, MA _(Simplify)_
