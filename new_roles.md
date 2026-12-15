@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 15, 04:30 PM ET
+
+- **Instacart**: [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) - United States - Remote _(careers page)_
+- **Instacart**: [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) - United States - Remote _(careers page)_
+
 ## Dec 15, 03:35 PM ET
 
 - **CACI**: [Application Developer Intern](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) - King George, VA _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Vital Lyfe**: [Software Engineer Intern](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true) - Torrance, CA _(Simplify)_
 - **CareSource**: [Software Engineer Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14136) - Remote in USA _(Simplify)_
 - **Cardinal Health**: [Technology Intern](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/OH-Dublin-Cardinal-Place/Technology-Internship--Summer-2027-_20189610-1) - Dublin, OH _(Simplify)_
-- **Atalanta**: [Forward Deployed Engineer Intern](https://jobs.ashbyhq.com/atalanta/732425ff-3461-49e6-9022-5b0cd732e6c1/application?embed=true) - Washington, DC _(Simplify)_
-- **Atalanta**: [Software Engineer Intern](https://jobs.ashbyhq.com/atalanta/52011b21-df9a-4304-81a9-005a79f55335/application?embed=true) - Washington, DC _(Simplify)_
-- **Carlisle Companies**: [AI & Data Science Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016774046) - Carlisle, PA _(Simplify)_
-- **CME Group**: [Software Engineering Fellow](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Software-Engineering-Fellowship---Summer-2027_34824) - Chicago, IL _(Simplify)_
-
