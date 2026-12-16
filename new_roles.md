@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 06:35 PM ET
+
+- **Schneider Electric**: [Software Engineer Intern](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) - Irvine, CA _(Simplify)_
+
 ## Dec 16, 06:05 PM ET
 
 - **Instacart**: [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) - United States - Remote _(careers page)_
@@ -1496,7 +1500,3 @@
 - **Camping World**: [Software Engineer Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/Software-Engineering-Intern_26_09080) - Chicago, IL _(Simplify)_
 
 ## Nov 14, 06:05 AM ET
-
-- **Shield AI**: [Engineer 1 New Grad - Software](https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true) - Arlington County, Arlington, VA _(Simplify)_
-
-## Nov 14, 05:35 AM ET
