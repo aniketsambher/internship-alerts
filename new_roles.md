@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 15, 09:35 PM ET
+
+- **Intuitive Surgical**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167342199) - Sunnyvale, CA _(Simplify)_
+- **Collaborative Robotics**: [Software Engineer Intern - Autonomy](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) - Santa Clara, CA _(Simplify)_
+- **Collaborative Robotics**: [Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) - Santa Clara, CA _(Simplify)_
+- **Collaborative Robotics**: [Software Engineer Intern - Agentic Robotics](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true) - Santa Clara, CA _(Simplify)_
+
 ## Dec 15, 07:35 PM ET
 
 - **Empire State Realty Trust**: [AI Intern](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) - NYC _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 - **Samsung**: [Compiler Engineer Intern](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) - San Jose, CA _(Simplify)_
 - **Aurora Innovation**: [Software Engineer Intern - Vehicle Platforms](https://jobs.ashbyhq.com/aurora-operations-inc/06daa269-c02b-43a4-88b8-b57a3ba335ef/application?embed=true) - Mountain View, CA _(Simplify)_
-
-## Nov 12, 10:05 PM ET
-
-- **Huawei**: [Researcher Intern - Multimodal AI & Interaction](https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction) - Markham, ON, Canada _(Simplify)_
-- **Huawei**: [Engineer Co-op - Openjiuwen AI Agent Platform](https://huaweicanada.recruitee.com/o/co-op-engineer-openjiuwen-ai-agent-platform) - Markham, ON, Canada _(Simplify)_
-- **Huawei**: [Engineer Co-op - Intelligent Real-Time Operating System](https://huaweicanada.recruitee.com/o/co-op-engineer-intelligent-real-time-operating-system) - Ottawa, ON, Canada _(Simplify)_
-- **Huawei**: [Engineer Distributed Agent System Co-op](https://huaweicanada.recruitee.com/o/co-op-engineer-distributed-agent-system-1) - Markham, ON, Canada _(Simplify)_
