@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 05:35 AM ET
+
+- **Amazon**: [Associate Delivery Consultant Intern - Professional Services A2C Delivery](https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027) - London, UK _(Simplify)_
+
 ## Dec 15, 09:35 PM ET
 
 - **Intuitive Surgical**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167342199) - Sunnyvale, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Shield AI**: [Human Machine Teaming Intern](https://jobs.lever.co/shieldai/a737063e-e831-49e1-98c3-25be44faac30/apply) - Washington, DC _(Simplify)_
 
-## Nov 13, 03:05 AM ET
-
-- **Samsung**: [Compiler Engineer Intern](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) - San Jose, CA _(Simplify)_
-- **Aurora Innovation**: [Software Engineer Intern - Vehicle Platforms](https://jobs.ashbyhq.com/aurora-operations-inc/06daa269-c02b-43a4-88b8-b57a3ba335ef/application?embed=true) - Mountain View, CA _(Simplify)_
