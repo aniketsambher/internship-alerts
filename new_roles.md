@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 15, 07:05 PM ET
+
+- **Pennsylvania State University**: [Undergraduate Research Assistant Intern](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1) - University Park, State College, PA _(Simplify)_
+
 ## Dec 15, 06:35 PM ET
 
 - **Ralliant**: [AI Product Quality & Innovation Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) - Beaverton, OR _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Huawei**: [Intern Engineer - Game Engine System](https://huaweicanada.recruitee.com/o/intern-engineer-game-engine-system) - Edmonton, AB, Canada _(Simplify)_
 - **Huawei**: [Engineer-Mobile AI Co-op](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) - Markham, ON, Canada _(Simplify)_
 
-## Nov 12, 07:05 PM ET
-
-- **Cintas**: [IT OT Software Engineer Intern](https://careers.cintas.com/job/Mason-IT-Intern-OT-Software-Engineer-OH-45040/1450367200/?ats=successfactors) - Mason, OH _(Simplify)_
-- **Bask Health**: [AI Engineering Intern](https://apply.workable.com/bask-health-1/j/F0E122E877/apply) - Remote in USA _(Simplify)_
