@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 16, 02:35 PM ET
+
+- **Synopsys**: [R&D Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20028) - Sunnyvale, CA _(Simplify)_
+- **Amtrak**: [System Engineer Intern](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) - Wilmington, DE _(Simplify)_
+- **Equinix**: [Forward Deployment Engineering Intern](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) - Redwood City, CA / Amsterdam, Netherlands / Chicago, IL _(Simplify)_
+- **Nightwing Intelligence Solutions**: [Software Developer Intern/Co-op](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) - Huntsville, AL _(Simplify)_
+
 ## Dec 16, 01:00 PM ET
 
 - **IBM**: [Software Developer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=128497) - Multiple Cities _(careers page)_
@@ -1493,10 +1500,3 @@
 
 - **Microsoft**: [Research Intern - Microsoft Research Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) - Redmond, WA _(Simplify)_
 - **NextEra Energy**: [Software Engineering Intern - Technical](https://jobs.nexteraenergy.com/job/Juno-Beach-Summer-Intern-Technical-FL-33408/1450749000/?ats=successfactors) - St Paul, MN _(Simplify)_
-- **Capital Group**: [Global Technology Summer Associate Intern](https://capgroup.wd1.myworkdayjobs.com/en-US/capitalgroupcareers/job/Irvine/CAMPUS-Global-Technology-Summer-Associate--2027-_JR7798) - Irvine, CA _(Simplify)_
-- **TC Energy**: [Intelligent Operations Technology Intern](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Spokane-Washington/Intern--Intelligent-Operations-Technology_JR-10919) - Spokane, WA _(Simplify)_
-
-## Nov 13, 06:35 PM ET
-
-- **FieldPulse**: [AI Intern](https://ats.rippling.com/fieldpulse/jobs/bfade8ef-2509-4042-b400-019fe3a84a7d) - Dallas, TX _(Simplify)_
-
