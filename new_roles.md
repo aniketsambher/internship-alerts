@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 01:00 PM ET
+
+- **IBM**: [Software Developer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=128497) - Multiple Cities _(careers page)_
+
 ## Dec 16, 11:35 AM ET
 
 - **Arthrex**: [3D Application Developer Intern](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) - Naples, FL _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 13, 06:35 PM ET
 
 - **FieldPulse**: [AI Intern](https://ats.rippling.com/fieldpulse/jobs/bfade8ef-2509-4042-b400-019fe3a84a7d) - Dallas, TX _(Simplify)_
-
-## Nov 13, 02:05 PM ET
-
-- **CrowdStrike**: [Insider Risk Engineering Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Insider-Risk-Engineering-Intern---Summer-2027_R30718) - 3 Locations _(careers page)_
 
