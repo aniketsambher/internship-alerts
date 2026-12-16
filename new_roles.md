@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 16, 03:05 PM ET
+
+- **TikTok**: [Software Engineer Intern - Video-on-Demand Algorithm](https://lifeattiktok.com/search/7670281449669790005) - San Jose, CA _(Simplify)_
+- **Royal Bank of Canada**: [Technical Systems Analyst Co-op - Technology & Operations](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) - Toronto, ON, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Technical Systems Analyst Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1) - Toronto, ON, Canada _(Simplify)_
+- **Alexion**: [Statistical Programming Intern](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) - Boston, MA _(Simplify)_
+
 ## Dec 16, 02:35 PM ET
 
 - **Synopsys**: [R&D Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20028) - Sunnyvale, CA _(Simplify)_
@@ -1493,10 +1500,3 @@
 - **Shield AI**: [Engineer 1 New Grad - Software](https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true) - Arlington County, Arlington, VA _(Simplify)_
 
 ## Nov 14, 03:05 AM ET
-
-- **Carnegie Mellon University**: [Enabling Mission Capability at Scale Intern](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) - Pittsburgh, PA _(Simplify)_
-
-## Nov 13, 07:06 PM ET
-
-- **Microsoft**: [Research Intern - Microsoft Research Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) - Redmond, WA _(Simplify)_
-- **NextEra Energy**: [Software Engineering Intern - Technical](https://jobs.nexteraenergy.com/job/Juno-Beach-Summer-Intern-Technical-FL-33408/1450749000/?ats=successfactors) - St Paul, MN _(Simplify)_
