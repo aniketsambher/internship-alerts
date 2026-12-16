@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 15, 07:35 PM ET
+
+- **Empire State Realty Trust**: [AI Intern](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) - NYC _(Simplify)_
+- **Trinzic**: [Planetary Sampling Automation Development Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1) - Mountain View, CA _(Simplify)_
+
 ## Dec 15, 07:05 PM ET
 
 - **Pennsylvania State University**: [Undergraduate Research Assistant Intern](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1) - University Park, State College, PA _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Huawei**: [Engineer Co-op - Openjiuwen AI Agent Platform](https://huaweicanada.recruitee.com/o/co-op-engineer-openjiuwen-ai-agent-platform) - Markham, ON, Canada _(Simplify)_
 - **Huawei**: [Engineer Co-op - Intelligent Real-Time Operating System](https://huaweicanada.recruitee.com/o/co-op-engineer-intelligent-real-time-operating-system) - Ottawa, ON, Canada _(Simplify)_
 - **Huawei**: [Engineer Distributed Agent System Co-op](https://huaweicanada.recruitee.com/o/co-op-engineer-distributed-agent-system-1) - Markham, ON, Canada _(Simplify)_
-- **Huawei**: [Software Engineer Co-op - AI Software Engineering](https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering) - Markham, ON, Canada _(Simplify)_
-- **Huawei**: [Engineer Co-op - Compiler](https://huaweicanada.recruitee.com/o/co-op-engineer-compiler-7) - Markham, ON, Canada _(Simplify)_
-- **Huawei**: [Intern Engineer - Game Engine System](https://huaweicanada.recruitee.com/o/intern-engineer-game-engine-system) - Edmonton, AB, Canada _(Simplify)_
-- **Huawei**: [Engineer-Mobile AI Co-op](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) - Markham, ON, Canada _(Simplify)_
-
