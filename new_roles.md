@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 11:35 AM ET
+
+- **Arthrex**: [3D Application Developer Intern](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) - Naples, FL _(Simplify)_
+
 ## Dec 16, 11:05 AM ET
 
 - **CareSource**: [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) - Remote in USA _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 13, 02:05 PM ET
 
 - **CrowdStrike**: [Insider Risk Engineering Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Insider-Risk-Engineering-Intern---Summer-2027_R30718) - 3 Locations _(careers page)_
-
-## Nov 13, 12:36 PM ET
-
-- **IBM**: [Software Developer Intern-Rochester, MN](https://careers.ibm.com/careers/JobDetail?jobId=130103) - ROCHESTER, US _(careers page)_
 
