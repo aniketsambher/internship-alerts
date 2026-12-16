@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 06:05 PM ET
+
+- **Instacart**: [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) - United States - Remote _(careers page)_
+
 ## Dec 16, 03:05 PM ET
 
 - **TikTok**: [Software Engineer Intern - Video-on-Demand Algorithm](https://lifeattiktok.com/search/7670281449669790005) - San Jose, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Shield AI**: [Engineer 1 New Grad - Software](https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true) - Arlington County, Arlington, VA _(Simplify)_
 
 ## Nov 14, 05:35 AM ET
-
-- **Shield AI**: [Engineer 1 New Grad - Software](https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true) - Arlington County, Arlington, VA _(Simplify)_
-
-## Nov 14, 03:05 AM ET
