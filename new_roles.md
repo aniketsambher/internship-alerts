@@ -1,5 +1,14 @@
 # New internships, newest first
 
+## Dec 16, 11:05 AM ET
+
+- **CareSource**: [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) - Remote in USA _(Simplify)_
+- **Keysight Technologies**: [Application Engineer Intern](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) - Santa Rosa, CA _(Simplify)_
+- **Synopsys**: [AI Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20043) - Mississauga, ON, Canada _(Simplify)_
+- **Cencora**: [IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) - Conshohocken, PA _(Simplify)_
+- **TD Bank**: [Technology Industry Placement Intern](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160) - Belfast, UK _(Simplify)_
+- **T-Mobile**: [AI Product Innovation Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) - Bellevue, WA _(Simplify)_
+
 ## Dec 16, 06:35 AM ET
 
 - **Keyfactor**: [Software Development Intern - Analytics & AI](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) - Remote in USA _(Simplify)_
@@ -1490,13 +1499,4 @@
 ## Nov 13, 12:36 PM ET
 
 - **IBM**: [Software Developer Intern-Rochester, MN](https://careers.ibm.com/careers/JobDetail?jobId=130103) - ROCHESTER, US _(careers page)_
-
-## Nov 13, 10:36 AM ET
-
-- **Cantor Fitzgerald**: [Technology Summer Internship - Development](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250537) - London, UK _(Simplify)_
-- **Valeo**: [Software Engineer Intern](https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794) - Troy, MI _(Simplify)_
-
-## Nov 13, 09:40 AM ET
-
-- **IBM**: [Applied AI Research Intern - R&D Internship – 2027 - YORKTOWN HEIGHTS](https://careers.ibm.com/careers/JobDetail?jobId=143000) - Yorktown Heights, US _(careers page)_
 
