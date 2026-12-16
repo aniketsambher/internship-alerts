@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 06:35 AM ET
+
+- **Keyfactor**: [Software Development Intern - Analytics & AI](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) - Remote in USA _(Simplify)_
+
 ## Dec 16, 05:35 AM ET
 
 - **Amazon**: [Associate Delivery Consultant Intern - Professional Services A2C Delivery](https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027) - London, UK _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 13, 09:40 AM ET
 
 - **IBM**: [Applied AI Research Intern - R&D Internship – 2027 - YORKTOWN HEIGHTS](https://careers.ibm.com/careers/JobDetail?jobId=143000) - Yorktown Heights, US _(careers page)_
-
-## Nov 13, 06:05 AM ET
-
-- **Shield AI**: [Human Machine Teaming Intern](https://jobs.lever.co/shieldai/a737063e-e831-49e1-98c3-25be44faac30/apply) - Washington, DC _(Simplify)_
 
