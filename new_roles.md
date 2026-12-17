@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 17, 03:36 PM ET
+
+- **Paccar**: [Software Development Intern](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) - McKinney, TX _(Simplify)_
+- **HUB**: [Student Programmer Analyst Intern](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) - Edmonton, AB, Canada _(Simplify)_
+- **Monolithic Power Systems**: [iOS / iPadOS Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) - San Jose, CA _(Simplify)_
+
 ## Dec 17, 03:05 PM ET
 
 - **Intuitive Surgical**: [Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167742699) - Sunnyvale, CA _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **Sedaro**: [Compiler Intern - Simulator](https://sedarotech.bamboohr.com/careers/95/) - Arlington County, Arlington, VA _(Simplify)_
 
 ## Nov 17, 05:06 AM ET
-
-- **Terranova**: [AI Intern](https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942/application?embed=true) - Berkeley, CA _(Simplify)_
-
-## Nov 17, 04:35 AM ET
-
-- **Remanence**: [Engineer Intern](https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525/application?embed=true) - London, UK / Paris, France _(Simplify)_
