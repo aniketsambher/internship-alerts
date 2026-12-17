@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 17, 05:35 AM ET
+
+- **GreenLancer**: [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) - Detroit, MI _(Simplify)_
+
 ## Dec 17, 05:05 AM ET
 
 - **WSP**: [Intelligent Grid Solutions Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043) - Houston, TX _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **JMP Statistical Discovery**: [JMP Core User Interface Team R&D Intern - Master's/PhD](https://jmp-sas.icims.com/jobs/47455/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
 - **Atalanta**: [Forward Deployed Engineer Intern](https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true) - Washington, DC _(Simplify)_
 - **Reliable Robotics**: [Displays Software Engineer Intern](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9/application?embed=true) - Mountain View, CA _(Simplify)_
-- **Federal Home Loan Bank of Des Moines**: [IT Back Office Co-op](https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/IT-Back-Office-Co-Op_REQ00697) - Des Moines, IA _(Simplify)_
-- **Federal Home Loan Bank of Des Moines**: [Application Development Co-op](https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/Application-Development-Co-Op_REQ00683) - Des Moines, IA _(Simplify)_
-
-## Nov 16, 06:35 PM ET
