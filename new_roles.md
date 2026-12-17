@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 17, 05:05 AM ET
+
+- **WSP**: [Intelligent Grid Solutions Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043) - Houston, TX _(Simplify)_
+
 ## Dec 17, 03:05 AM ET
 
 - **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602) - Toronto, ON, Canada _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Federal Home Loan Bank of Des Moines**: [Application Development Co-op](https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/Application-Development-Co-Op_REQ00683) - Des Moines, IA _(Simplify)_
 
 ## Nov 16, 06:35 PM ET
-
-- **Quest Analytics**: [Software Engineer Intern - C# - ASP.NET](https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply) - Overland Park, KS _(Simplify)_
-- **TikTok**: [Client Security & Data Foundation Machine Learning Engineer Intern](https://lifeattiktok.com/search/7708750900450134325) - San Jose, CA _(Simplify)_
-- **SAS**: [Optimization Intern](https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
