@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 17, 06:35 PM ET
+
+- **Regal Rexnord**: [Information Technology Co-op](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650) - Lincoln, MO _(Simplify)_
+
 ## Dec 17, 03:36 PM ET
 
 - **Paccar**: [Software Development Intern](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) - McKinney, TX _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 ## Nov 17, 05:36 AM ET
 
-- **Sedaro**: [Software Engineer Intern](https://sedarotech.bamboohr.com/careers/97/) - Arlington County, Arlington, VA _(Simplify)_
-- **Sedaro**: [Compiler Intern - Simulator](https://sedarotech.bamboohr.com/careers/95/) - Arlington County, Arlington, VA _(Simplify)_
-
-## Nov 17, 05:06 AM ET
