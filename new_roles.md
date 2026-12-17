@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 16, 09:35 PM ET
+
+- **Tesla**: [Software Engineer Intern - Service Engineering Toolbox Team](https://www.tesla.com/careers/search/job/293239) - Palo Alto, CA _(Simplify)_
+- **Smartsheet**: [Software Engineer Intern - Create, Onboarding & Learning Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) - Bellevue, WA _(Simplify)_
+- **Royal Bank of Canada**: [Capital Markets Co-op - QTS, Software Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1) - Bedford, NS, Canada _(Simplify)_
+- **Royal Bank of Canada**: [Capital Markets Intern - Quantitative Technology Services, Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037) - Bedford, NS, Canada _(Simplify)_
+
 ## Dec 16, 07:35 PM ET
 
 - **Copart**: [AI Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) - Dallas, TX _(Simplify)_
@@ -1493,10 +1500,3 @@
 ## Nov 15, 06:35 AM ET
 
 - **NCR Atleos**: [Software Engineer Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Software-Engineering-Internship_R1154942) - Dundee, UK _(Simplify)_
-
-## Nov 15, 03:05 AM ET
-
-- **Blizzard Entertainment**: [Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation---Cinematic-Tools-Engineering_R028350) - Irvine, CA _(Simplify)_
-- **Genesys**: [Web Software Developer Intern - WFM](https://genesys.wd1.myworkdayjobs.com/2_genesys_jobs/job/Toronto-Flexible/Web-Software-Developer-Intern--WFM-_JR112214-3) - Toronto, ON, Canada _(Simplify)_
-
-## Nov 14, 07:05 PM ET
