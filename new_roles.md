@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 17, 11:35 AM ET
+
+- **Clarius Mobile Health**: [Software Development Co-op](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) - Vancouver, BC, Canada _(Simplify)_
+- **G-Research**: [Architecture and Innovation Software Engineer Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891) - London, UK _(Simplify)_
+
 ## Dec 17, 06:35 AM ET
 
 - **Steelhead Technologies**: [Software Engineer Co-op](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0) - Calumet, MI _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **HexArmor**: [Software Engineer Intern](https://job-boards.greenhouse.io/hexarmor/jobs/8206200003) - Atlanta, GA _(Simplify)_
 
 ## Nov 16, 07:05 PM ET
-
-- **Bound**: [Engineering Intern](https://ats.rippling.com/bound/jobs/f489575d-5484-4c43-9b6d-a9dce9b29bcd) - Ames, IA _(Simplify)_
-- **ServiceNow**: [Associate Forward Deployed Solution Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161936128) - Santa Clara, CA / NYC _(Simplify)_
-- **ServiceNow**: [Forward Deployed Solution Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161936020) - Santa Clara, CA / NYC _(Simplify)_
-- **Forterra**: [Software Engineer Intern](https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395) - Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA _(Simplify)_
