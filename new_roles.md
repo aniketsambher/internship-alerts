@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 17, 03:05 PM ET
+
+- **Intuitive Surgical**: [Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167742699) - Sunnyvale, CA _(Simplify)_
+- **Planet Labs**: [Radiometry Software Engineering Intern - Calibration & Validation](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) - SF _(Simplify)_
+
 ## Dec 17, 02:35 PM ET
 
 - **Skyworks**: [AI Engineering Co-op](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) - United States _(Simplify)_
@@ -1495,8 +1500,3 @@
 ## Nov 17, 04:35 AM ET
 
 - **Remanence**: [Engineer Intern](https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525/application?embed=true) - London, UK / Paris, France _(Simplify)_
-
-## Nov 17, 03:05 AM ET
-
-- **Critical Environment Technologies**: [Computer Science Co-op](https://cetci.bamboohr.com/careers/92/) - Delta, BC, Canada _(Simplify)_
-
