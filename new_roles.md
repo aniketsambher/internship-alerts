@@ -1,5 +1,31 @@
 # New internships, newest first
 
+## Dec 17, 03:05 AM ET
+
+- **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Junior Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Junior Mainframe Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Junior Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597) - Toronto, ON, Canada _(Simplify)_
+- **HP Inc.**: [Personal Systems Engineer Intern](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1) - Spring, TX _(Simplify)_
+- **HP Inc.**: [Personal Systems Engineering Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404) - Spring, TX _(Simplify)_
+- **Rivian**: [Software Engineer Intern - AI Platform, Autonomy](https://careers.rivian.com/jobs/37339?icims=1&lang=en-us) - Palo Alto, CA _(Simplify)_
+- **NetApp**: [Software Engineer Intern - Systems](https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors) - Morrisville, NC / San Jose, CA _(Simplify)_
+- **NetApp**: [Software Engineer Intern - Cloud](https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors) - Morrisville, NC / San Jose, CA _(Simplify)_
+- **Western Digital**: [Software Engineering Intern](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) - Fremont, CA / Rochester, MN / San Jose, CA / Irvine, CA / Colorado Springs, CO / Longmont, CO _(Simplify)_
+- **Rivian and Volkswagen Group Technologies**: [Software Engineering Intern - Applications, Infotainment & Mobile](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true) - Toronto, ON, Canada / Vancouver, BC, Canada _(Simplify)_
+- **Rivian and Volkswagen Group Technologies**: [Software Engineer Intern - Connected Systems](https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f/application?embed=true) - Palo Alto, CA / Irvine, CA _(Simplify)_
+- **Qualcomm**: [Software Engineer Intern](https://qualcomm.eightfold.ai/careers/job/446720740529) - San Diego, CA _(Simplify)_
+- **Inmar Intelligence**: [Software Engineering Intern](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638) - Winston-Salem, NC _(Simplify)_
+- **NCR Atleos**: [Technology Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Technology-Intern_R1154684) - Frisco, TX / Atlanta, GA _(Simplify)_
+- **HP Inc.**: [Software and Engineering Intern - Imaging and Print](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142) - Corvallis, OR _(Simplify)_
+- **HP Inc.**: [Software and Engineering Intern - Imaging and Print](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) - Corvallis, OR _(Simplify)_
+- **HP Inc.**: [Software Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906) - Austin, TX / Spring, TX / Fort Collins, CO _(Simplify)_
+- **HP Inc.**: [Software Intern](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1) - Austin, TX / Spring, TX / Fort Collins, CO _(Simplify)_
+- **HP Inc.**: [Enterprise Operations Software Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-1) - Spring, TX _(Simplify)_
+- **HP Inc.**: [Enterprise Operations Software Intern](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2) - Spring, TX _(Simplify)_
+
 ## Dec 16, 10:05 PM ET
 
 - **Handshake**: [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true) - SF _(Simplify)_
@@ -1474,29 +1500,3 @@
 - **Quest Analytics**: [Software Engineer Intern - C# - ASP.NET](https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply) - Overland Park, KS _(Simplify)_
 - **TikTok**: [Client Security & Data Foundation Machine Learning Engineer Intern](https://lifeattiktok.com/search/7708750900450134325) - San Jose, CA _(Simplify)_
 - **SAS**: [Optimization Intern](https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
-- **SRI International**: [Software Engineering/Full Stack Development Co-op](https://careers-sri.icims.com/jobs/6541/job?mobile=true&needsRedirect=false) - Princeton, NJ _(Simplify)_
-- **Keyrock**: [Innovation Quant Developer Intern - DeFi/Corporate Development](https://jobs.ashbyhq.com/keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd/application?embed=true) - London, UK / Brussels, Belgium _(Simplify)_
-
-## Nov 16, 06:16 PM ET
-
-- **LinkedIn**: [Systems & Infrastructure Engineer Intern, Masters - Summer 2027 (Mountain View, CA)](https://jobs.smartrecruiters.com/LinkedIn3/744000161930950) - Mountain View, CA, United States _(careers page)_
-
-## Nov 16, 11:05 AM ET
-
-- **Boston Scientific**: [AI Acceleration Intern](https://bostonscientific.eightfold.ai/careers/job/563602813862390) - Marlborough, MA _(Simplify)_
-- **Boston Scientific**: [AI Engineer Intern - Generative & Agentic AI](https://bostonscientific.eightfold.ai/careers/job/563602813827837) - Marlborough, MA / Maple Grove, MN / Arden Hills, MN _(Simplify)_
-- **Qualcomm**: [GPU Compiler Intern](https://qualcomm.eightfold.ai/careers/job/446722152489) - Cambridge, UK _(Simplify)_
-- **Shopify**: [Software Engineer Intern](https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a) - Montreal, QC, Canada / Toronto, ON, Canada / Ottawa, ON, Canada _(Simplify)_
-
-## Nov 16, 07:55 AM ET
-
-- **Shopify**: [Applied Machine Learning Engineering Internships Summer 2027](https://www.shopify.com/careers/applied-machine-learning-engineering-internships-summer-2027_1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536) _(careers page)_
-- **Shopify**: [Data Internships Summer 2027](https://www.shopify.com/careers/data-internships-summer-2027_33763bbb-341b-4d78-be50-4076570e5e95) _(careers page)_
-
-## Nov 16, 05:40 AM ET
-
-- **Instil Software Ltd**: [Software Engineer Placement Intern](https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563/application?embed=true) - Belfast, UK _(Simplify)_
-
-## Nov 15, 11:05 AM ET
-
-- **Carnegie Mellon University**: [Enabling Mission Capability at Scale Intern](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300) - Pittsburgh, PA _(Simplify)_
