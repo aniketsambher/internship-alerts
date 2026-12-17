@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 10:05 PM ET
+
+- **Handshake**: [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true) - SF _(Simplify)_
+
 ## Dec 16, 09:35 PM ET
 
 - **Tesla**: [Software Engineer Intern - Service Engineering Toolbox Team](https://www.tesla.com/careers/search/job/293239) - Palo Alto, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 15, 11:05 AM ET
 
 - **Carnegie Mellon University**: [Enabling Mission Capability at Scale Intern](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300) - Pittsburgh, PA _(Simplify)_
-
-## Nov 15, 06:35 AM ET
-
-- **NCR Atleos**: [Software Engineer Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Software-Engineering-Internship_R1154942) - Dundee, UK _(Simplify)_
