@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 17, 02:35 PM ET
+
+- **Skyworks**: [AI Engineering Co-op](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) - United States _(Simplify)_
+- **Synopsys**: [Simulation and Analysis Design Intern](https://synopsys.avature.net/careers/JobDetail/20126) - Canonsburg, PA _(Simplify)_
+- **RTX**: [Networking and Machine Learning Research Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) - Cambridge, MA _(Simplify)_
+- **Motorola Solutions**: [Android Platform Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365) - Schaumburg, IL / Plantation, FL _(Simplify)_
+
 ## Dec 17, 01:00 PM ET
 
 - **IBM**: [Software Developer Intern 2027 - CAMBRIDGE](https://careers.ibm.com/careers/JobDetail?jobId=149715) - Cambridge, US _(careers page)_
@@ -1492,11 +1499,4 @@
 ## Nov 17, 03:05 AM ET
 
 - **Critical Environment Technologies**: [Computer Science Co-op](https://cetci.bamboohr.com/careers/92/) - Delta, BC, Canada _(Simplify)_
-
-## Nov 17, 02:35 AM ET
-
-- **ECM Tek**: [Developer Intern - Python Development](https://ecmtek.bamboohr.com/careers/51/) - Nashville, TN _(Simplify)_
-- **Birdseye Security Solutions**: [Software Developer Intern](https://birdseyeaccount.bamboohr.com/careers/286/) - Mississauga, ON, Canada _(Simplify)_
-- **IPConfigure**: [Software Development for Video Surveillance Software Intern](https://ipconfigure.bamboohr.com/careers/71/) - Norfolk, VA _(Simplify)_
-- **SecurityMetrics**: [Software Engineer Intern](https://securitymetrics.bamboohr.com/careers/215/) - Orem, UT _(Simplify)_
 
