@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 17, 12:35 PM ET
+
+- **NinjaHoldings**: [Software Engineer Intern](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) - Chicago, IL _(Simplify)_
+- **Camping World**: [Junior AI Engineer Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290) - Chicago, IL _(Simplify)_
+- **GE Aerospace**: [Programming Intern](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1) - Bromont, QC, Canada _(Simplify)_
+
 ## Dec 17, 11:35 AM ET
 
 - **Clarius Mobile Health**: [Software Development Co-op](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) - Vancouver, BC, Canada _(Simplify)_
@@ -1494,9 +1500,3 @@
 
 - **Punchcut**: [Design Engineer Intern](https://punchcut.bamboohr.com/careers/65/) - SF _(Simplify)_
 - **Soros Fund Management**: [Trading Intern - Middle and Back Office Dev](https://job-boards.greenhouse.io/familyoffice/jobs/8202862003) - NYC _(Simplify)_
-
-## Nov 16, 09:36 PM ET
-
-- **HexArmor**: [Software Engineer Intern](https://job-boards.greenhouse.io/hexarmor/jobs/8206200003) - Atlanta, GA _(Simplify)_
-
-## Nov 16, 07:05 PM ET
