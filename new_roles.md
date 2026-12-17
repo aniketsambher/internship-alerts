@@ -1,5 +1,15 @@
 # New internships, newest first
 
+## Dec 16, 07:05 PM ET
+
+- **Synopsys**: [S&D Design Intern - Computational Geometry](https://synopsys.avature.net/careers/JobDetail/20125) - Boulder, CO _(Simplify)_
+- **Figure**: [Middleware Intern](https://job-boards.greenhouse.io/figureai/jobs/4736967006) - San Jose, CA _(Simplify)_
+- **Panasonic Holdings**: [Data Analytics and AI Intern - Cloud Applications](https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us) - Newark, NJ _(Simplify)_
+- **Keysight Technologies**: [R&D Software Engineer Intern](https://jobs.keysight.com/jobs/63801?icims=1&lang=en-us) - Santa Rosa, CA _(Simplify)_
+- **Anduril**: [Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) - Washington, DC _(Simplify)_
+- **TerraPower**: [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) - Bellevue, WA _(Simplify)_
+- **Genentech**: [Computational Sciences Center of Excellence Intern - Analytics and Workflows](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040) - South SF _(Simplify)_
+
 ## Dec 16, 06:35 PM ET
 
 - **Schneider Electric**: [Software Engineer Intern](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) - Irvine, CA _(Simplify)_
@@ -1490,13 +1500,3 @@
 - **RTX**: [Software Engineering Co-op](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Co-op--Summer-Fall-_01884404) - Richardson, TX _(Simplify)_
 
 ## Nov 14, 06:35 PM ET
-
-- **USAA**: [Technology Intern](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Technology-Intern_R0120133) - Plano, TX / San Antonio, TX / Phoenix, AZ _(Simplify)_
-
-## Nov 14, 11:05 AM ET
-
-- **SAS**: [Software Developer Intern - Go/Golang Experience](https://careers-sas.icims.com/jobs/42797/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
-- **Martin Marietta**: [Software Data Integration Engineer Intern](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146) - Raleigh, NC _(Simplify)_
-- **Camping World**: [Software Engineer Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/Software-Engineering-Intern_26_09080) - Chicago, IL _(Simplify)_
-
-## Nov 14, 06:05 AM ET
