@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 17, 01:00 PM ET
+
+- **IBM**: [Software Developer Intern 2027 - CAMBRIDGE](https://careers.ibm.com/careers/JobDetail?jobId=149715) - Cambridge, US _(careers page)_
+
 ## Dec 17, 12:35 PM ET
 
 - **NinjaHoldings**: [Software Engineer Intern](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) - Chicago, IL _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **IPConfigure**: [Software Development for Video Surveillance Software Intern](https://ipconfigure.bamboohr.com/careers/71/) - Norfolk, VA _(Simplify)_
 - **SecurityMetrics**: [Software Engineer Intern](https://securitymetrics.bamboohr.com/careers/215/) - Orem, UT _(Simplify)_
 
-## Nov 16, 10:06 PM ET
-
-- **Punchcut**: [Design Engineer Intern](https://punchcut.bamboohr.com/careers/65/) - SF _(Simplify)_
-- **Soros Fund Management**: [Trading Intern - Middle and Back Office Dev](https://job-boards.greenhouse.io/familyoffice/jobs/8202862003) - NYC _(Simplify)_
