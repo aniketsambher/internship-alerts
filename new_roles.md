@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 17, 06:35 AM ET
+
+- **Steelhead Technologies**: [Software Engineer Co-op](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0) - Calumet, MI _(Simplify)_
+
 ## Dec 17, 05:35 AM ET
 
 - **GreenLancer**: [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) - Detroit, MI _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **ServiceNow**: [Associate Forward Deployed Solution Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161936128) - Santa Clara, CA / NYC _(Simplify)_
 - **ServiceNow**: [Forward Deployed Solution Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161936020) - Santa Clara, CA / NYC _(Simplify)_
 - **Forterra**: [Software Engineer Intern](https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395) - Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA _(Simplify)_
-- **Minitab**: [Software Engineer Intern](https://job-boards.greenhouse.io/minitab/jobs/8200708003) - State College, PA _(Simplify)_
-- **JMP Statistical Discovery**: [JMP Core User Interface Team R&D Intern - Master's/PhD](https://jmp-sas.icims.com/jobs/47455/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
-- **Atalanta**: [Forward Deployed Engineer Intern](https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true) - Washington, DC _(Simplify)_
-- **Reliable Robotics**: [Displays Software Engineer Intern](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9/application?embed=true) - Mountain View, CA _(Simplify)_
