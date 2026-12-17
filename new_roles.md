@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 16, 07:35 PM ET
+
+- **Copart**: [AI Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) - Dallas, TX _(Simplify)_
+
 ## Dec 16, 07:05 PM ET
 
 - **Synopsys**: [S&D Design Intern - Computational Geometry](https://synopsys.avature.net/careers/JobDetail/20125) - Boulder, CO _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Genesys**: [Web Software Developer Intern - WFM](https://genesys.wd1.myworkdayjobs.com/2_genesys_jobs/job/Toronto-Flexible/Web-Software-Developer-Intern--WFM-_JR112214-3) - Toronto, ON, Canada _(Simplify)_
 
 ## Nov 14, 07:05 PM ET
-
-- **RTX**: [Software Engineering Co-op](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Co-op--Summer-Fall-_01884404) - Richardson, TX _(Simplify)_
-
-## Nov 14, 06:35 PM ET
