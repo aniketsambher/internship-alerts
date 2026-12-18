@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 18, 11:35 AM ET
+
+- **Apple**: [Software Engineer Intern - AI & Data Platforms](https://jobs.apple.com/en-us/details/200699899) - London, UK _(Simplify)_
+- **GM Financial**: [Software Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) - Irving, TX _(Simplify)_
+- **Medical Associates Clinic & Health Plans**: [IT AI Development Intern](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) - Dubuque, IA _(Simplify)_
+
 ## Dec 18, 10:35 AM ET
 
 - **Copart**: [Software Engineer Intern - ERP](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) - Dallas, TX _(Simplify)_
@@ -1493,10 +1499,4 @@
 
 - **Trainline**: [Engineer Intern](https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd/application?embed=true) - London, UK _(Simplify)_
 - **Cerence**: [Student Worker Intern](https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---Great-Britain/Student-Worker_R0006047) - Remote in UK _(Simplify)_
-
-## Nov 18, 02:35 AM ET
-
-- **SSI**: [Software Developer Co-op](https://ssicorporate.bamboohr.com/careers/101/) - Victoria, BC, Canada _(Simplify)_
-
-## Nov 18, 12:01 AM ET
 
