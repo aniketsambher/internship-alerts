@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 17, 10:35 PM ET
+
+- **Lux Aeterna**: [Software Engineer Intern - Ground & Operations](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) - Denver, CO _(Simplify)_
+
 ## Dec 17, 10:05 PM ET
 
 - **Tesla**: [Mobile Applications Intern - Automated Diagnostics](https://www.tesla.com/careers/search/job/292512) - Palo Alto, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Raptor Maps**: [Software Engineer Intern](https://ats.rippling.com/raptor-maps-inc/jobs/be25d98e-262f-42a2-8276-dffbfbbf402a) - Somerville, MA _(Simplify)_
 - **Starwood Capital Group**: [Agentic Engineering Intern](https://jobs.jobvite.com/starwoodcapitalgroup/job/okzWAfw9?nl=1&nl=1&fr=false) - NYC _(Simplify)_
 - **Lean TECHniques**: [Software Engineer Intern](https://jobs.ashbyhq.com/leantechniques/c89ba377-fab3-4246-a0cf-9d954cf4c862/application?embed=true) - Johnston, IA _(Simplify)_
-- **Akuna Capital University**: [Software Engineer Intern - Python](https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853) - Chicago, IL _(Simplify)_
-
-## Nov 17, 04:56 PM ET
-
