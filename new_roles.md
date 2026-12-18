@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 17, 07:05 PM ET
+
+- **Prophet**: [Software Engineer Intern - AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005) - NYC _(Simplify)_
+- **Schonfeld**: [Software Engineer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) - Greenwich, CT _(Simplify)_
+- **Rocket Companies**: [Marketing Application Developer Intern](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398) - Detroit, MI _(Simplify)_
+- **Royal Bank of Canada**: [AI & Data Scientist Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) - Toronto, ON, Canada _(Simplify)_
+- **Vanderlande Industries**: [Controls Support Engineer Intern](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) - Remote in USA _(Simplify)_
+
 ## Dec 17, 06:35 PM ET
 
 - **Regal Rexnord**: [Information Technology Co-op](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650) - Lincoln, MO _(Simplify)_
@@ -1492,11 +1500,3 @@
 
 - **Emerson Electric**: [Software Engineer Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013632) - Austin, TX _(Simplify)_
 - **Prometheus Group**: [Web Development Intern](https://prometheusgroup.bamboohr.com/careers/97/) - Raleigh, NC _(Simplify)_
-- **Robert Bosch Venture Capital**: [AI Application Intern](https://jobs.smartrecruiters.com/BoschGroup/744000162076254) - Farmington Hills, MI _(Simplify)_
-
-## Nov 17, 06:05 AM ET
-
-- **FSP**: [Placement Software Developer Intern](https://fsp.bamboohr.com/careers/323/) - Glasgow, UK / Reading, UK _(Simplify)_
-
-## Nov 17, 05:36 AM ET
-
