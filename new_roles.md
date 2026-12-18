@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 17, 10:05 PM ET
+
+- **Tesla**: [Mobile Applications Intern - Automated Diagnostics](https://www.tesla.com/careers/search/job/292512) - Palo Alto, CA _(Simplify)_
+- **Tesla**: [Software Engineer Intern - Cell Data Engineering](https://www.tesla.com/careers/search/job/293227) - Palo Alto, CA _(Simplify)_
+- **Tesla**: [Software Engineer Intern - Module Infrastructure, Terafab](https://www.tesla.com/careers/search/job/293401) - Austin, TX _(Simplify)_
+
 ## Dec 17, 07:35 PM ET
 
 - **SPS Commerce**: [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) - Minneapolis, MN _(Simplify)_
@@ -1493,10 +1499,4 @@
 - **Akuna Capital University**: [Software Engineer Intern - Python](https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853) - Chicago, IL _(Simplify)_
 
 ## Nov 17, 04:56 PM ET
-
-- **CrowdStrike**: [AI Research Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599) - 4 Locations _(careers page)_
-
-## Nov 17, 04:41 PM ET
-
-- **Oracle**: [OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - February 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350821) - Nashville, TN, United States _(careers page)_
 
