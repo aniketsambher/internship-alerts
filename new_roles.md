@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 17, 07:35 PM ET
+
+- **SPS Commerce**: [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) - Minneapolis, MN _(Simplify)_
+
 ## Dec 17, 07:05 PM ET
 
 - **Prophet**: [Software Engineer Intern - AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005) - NYC _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Oracle**: [OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - February 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350821) - Nashville, TN, United States _(careers page)_
 
-## Nov 17, 10:35 AM ET
-
-- **Emerson Electric**: [Software Engineer Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013632) - Austin, TX _(Simplify)_
-- **Prometheus Group**: [Web Development Intern](https://prometheusgroup.bamboohr.com/careers/97/) - Raleigh, NC _(Simplify)_
