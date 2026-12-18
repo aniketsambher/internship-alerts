@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 18, 03:45 PM ET
+
+- **IBM**: [Application Modernization Developer Intern / Stagiaire Développeur en Modernisation d’Applications](https://careers.ibm.com/careers/JobDetail?jobId=148769) - Multiple Cities _(careers page)_
+
 ## Dec 18, 03:35 PM ET
 
 - **Corning**: [Software Engineer Intern](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) - Fairport, NY _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Space Dynamics Laboratory**: [Software Engineering Assistant Intern](https://spacedynamicslaboratory.applytojob.com/apply/qi2jNoCwKX/Student-Software-Engineering-Assistant) - Logan, UT _(Simplify)_
 
 ## Nov 18, 09:35 PM ET
-
-- **Workstream**: [Full Stack Engineer Intern](https://job-boards.greenhouse.io/workstream/jobs/6265872004) - Vancouver, BC, Canada _(Simplify)_
-- **Mytra**: [Software Engineer Intern](https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292) - Brisbane, CA _(Simplify)_
-
