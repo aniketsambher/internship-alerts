@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 18, 03:35 PM ET
+
+- **Corning**: [Software Engineer Intern](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) - Fairport, NY _(Simplify)_
+- **Tokio Marine North America Services**: [Software Engineer Intern - Application Development](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236) - Bala Cynwyd, PA _(Simplify)_
+- **Aggreko**: [Software Engineer Intern](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790) - Glasgow, UK _(Simplify)_
+
 ## Dec 18, 03:10 PM ET
 
 - **E Ink**: [Epaper Display Co-op](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) - Billerica, MA _(Simplify)_
@@ -1493,10 +1499,4 @@
 
 - **Workstream**: [Full Stack Engineer Intern](https://job-boards.greenhouse.io/workstream/jobs/6265872004) - Vancouver, BC, Canada _(Simplify)_
 - **Mytra**: [Software Engineer Intern](https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292) - Brisbane, CA _(Simplify)_
-
-## Nov 18, 07:05 PM ET
-
-- **Goldman Sachs**: [Summer Analyst Intern - Multiple Teams](https://higher.gs.com/roles/189373?type=students) - Albany, NY _(Simplify)_
-- **Roblox**: [Software Engineer Intern - Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) - Vancouver, BC, Canada _(Simplify)_
-- **Anduril**: [Business Systems Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) - Costa Mesa, CA _(Simplify)_
 
