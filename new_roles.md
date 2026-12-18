@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 18, 06:05 PM ET
+
+- **Evolve Technology**: [Front-End Software Engineer Intern](https://apply.workable.com/evolv-technology/j/164E81E772/apply) - Waltham, MA _(Simplify)_
+
 ## Dec 18, 03:45 PM ET
 
 - **IBM**: [Application Modernization Developer Intern / Stagiaire Développeur en Modernisation d’Applications](https://careers.ibm.com/careers/JobDetail?jobId=148769) - Multiple Cities _(careers page)_
@@ -1496,7 +1500,3 @@
 - **Snowflake**: [Software Engineer Intern (Core, Infrastructure & Security) — Summer 2027](https://jobs.ashbyhq.com/snowflake/e194759e-3a20-47c9-868d-f47179613897) - US-CA-Menlo Park _(careers page)_
 
 ## Nov 19, 10:36 AM ET
-
-- **Space Dynamics Laboratory**: [Software Engineering Assistant Intern](https://spacedynamicslaboratory.applytojob.com/apply/qi2jNoCwKX/Student-Software-Engineering-Assistant) - Logan, UT _(Simplify)_
-
-## Nov 18, 09:35 PM ET
