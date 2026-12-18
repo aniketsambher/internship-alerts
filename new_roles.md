@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 18, 06:35 PM ET
+
+- **Cisco**: [Software Engineer Full Stack / Backend 1 Intern](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) - Research Triangle Park, Durham, NC / Milpitas, CA / SF / San Jose, CA _(Simplify)_
+- **Tesla**: [Software Engineer Intern - Vehicle UI Development](https://www.tesla.com/careers/search/job/283995) - Palo Alto, CA _(Simplify)_
+- **Tesla**: [Software Engineer Intern - Robotaxi Experience](https://www.tesla.com/careers/search/job/293427) - Palo Alto, CA _(Simplify)_
+- **Tesla**: [Software Engineer Intern - Linux Update Systems](https://www.tesla.com/careers/search/job/293388) - Palo Alto, CA _(Simplify)_
+- **Mirego**: [Software Developer Intern](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) - Montreal, QC, Canada / Québec City, QC, Canada _(Simplify)_
+
 ## Dec 18, 06:05 PM ET
 
 - **Evolve Technology**: [Front-End Software Engineer Intern](https://apply.workable.com/evolv-technology/j/164E81E772/apply) - Waltham, MA _(Simplify)_
@@ -1492,11 +1500,3 @@
 - **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162593839) - Boulder, CO _(Simplify)_
 - **Horizon Trading Solutions**: [Java Developer Intern](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011271101) - Montreal, QC, Canada _(Simplify)_
 - **Horizon Trading Solutions**: [Java Developer Intern](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) - Montreal, QC, Canada / Paris, France / Nantes, France / Rennes, France / Hong Kong _(Simplify)_
-
-## Nov 19, 04:40 PM ET
-
-- **Snowflake**: [Software Engineer Intern (AI / ML) - Summer 2027](https://jobs.ashbyhq.com/snowflake/185d165c-09c7-4b57-9281-ff7c2c541907) - US-CA-Menlo Park _(careers page)_
-- **Snowflake**: [Software Engineer Intern (Database Engineering) - Summer 2027](https://jobs.ashbyhq.com/snowflake/0223923d-4f0f-44e6-9649-0d1a9eda950d) - US-CA-Menlo Park _(careers page)_
-- **Snowflake**: [Software Engineer Intern (Core, Infrastructure & Security) — Summer 2027](https://jobs.ashbyhq.com/snowflake/e194759e-3a20-47c9-868d-f47179613897) - US-CA-Menlo Park _(careers page)_
-
-## Nov 19, 10:36 AM ET
