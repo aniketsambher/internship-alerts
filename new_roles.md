@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 18, 02:35 PM ET
+
+- **Synopsys**: [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) - Canonsburg, PA _(Simplify)_
+- **Lucid Motors**: [Advanced Manufacturing Technology Intern - Tech Development](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) - Phoenix, AZ _(Simplify)_
+- **Oil-Dri Corporation of America**: [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) - Chicago, IL _(Simplify)_
+- **Proofpoint**: [AI Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) - Washington / Toronto, ON, Canada / California / Texas / Florida / NYC / Illinois _(Simplify)_
+
 ## Dec 18, 11:35 AM ET
 
 - **Apple**: [Software Engineer Intern - AI & Data Platforms](https://jobs.apple.com/en-us/details/200699899) - London, UK _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 - **DriveWealth**: [AI Consulting Associate Program People Analytics Intern](https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application?embed=true) - Chicago, IL / NYC _(Simplify)_
 - **Sallie Mae**: [Software Engineer Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Software-Engineering-Intern_R26_000625) - Indianapolis, IN _(Simplify)_
-- **General Dynamics Information Technology**: [Engineering Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Engineering--General--Internship_RQ232323) - Falls Church, VA / Gaithersburg, MD _(Simplify)_
-
-## Nov 18, 10:36 AM ET
-
-- **Trainline**: [Engineer Intern](https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd/application?embed=true) - London, UK _(Simplify)_
-- **Cerence**: [Student Worker Intern](https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---Great-Britain/Student-Worker_R0006047) - Remote in UK _(Simplify)_
-
