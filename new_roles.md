@@ -1,5 +1,15 @@
 # New internships, newest first
 
+## Dec 18, 05:35 AM ET
+
+- **Corsair**: [Software Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) - Milpitas, CA _(Simplify)_
+- **Corsair**: [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063) - Milpitas, CA _(Simplify)_
+- **Corsair**: [Junior Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) - Milpitas, CA _(Simplify)_
+- **Corsair**: [AI Innovation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) - Milpitas, CA _(Simplify)_
+- **Corsair**: [Software Engineering: Ecommerce Platform Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) - Milpitas, CA _(Simplify)_
+- **Corsair**: [Software Engineer Intern: Web Platform](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) - Milpitas, CA _(Simplify)_
+- **Corsair**: [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) - Milpitas, CA _(Simplify)_
+
 ## Dec 17, 10:35 PM ET
 
 - **Lux Aeterna**: [Software Engineer Intern - Ground & Operations](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) - Denver, CO _(Simplify)_
@@ -1490,13 +1500,3 @@
 ## Nov 17, 07:05 PM ET
 
 - **GEI Consultants**: [Web Developer Intern](https://jobs.jobvite.com/gei-consultants/job/ogR5zfwv?nl=1&nl=1&fr=false) - Rancho Cordova, CA _(Simplify)_
-- **Constellation Energy**: [IT Software Developer Intern](https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us) - San Diego, CA _(Simplify)_
-- **Bissell**: [AI & Automation Intern](https://careers.bissell.com/jobs/9995?icims=1&lang=en-us) - Grand Rapids, MI _(Simplify)_
-- **SRI International**: [Software Engineering Co-op](https://careers-sri.icims.com/jobs/6540/job?mobile=true&needsRedirect=false) - Princeton, NJ _(Simplify)_
-- **Textron**: [Software Engineer Intern - Electronic Systems](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342688) - Hunt Valley, Cockeysville, MD _(Simplify)_
-
-## Nov 17, 06:36 PM ET
-
-- **Raptor Maps**: [Software Engineer Intern](https://ats.rippling.com/raptor-maps-inc/jobs/be25d98e-262f-42a2-8276-dffbfbbf402a) - Somerville, MA _(Simplify)_
-- **Starwood Capital Group**: [Agentic Engineering Intern](https://jobs.jobvite.com/starwoodcapitalgroup/job/okzWAfw9?nl=1&nl=1&fr=false) - NYC _(Simplify)_
-- **Lean TECHniques**: [Software Engineer Intern](https://jobs.ashbyhq.com/leantechniques/c89ba377-fab3-4246-a0cf-9d954cf4c862/application?embed=true) - Johnston, IA _(Simplify)_
