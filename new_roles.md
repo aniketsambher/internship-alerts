@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 18, 10:35 AM ET
+
+- **Copart**: [Software Engineer Intern - ERP](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) - Dallas, TX _(Simplify)_
+
 ## Dec 18, 06:05 AM ET
 
 - **Infleqtion**: [Software Engineer Intern](https://apply.workable.com/infleqtion/j/762CA7A812/apply) - Madison, WI _(Simplify)_
@@ -1495,8 +1499,4 @@
 - **SSI**: [Software Developer Co-op](https://ssicorporate.bamboohr.com/careers/101/) - Victoria, BC, Canada _(Simplify)_
 
 ## Nov 18, 12:01 AM ET
-
-- **Airbnb**: [Software Engineering Intern (BS/MS)](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) - San Francisco, California _(careers page)_
-
-## Nov 17, 09:35 PM ET
 
