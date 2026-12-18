@@ -1,5 +1,17 @@
 # New internships, newest first
 
+## Dec 18, 03:10 PM ET
+
+- **E Ink**: [Epaper Display Co-op](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) - Billerica, MA _(Simplify)_
+- **Investure**: [Software Engineer Intern](https://investure.bamboohr.com/careers/87/) - Charlottesville, VA _(Simplify)_
+- **Eaton**: [Software Engineering Intern - Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687240420337) - Burlington, ON, Canada _(Simplify)_
+- **Oil-Dri Corporation of America**: [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878) - Chicago, IL _(Simplify)_
+- **Boston Dynamics**: [Software Engineer Intern - Multiple Teams](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548) - Waltham, MA _(Simplify)_
+- **Boston Dynamics**: [Software Engineer Intern - Multiple Teams](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) - Waltham, MA _(Simplify)_
+- **Motorola Solutions**: [C# Developer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541) - Glasgow, UK _(Simplify)_
+- **Hudson Pacific Properties**: [Innovation, Sustainability, and Social Impact Intern - Innovation, Sustainability, And Social Impact](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application?embed=true) - LA _(Simplify)_
+- **MillerKnoll**: [AI Solutions Engineering Intern](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) - Holland, MI _(Simplify)_
+
 ## Dec 18, 02:35 PM ET
 
 - **Synopsys**: [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) - Canonsburg, PA _(Simplify)_
@@ -1488,15 +1500,3 @@
 - **Roblox**: [Software Engineer Intern - Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) - Vancouver, BC, Canada _(Simplify)_
 - **Anduril**: [Business Systems Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) - Costa Mesa, CA _(Simplify)_
 
-## Nov 18, 06:35 PM ET
-
-- **Qualcomm**: [GPU Compiler Development Intern - Interim Engineering Intern - HW](https://qualcomm.eightfold.ai/careers/job/446722198182) - Markham, ON, Canada _(Simplify)_
-
-## Nov 18, 12:26 PM ET
-
-- **CrowdStrike**: [Product Engineering Intern - Falcon Guardian](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622) - 2 Locations _(careers page)_
-
-## Nov 18, 11:06 AM ET
-
-- **DriveWealth**: [AI Consulting Associate Program People Analytics Intern](https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application?embed=true) - Chicago, IL / NYC _(Simplify)_
-- **Sallie Mae**: [Software Engineer Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Software-Engineering-Intern_R26_000625) - Indianapolis, IN _(Simplify)_
