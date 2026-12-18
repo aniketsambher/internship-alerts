@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 18, 06:05 AM ET
+
+- **Infleqtion**: [Software Engineer Intern](https://apply.workable.com/infleqtion/j/762CA7A812/apply) - Madison, WI _(Simplify)_
+- **Infleqtion**: [Software Engineer Intern](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) - Boulder, CO _(Simplify)_
+- **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Veolia/744000167701749) - Boulder, CO _(Simplify)_
+
 ## Dec 18, 05:35 AM ET
 
 - **Corsair**: [Software Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) - Milpitas, CA _(Simplify)_
@@ -1494,9 +1500,3 @@
 
 ## Nov 17, 09:35 PM ET
 
-- **Sallie Mae**: [Software Engineer Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Software-Engineering-Intern_R26_000623) - Indianapolis, IN _(Simplify)_
-- **Sallie Mae**: [Software Engineer Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Software-Engineer-Intern_R26_000633) - Indianapolis, IN _(Simplify)_
-
-## Nov 17, 07:05 PM ET
-
-- **GEI Consultants**: [Web Developer Intern](https://jobs.jobvite.com/gei-consultants/job/ogR5zfwv?nl=1&nl=1&fr=false) - Rancho Cordova, CA _(Simplify)_
