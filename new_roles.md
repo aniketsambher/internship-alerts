@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 18, 07:45 PM ET
+
+- **Uber**: [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) - San Francisco, CA, United States _(careers page)_
+
 ## Dec 18, 07:35 PM ET
 
 - **Forward Networks**: [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) - Santa Clara, CA _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 19, 08:11 PM ET
 
 - **LinkedIn**: [AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) ](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808) - Mountain View, CA, United States _(careers page)_
-
-## Nov 19, 07:51 PM ET
-
-- **LinkedIn**: [AI/ML Engineer Intern – Generative AI, PhD – Summer 2027 (Mountain View, CA)](https://jobs.smartrecruiters.com/LinkedIn3/744000162623639) - Mountain View, CA, United States _(careers page)_
 
