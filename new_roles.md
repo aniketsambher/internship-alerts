@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 19, 10:05 AM ET
+
+- **Invesco**: [Early Career Intern - Engineering](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) - Atlanta, GA _(Simplify)_
+- **Invesco**: [Early Career Engineering Intern](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) - Atlanta, GA _(Simplify)_
+
 ## Dec 18, 07:45 PM ET
 
 - **Uber**: [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) - San Francisco, CA, United States _(careers page)_
@@ -1495,8 +1500,3 @@
 - **Pathlabs**: [Software and AI Engineer Intern](https://pathlabs.applytojob.com/apply/qW73dwA0iS/Software-And-AI-Engineering-Intern) - Missoula, MT _(Simplify)_
 - **Lucid Motors**: [Infotainment Software Intern](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) - Newark, CA _(Simplify)_
 - **Formlabs**: [API & Automation Intern](https://careers.formlabs.com/job/8400855/apply/?gh_jid=8400855) - Somerville, MA _(Simplify)_
-
-## Nov 19, 08:11 PM ET
-
-- **LinkedIn**: [AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) ](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808) - Mountain View, CA, United States _(careers page)_
-
