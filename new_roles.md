@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 18, 07:35 PM ET
+
+- **Forward Networks**: [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) - Santa Clara, CA _(Simplify)_
+- **Rubrik**: [Software Engineer Intern - Summer 2027](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) - Palo Alto, CA _(Simplify)_
+- **Proofpoint**: [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) - Sunnyvale, CA _(Simplify)_
+
 ## Dec 18, 07:05 PM ET
 
 - **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) - Santa Cruz, CA _(Simplify)_
@@ -1493,10 +1499,4 @@
 ## Nov 19, 07:51 PM ET
 
 - **LinkedIn**: [AI/ML Engineer Intern – Generative AI, PhD – Summer 2027 (Mountain View, CA)](https://jobs.smartrecruiters.com/LinkedIn3/744000162623639) - Mountain View, CA, United States _(careers page)_
-
-## Nov 19, 07:46 PM ET
-
-- **LinkedIn**: [AI/ML Engineer Intern – Search and Recommender Systems, PhD – Summer 2027 (Mountain View, CA)](https://jobs.smartrecruiters.com/LinkedIn3/744000162623368) - Mountain View, CA, United States _(careers page)_
-
-## Nov 19, 07:36 PM ET
 
