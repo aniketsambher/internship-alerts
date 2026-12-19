@@ -1,5 +1,22 @@
 # New internships, newest first
 
+## Dec 18, 07:05 PM ET
+
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) - Santa Cruz, CA _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) - NYC _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) - San Luis Obispo, CA _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) - Austin, TX _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) - Tempe, AZ _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) - Seattle, WA / Bellevue, WA _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) - Sunnyvale, CA _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) - Arlington County, Arlington, VA / Herndon, VA _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) - Portland, OR _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Junior Developer Program](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) - Detroit, MI _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) - Vancouver, BC, Canada _(Simplify)_
+- **Amazon**: [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) - San Diego, CA _(Simplify)_
+- **Cisco**: [Software Engineer Full Stack / Backend 1 Intern](https://careers.cisco.com/global/en/job/2025924) - San Jose, CA _(Simplify)_
+- **7-Eleven**: [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) - Irving, TX _(Simplify)_
+
 ## Dec 18, 06:35 PM ET
 
 - **Cisco**: [Software Engineer Full Stack / Backend 1 Intern](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) - Research Triangle Park, Durham, NC / Milpitas, CA / SF / San Jose, CA _(Simplify)_
@@ -1483,20 +1500,3 @@
 
 ## Nov 19, 07:36 PM ET
 
-- **Ford Motor Company**: [Vehicle Access System Engineering Intern - Advanced EV](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74636) - Allen Park, MI _(Simplify)_
-
-## Nov 19, 07:05 PM ET
-
-- **Blue Cross Blue Shield of Michigan**: [Object Oriented Programming Intern](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15160) - Detroit, MI _(Simplify)_
-- **Meta**: [Research Scientist Intern - AI Agents for Autonomous Laboratories](https://www.metacareers.com/jobs/29481973694788756) - Redmond, WA _(Simplify)_
-- **Vertiv**: [AI Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620) - Westerville, OH / Fort Lauderdale, FL / Huntsville, AL _(Simplify)_
-- **Vertiv**: [AI Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621) - Westerville, OH / Fort Lauderdale, FL / Huntsville, AL _(Simplify)_
-- **Deliveroo**: [Software Engineer Intern](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) - London, UK _(Simplify)_
-- **Amperity**: [Software Development Engineer Intern](https://amperity.com/careers?gh_jid=8393990#openpositions) - Seattle, WA _(Simplify)_
-
-## Nov 19, 06:35 PM ET
-
-- **Ralliant**: [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11153) - Beaverton, OR _(Simplify)_
-- **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162593839) - Boulder, CO _(Simplify)_
-- **Horizon Trading Solutions**: [Java Developer Intern](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011271101) - Montreal, QC, Canada _(Simplify)_
-- **Horizon Trading Solutions**: [Java Developer Intern](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) - Montreal, QC, Canada / Paris, France / Nantes, France / Rennes, France / Hong Kong _(Simplify)_
