@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 20, 06:32 PM ET
+
+- **AbbVie**: [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) - North Chicago, IL _(Simplify)_
+
 ## Dec 19, 10:05 AM ET
 
 - **Invesco**: [Early Career Intern - Engineering](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) - Atlanta, GA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Melaleuca**: [Software Development Intern](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf) - Idaho Falls, ID _(Simplify)_
 
 ## Nov 19, 09:36 PM ET
-
-- **Pathlabs**: [Software and AI Engineer Intern](https://pathlabs.applytojob.com/apply/qW73dwA0iS/Software-And-AI-Engineering-Intern) - Missoula, MT _(Simplify)_
-- **Lucid Motors**: [Infotainment Software Intern](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) - Newark, CA _(Simplify)_
-- **Formlabs**: [API & Automation Intern](https://careers.formlabs.com/job/8400855/apply/?gh_jid=8400855) - Somerville, MA _(Simplify)_
