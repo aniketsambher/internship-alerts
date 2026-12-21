@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 21, 02:35 PM ET
+
+- **PURIS**: [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) - Minneapolis, MN _(Simplify)_
+- **New Western Acquisitions**: [Software Development Intern](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) - Irving, TX _(Simplify)_
+- **State Street**: [Software Engineer/AI Engineering Technology Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) - Boston, MA / Quincy, MA _(Simplify)_
+
 ## Dec 21, 01:45 PM ET
 
 - **Airbnb**: [Data Science Intern, Guest & Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) - San Francisco, CA _(careers page)_
@@ -1493,10 +1499,4 @@
 - **IBM**: [Software Developer Intern 2027 - Austin](https://careers.ibm.com/careers/JobDetail?jobId=133131) - Austin, US _(careers page)_
 
 ## Nov 20, 11:05 AM ET
-
-- **The SilverLogic**: [AI Engineer/Consultant Intern](https://silverlogic.bamboohr.com/careers/36/) - Boca Raton, FL _(Simplify)_
-
-## Nov 20, 10:35 AM ET
-
-- **Symbotic**: [Software Engineer Intern - Front-End](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1) - Austin, TX _(Simplify)_
 
