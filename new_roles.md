@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 21, 11:05 AM ET
+
+- **Applied Research Associates**: [Computational Science Intern](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) - Alexandria, VA _(Simplify)_
+- **NCR Voyix**: [Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242) - Bath, UK _(Simplify)_
+
 ## Dec 21, 10:35 AM ET
 
 - **Copart**: [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) - Dallas, TX _(Simplify)_
@@ -1495,8 +1500,3 @@
 
 - **REXA**: [Software Engineer Intern](https://rexa.bamboohr.com/careers/134/) - Middleborough, MA _(Simplify)_
 
-## Nov 20, 03:05 AM ET
-
-- **CAS**: [Technology Intern - Software Engineering](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846) - Columbus, OH _(Simplify)_
-- **CAS**: [Technology Intern - Databases](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002) - Columbus, OH _(Simplify)_
-- **CAS**: [Technology Intern - Application Technology](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=78caa2c6-394a-4c51-b7bd-224461099eda) - Columbus, OH _(Simplify)_
