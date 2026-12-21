@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 21, 10:35 AM ET
+
+- **Copart**: [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) - Dallas, TX _(Simplify)_
+
 ## Dec 21, 10:05 AM ET
 
 - **Motorola Solutions**: [Front End Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) - Glasgow, UK _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **CAS**: [Technology Intern - Software Engineering](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846) - Columbus, OH _(Simplify)_
 - **CAS**: [Technology Intern - Databases](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002) - Columbus, OH _(Simplify)_
 - **CAS**: [Technology Intern - Application Technology](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=78caa2c6-394a-4c51-b7bd-224461099eda) - Columbus, OH _(Simplify)_
-- **CAS**: [Cheminformatics Scientist Intern](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337) - Columbus, OH _(Simplify)_
-- **iA**: [Software Development Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1) - Binghamton, NY _(Simplify)_
-- **Marias Technology**: [Software Developer Intern](https://mariastechnology.bamboohr.com/careers/27/) - Covington, OH _(Simplify)_
-- **Honeywell Aerospace**: [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821) - United States _(Simplify)_
