@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 21, 01:45 PM ET
+
+- **Airbnb**: [Data Science Intern, Guest & Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) - San Francisco, CA _(careers page)_
+
 ## Dec 21, 11:05 AM ET
 
 - **Applied Research Associates**: [Computational Science Intern](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) - Alexandria, VA _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 20, 10:35 AM ET
 
 - **Symbotic**: [Software Engineer Intern - Front-End](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1) - Austin, TX _(Simplify)_
-
-## Nov 20, 03:35 AM ET
-
-- **REXA**: [Software Engineer Intern](https://rexa.bamboohr.com/careers/134/) - Middleborough, MA _(Simplify)_
 
