@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 21, 03:05 PM ET
+
+- **Motional**: [2027 Engineer Intern - Infrastructure, Onboard Operating System](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) - Boston, MA / Pittsburgh, PA _(Simplify)_
+- **Centerfield**: [Software Engineer Intern](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true) - LA _(Simplify)_
+- **ASML**: [Algorithm Apps Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) - San Jose, CA _(Simplify)_
+- **Waymo**: [Software Engineer Intern - BS/MS](https://careers.withwaymo.com/jobs?gh_jid=8193731) - SF _(Simplify)_
+
 ## Dec 21, 02:35 PM ET
 
 - **PURIS**: [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) - Minneapolis, MN _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 - **IBM**: [QA/Test Developer ELH - Return Intern](https://careers.ibm.com/careers/JobDetail?jobId=141093) - Multiple Cities _(careers page)_
 - **IBM**: [Manufacturing Quality Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=145318) - POUGHKEEPSIE, US _(careers page)_
-
-## Nov 20, 11:10 AM ET
-
-- **IBM**: [Software Developer Intern 2027 - Austin](https://careers.ibm.com/careers/JobDetail?jobId=133131) - Austin, US _(careers page)_
-
-## Nov 20, 11:05 AM ET
-
