@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 21, 10:05 AM ET
+
+- **Motorola Solutions**: [Front End Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) - Glasgow, UK _(Simplify)_
+
 ## Dec 21, 05:05 AM ET
 
 - **ManTech**: [Computer Network Operations Developer Intern](https://mantech.avature.net/en_US/careers/JobDetail/66031) - Aurora, CO / San Antonio, TX / Hanover, MD / Herndon, VA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **iA**: [Software Development Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1) - Binghamton, NY _(Simplify)_
 - **Marias Technology**: [Software Developer Intern](https://mariastechnology.bamboohr.com/careers/27/) - Covington, OH _(Simplify)_
 - **Honeywell Aerospace**: [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821) - United States _(Simplify)_
-- **Honeywell Aerospace**: [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718) - United States _(Simplify)_
-- **Massey Services**: [Software Engineer Intern](https://masseyservices.wd5.myworkdayjobs.com/masseyservices/job/Orlando-FL/BI-Software-Engineer-Intern---Orlando_JR104566) - Orlando, FL _(Simplify)_
-
-## Nov 20, 02:35 AM ET
