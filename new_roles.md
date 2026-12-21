@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 21, 06:35 PM ET
+
+- **Royal Bank of Canada**: [GenAI Engineer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) - Toronto, ON, Canada _(Simplify)_
+- **Gauss Management Research & Engineering**: [Web Application Developer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4621147) - South Ogden, UT _(Simplify)_
+
 ## Dec 21, 03:05 PM ET
 
 - **Motional**: [2027 Engineer Intern - Infrastructure, Onboard Operating System](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) - Boston, MA / Pittsburgh, PA _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Encore**: [IT Application Development Intern - Summer 2027](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8) - Schiller Park, IL _(Simplify)_
 - **Axon**: [Software Engineer Intern](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003) - London, UK _(Simplify)_
 - **DocuSign**: [Software Engineer Intern](https://careers.docusign.com/jobs/30480?icims=1) - Seattle, WA _(Simplify)_
-
-## Nov 20, 11:15 AM ET
-
-- **IBM**: [QA/Test Developer ELH - Return Intern](https://careers.ibm.com/careers/JobDetail?jobId=141093) - Multiple Cities _(careers page)_
-- **IBM**: [Manufacturing Quality Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=145318) - POUGHKEEPSIE, US _(careers page)_
