@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 21, 05:05 AM ET
+
+- **ManTech**: [Computer Network Operations Developer Intern](https://mantech.avature.net/en_US/careers/JobDetail/66031) - Aurora, CO / San Antonio, TX / Hanover, MD / Herndon, VA _(Simplify)_
+
 ## Dec 20, 06:32 PM ET
 
 - **AbbVie**: [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) - North Chicago, IL _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Massey Services**: [Software Engineer Intern](https://masseyservices.wd5.myworkdayjobs.com/masseyservices/job/Orlando-FL/BI-Software-Engineer-Intern---Orlando_JR104566) - Orlando, FL _(Simplify)_
 
 ## Nov 20, 02:35 AM ET
-
-- **Melaleuca**: [Software Development Intern](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf) - Idaho Falls, ID _(Simplify)_
-
-## Nov 19, 09:36 PM ET
