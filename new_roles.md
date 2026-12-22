@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 22, 06:35 PM ET
+
+- **CYLNDR Studios**: [Junior Developer Intern](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) - Durham, NC / NYC _(Simplify)_
+- **Amentum**: [Software Engineer Intern](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) - Huntsville, AL _(Simplify)_
+- **Faith Technologies**: [Digital Analyst Intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) - Menasha, WI _(Simplify)_
+- **Faith Technologies**: [AI Engineer Intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) - Menasha, WI _(Simplify)_
+- **General Dynamics Information Technology**: [Software Development Intern](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406) - Falls Church, VA _(Simplify)_
+
 ## Dec 22, 03:35 PM ET
 
 - **AeroVironment**: [Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) - Simi Valley, CA _(Simplify)_
@@ -1492,11 +1500,3 @@
 ## Nov 21, 07:05 PM ET
 
 - **Lumentum**: [SW Developer Support Intern - Program Management Office](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729) - San Jose, CA _(Simplify)_
-
-## Nov 21, 11:05 AM ET
-
-- **Cadence Design Systems**: [Software Engineer Intern - Circuit Simulation infrastructure](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) - San Jose, CA _(Simplify)_
-- **Ribbon**: [Software Developer Co-op - Common Cloud Services](https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/Canada-Quebec-Montreal/Software-Developer---Common-Cloud-Services--Co-Op-_REQ-2026-3079) - Canada _(Simplify)_
-- **Delta Dental**: [Application Development Intern](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534) - Okemos, MI _(Simplify)_
-
-## Nov 21, 10:35 AM ET
