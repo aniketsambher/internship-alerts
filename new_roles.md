@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 22, 11:35 AM ET
+
+- **Bosch Home Comfort**: [Software Engineer Intern - Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) - Sunnyvale, CA _(Simplify)_
+
 ## Dec 22, 11:06 AM ET
 
 - **Centrica**: [Technology Intern](https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714) - Reading, UK _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 20, 10:05 PM ET
 
 - **Gorbel**: [Front-End Web Developer Co-op](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) - Victor, NY _(Simplify)_
-
-## Nov 20, 09:35 PM ET
-
-- **Lucid Motors**: [ADAS Platform Tools Intern](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) - Newark, CA _(Simplify)_
 
