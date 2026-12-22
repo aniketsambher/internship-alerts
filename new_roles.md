@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 22, 10:36 AM ET
+
+- **PNC Financial Services**: [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) - Cleveland, OH / Birmingham, AL / Dallas, TX / Pittsburgh, PA / Phoenix, AZ / Denver, CO _(Simplify)_
+
 ## Dec 22, 12:40 AM ET
 
 - **IBM**: [Software Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=132606) - Multiple Cities _(careers page)_
@@ -1496,7 +1500,3 @@
 
 - **Acuity Insurance**: [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) - Remote in USA / Sheboygan, WI _(Simplify)_
 
-## Nov 20, 07:05 PM ET
-
-- **Bennett Thrasher**: [IT AI & Automation Intern](https://btcpa.rec.pro.ukg.net/BEN1022BTLL/JobBoard/702a70c1-c1f7-4971-8626-bb99571a35a2/OpportunityDetail?opportunityId=4d519358-fb57-46be-8018-838c26e1bf4a) - Atlanta, GA _(Simplify)_
-- **Pason Systems**: [Software Developer Intern - Datahub](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) - Calgary, AB, Canada _(Simplify)_
