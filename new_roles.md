@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 22, 12:40 AM ET
+
+- **IBM**: [Software Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=132606) - Multiple Cities _(careers page)_
+
 ## Dec 21, 10:05 PM ET
 
 - **Tesla**: [Software Engineer Intern - Integration Tools](https://www.tesla.com/careers/search/job/293543) - Palo Alto, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Bennett Thrasher**: [IT AI & Automation Intern](https://btcpa.rec.pro.ukg.net/BEN1022BTLL/JobBoard/702a70c1-c1f7-4971-8626-bb99571a35a2/OpportunityDetail?opportunityId=4d519358-fb57-46be-8018-838c26e1bf4a) - Atlanta, GA _(Simplify)_
 - **Pason Systems**: [Software Developer Intern - Datahub](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) - Calgary, AB, Canada _(Simplify)_
-- **TCOM**: [Software Engineer Intern](https://recruiting.ultipro.com/TCO1001TCOM/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5) - Sioux Falls, SD _(Simplify)_
-- **Qualcomm**: [Software Systems Engineer Intern - Systems Engineering Team - Data Center Group](https://qualcomm.eightfold.ai/careers/job/446722247294) - Cambridge, UK _(Simplify)_
-- **EP Wealth Advisors**: [Data AI Engineer Intern](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply) - Austin, TX / Torrance, CA _(Simplify)_
-- **VT Industries**: [Software Development Intern](https://vtindustries.rec.pro.ukg.net/VTI1500VTIN/JobBoard/674339ab-9285-4ba2-80bd-aa3503cae1b2/OpportunityDetail?opportunityId=c6ed6034-a946-447b-bc0f-46cf40fe4367) - Holstein, IA _(Simplify)_
