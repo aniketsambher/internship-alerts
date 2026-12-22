@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 21, 10:05 PM ET
+
+- **Tesla**: [Software Engineer Intern - Integration Tools](https://www.tesla.com/careers/search/job/293543) - Palo Alto, CA _(Simplify)_
+
 ## Dec 21, 09:35 PM ET
 
 - **Rolls-Royce Motorcars**: [Digitalization Software Developer Intern](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) - Woodruff, SC _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Qualcomm**: [Software Systems Engineer Intern - Systems Engineering Team - Data Center Group](https://qualcomm.eightfold.ai/careers/job/446722247294) - Cambridge, UK _(Simplify)_
 - **EP Wealth Advisors**: [Data AI Engineer Intern](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply) - Austin, TX / Torrance, CA _(Simplify)_
 - **VT Industries**: [Software Development Intern](https://vtindustries.rec.pro.ukg.net/VTI1500VTIN/JobBoard/674339ab-9285-4ba2-80bd-aa3503cae1b2/OpportunityDetail?opportunityId=c6ed6034-a946-447b-bc0f-46cf40fe4367) - Holstein, IA _(Simplify)_
-- **Werner Electric Supply**: [AI Intern](https://recruiting2.ultipro.com/WER1000WERE/JobBoard/9cc9fbca-288f-4c69-99d7-b81d31b89844/OpportunityDetail?opportunityId=48ee1836-bd71-4533-a83a-a5170a0e984d) - Appleton, WI _(Simplify)_
-- **HME**: [Development Intern](https://hmeukg.rec.pro.ukg.net/HME1500HMEN/JobBoard/616b8ff0-9933-405d-9892-26f121d3a657/OpportunityDetail?opportunityId=85e04b3e-3362-406f-8d3e-b46fe7b5590f) - St-Bruno-de-Montarville, QC, Canada _(Simplify)_
-- **Applied Research Associates**: [Software Engineer Intern](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8) - Baton Rouge, LA _(Simplify)_
-- **Mesirow**: [Software Developer Intern - IT](https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail?opportunityId=fff73393-2657-4159-86d3-5a04f5767214) - Chicago, IL _(Simplify)_
