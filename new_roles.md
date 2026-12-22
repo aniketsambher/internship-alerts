@@ -1,5 +1,14 @@
 # New internships, newest first
 
+## Dec 21, 09:35 PM ET
+
+- **Rolls-Royce Motorcars**: [Digitalization Software Developer Intern](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) - Woodruff, SC _(Simplify)_
+- **Rolls-Royce Motorcars**: [Quality Systems Apex Co-op](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors) - Spartanburg, SC _(Simplify)_
+- **Seagate Technology**: [Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling](https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors) - United States _(Simplify)_
+- **Seagate Technology**: [AFM Software and Data Analytics Development Intern](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) - United States _(Simplify)_
+- **Seagate Technology**: [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) - Bloomington, MN / Fremont, CA / Shakopee, MN / Remote in USA / Longmont, CO / Edina, MN _(Simplify)_
+- **Seagate Technology**: [IT Intern](https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors) - Londonderry, UK _(Simplify)_
+
 ## Dec 21, 07:35 PM ET
 
 - **Riddell**: [AI and Automation Intern](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) - Irving, TX _(Simplify)_
@@ -1491,12 +1500,3 @@
 - **HME**: [Development Intern](https://hmeukg.rec.pro.ukg.net/HME1500HMEN/JobBoard/616b8ff0-9933-405d-9892-26f121d3a657/OpportunityDetail?opportunityId=85e04b3e-3362-406f-8d3e-b46fe7b5590f) - St-Bruno-de-Montarville, QC, Canada _(Simplify)_
 - **Applied Research Associates**: [Software Engineer Intern](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8) - Baton Rouge, LA _(Simplify)_
 - **Mesirow**: [Software Developer Intern - IT](https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail?opportunityId=fff73393-2657-4159-86d3-5a04f5767214) - Chicago, IL _(Simplify)_
-- **Southern Farm Bureau Life Insurance**: [Applications Development Co-op](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=c3ad5eba-757e-447a-957b-a5ab8fb34c7b) - Jackson, MS _(Simplify)_
-- **Calamos Investments**: [Information Technology Research Development Intern](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487) - Naperville, IL _(Simplify)_
-- **Calamos Investments**: [IT Architecture & Sales Systems Intern](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64) - Naperville, IL _(Simplify)_
-- **ServiceNow**: [Security Software Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000162827365) - Kirkland, WA _(Simplify)_
-- **Method**: [Engineering Resident Intern](https://job-boards.greenhouse.io/method/jobs/8208724003) - Remote in USA / Santa Clara, CA / Charlotte, NC / NYC / Remote in Canada _(Simplify)_
-- **SAS**: [Quantum Research & Development Intern](https://careers-sas.icims.com/jobs/42752/job?mobile=true&needsRedirect=false) - Cary, NC _(Simplify)_
-
-## Nov 20, 06:45 PM ET
-
