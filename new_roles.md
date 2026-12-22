@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 21, 07:35 PM ET
+
+- **Riddell**: [AI and Automation Intern](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) - Irving, TX _(Simplify)_
+- **NVIDIA**: [Treasury Accounting AI Solution Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) - Santa Clara, CA / United States _(Simplify)_
+- **Intrepid Control Systems**: [Software Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528230) - Troy, MI _(Simplify)_
+
 ## Dec 21, 07:06 PM ET
 
 - **ManTech**: [C/C++ Developer Intern](https://mantech.avature.net/en_US/careers/JobDetail/67703) - Lexington Park, MD _(Simplify)_
@@ -1494,9 +1500,3 @@
 
 ## Nov 20, 06:45 PM ET
 
-- **IBM**: [Intern Data Scientist 2027 – AI & Data Analytics](https://careers.ibm.com/careers/JobDetail?jobId=128613) - Dallas, US _(careers page)_
-
-## Nov 20, 06:35 PM ET
-
-- **GCI**: [Software Developer Intern](https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf) - Virginia _(Simplify)_
-- **Southwest Power Pool**: [Operations Developer Intern](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) - Little Rock, AR _(Simplify)_
