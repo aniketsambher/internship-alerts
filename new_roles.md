@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 22, 03:05 PM ET
+
+- **Savannah River National Laboratory**: [Global Security Software Engineer ASPIRE Undergraduate Intern](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) - Aiken, SC _(Simplify)_
+- **Illinois Tool Works**: [Software Development Intern](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) - Pennsylvania / Delaware / Washington, DC / Vermont / Connecticut / Florida / New Hampshire / South Carolina / Georgia / Virginia / Rhode Island / NYC / Maryland / Massachusetts / North Carolina / New Jersey / Louisiana _(Simplify)_
+
 ## Dec 22, 02:35 PM ET
 
 - **Illinois Tool Works**: [Software Development Intern](https://careers.itw.com/global/en/job/JR11781) - Florida _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Woodward Governor**: [AI Intern](https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus-HQ/AI-Summer-2027-Internship_JR114291) - Niles, IL / Fort Collins, CO _(Simplify)_
 
 ## Nov 21, 05:05 AM ET
-
-- **Trajectory**: [Member of Technical Staff Generalist Engineer Intern](https://jobs.ashbyhq.com/trajectory/ceee0ea0-195d-4c58-8b57-4013c81e373c/application?embed=true) - SF _(Simplify)_
-
-## Nov 21, 03:05 AM ET
-
