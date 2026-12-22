@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 21, 07:06 PM ET
+
+- **ManTech**: [C/C++ Developer Intern](https://mantech.avature.net/en_US/careers/JobDetail/67703) - Lexington Park, MD _(Simplify)_
+- **Bessemer Trust**: [Software Engineer Intern](https://myjobs.adp.com/bessemer/job/5001244571500) - Woodbridge Township, NJ _(Simplify)_
+- **AMETEK**: [Artificial Intelligence Co-op](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) - Rochester, NY _(Simplify)_
+- **Element Biosciences**: [Software Development Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) - San Diego, CA _(Simplify)_
+- **Vertosoft**: [Development Intern - AI](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522761) - Leesburg, VA _(Simplify)_
+
 ## Dec 21, 06:35 PM ET
 
 - **Royal Bank of Canada**: [GenAI Engineer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) - Toronto, ON, Canada _(Simplify)_
@@ -1492,11 +1500,3 @@
 
 - **GCI**: [Software Developer Intern](https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf) - Virginia _(Simplify)_
 - **Southwest Power Pool**: [Operations Developer Intern](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) - Little Rock, AR _(Simplify)_
-- **Baltimore Aircoil Company**: [HRIS Intern](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=8cf02ccb-59d2-4585-a3d9-4aee8218f42f) - Jessup, MD _(Simplify)_
-- **Ralliant**: [Software Engineering Intern - AI Building](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324) - Beaverton, OR _(Simplify)_
-- **AFL**: [Web Design/Development Intern](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80) - Duncan, SC _(Simplify)_
-- **Apple**: [Software Engineer Intern - App Intelligence Experience](https://jobs.apple.com/en-us/details/200696199) - Cambridge, UK _(Simplify)_
-- **NOV**: [Forward Deployed Engineer Intern](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45321) - Houston, TX _(Simplify)_
-- **Encore**: [IT Application Development Intern - Summer 2027](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8) - Schiller Park, IL _(Simplify)_
-- **Axon**: [Software Engineer Intern](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003) - London, UK _(Simplify)_
-- **DocuSign**: [Software Engineer Intern](https://careers.docusign.com/jobs/30480?icims=1) - Seattle, WA _(Simplify)_
