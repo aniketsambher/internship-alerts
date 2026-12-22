@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 22, 02:35 PM ET
+
+- **Illinois Tool Works**: [Software Development Intern](https://careers.itw.com/global/en/job/JR11781) - Florida _(Simplify)_
+- **Leidos**: [AI/Automation Development Intern - Assessment & Authorization](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) - Remote in USA _(Simplify)_
+- **Genentech**: [Bioanalytical Sciences Intern - RBIO Project Management & AI Operations](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) - South SF _(Simplify)_
+
 ## Dec 22, 11:35 AM ET
 
 - **Bosch Home Comfort**: [Software Engineer Intern - Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) - Sunnyvale, CA _(Simplify)_
@@ -1493,10 +1499,4 @@
 - **Trajectory**: [Member of Technical Staff Generalist Engineer Intern](https://jobs.ashbyhq.com/trajectory/ceee0ea0-195d-4c58-8b57-4013c81e373c/application?embed=true) - SF _(Simplify)_
 
 ## Nov 21, 03:05 AM ET
-
-- **Convverge**: [Junior Developer Co-op](https://convverge.bamboohr.com/careers/31/) - Calgary, AB, Canada _(Simplify)_
-
-## Nov 20, 10:05 PM ET
-
-- **Gorbel**: [Front-End Web Developer Co-op](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) - Victor, NY _(Simplify)_
 
