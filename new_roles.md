@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 22, 11:06 AM ET
+
+- **Centrica**: [Technology Intern](https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714) - Reading, UK _(Simplify)_
+
 ## Dec 22, 10:36 AM ET
 
 - **PNC Financial Services**: [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) - Cleveland, OH / Birmingham, AL / Dallas, TX / Pittsburgh, PA / Phoenix, AZ / Denver, CO _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 20, 09:35 PM ET
 
 - **Lucid Motors**: [ADAS Platform Tools Intern](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) - Newark, CA _(Simplify)_
-
-## Nov 20, 07:35 PM ET
-
-- **Acuity Insurance**: [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) - Remote in USA / Sheboygan, WI _(Simplify)_
 
