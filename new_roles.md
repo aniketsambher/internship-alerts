@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 22, 03:35 PM ET
+
+- **AeroVironment**: [Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) - Simi Valley, CA _(Simplify)_
+
 ## Dec 22, 03:05 PM ET
 
 - **Savannah River National Laboratory**: [Global Security Software Engineer ASPIRE Undergraduate Intern](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) - Aiken, SC _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Delta Dental**: [Application Development Intern](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534) - Okemos, MI _(Simplify)_
 
 ## Nov 21, 10:35 AM ET
-
-- **Woodward Governor**: [AI Intern](https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus-HQ/AI-Summer-2027-Internship_JR114291) - Niles, IL / Fort Collins, CO _(Simplify)_
-
-## Nov 21, 05:05 AM ET
