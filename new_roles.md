@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 23, 11:35 AM ET
+
+- **Pirelli**: [Software Development Assistant Intern - Undergraduate Placement](https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors) - Carlisle, UK _(Simplify)_
+
 ## Dec 23, 11:05 AM ET
 
 - **CACI**: [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) - Danbury, CT _(Simplify)_
@@ -1495,8 +1499,4 @@
 ## Nov 22, 11:35 AM ET
 
 - **Allegion**: [Software Engineer Intern - Software Engineering](https://allegion.wd5.myworkdayjobs.com/EarlyTalent_Careers/job/Golden-CO/Summer-Intern---Software-Engineering_JR37795) - Golden, CO _(Simplify)_
-
-## Nov 22, 10:35 AM ET
-
-- **Western Governors University**: [Technical Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Intern---Technical_JR-026525) - Salt Lake City, UT _(Simplify)_
 
