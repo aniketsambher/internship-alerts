@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 23, 02:35 PM ET
+
+- **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Veolia/744000168774989) - Boulder, CO _(Simplify)_
+- **BDO Canada**: [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) - Toronto, ON, Canada / Calgary, AB, Canada / Oakville, ON, Canada / Ottawa, ON, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada _(Simplify)_
+- **Viavi Solutions**: [Software Engineering Co-op](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) - Bothell, WA _(Simplify)_
+
 ## Dec 23, 11:35 AM ET
 
 - **Pirelli**: [Software Development Assistant Intern - Undergraduate Placement](https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors) - Carlisle, UK _(Simplify)_
@@ -1493,10 +1499,4 @@
 - **Sierra Space**: [Software Engineering Intern - Software Engineering](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1) - Madison, WI / Centennial, CO / Durham, NC / Louisville, CO / Broomfield, CO _(Simplify)_
 
 ## Nov 22, 07:05 PM ET
-
-- **Sallie Mae**: [Software Engineer Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688) - Newark, DE _(Simplify)_
-
-## Nov 22, 11:35 AM ET
-
-- **Allegion**: [Software Engineer Intern - Software Engineering](https://allegion.wd5.myworkdayjobs.com/EarlyTalent_Careers/job/Golden-CO/Summer-Intern---Software-Engineering_JR37795) - Golden, CO _(Simplify)_
 
