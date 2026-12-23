@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 23, 11:05 AM ET
+
+- **CACI**: [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) - Danbury, CT _(Simplify)_
+- **QuEra Computing**: [Applied AI Engineer Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) - Boston, MA _(Simplify)_
+- **SPS Commerce**: [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) - Minneapolis, MN _(Simplify)_
+
 ## Dec 22, 07:05 PM ET
 
 - **Infleqtion**: [Quantum Software Intern](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) - Chicago, IL _(Simplify)_
@@ -1493,10 +1499,4 @@
 ## Nov 22, 10:35 AM ET
 
 - **Western Governors University**: [Technical Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Intern---Technical_JR-026525) - Salt Lake City, UT _(Simplify)_
-
-## Nov 22, 06:05 AM ET
-
-- **AMD**: [BIOS Engineering Co-op](https://careers.amd.com/jobs/90475?icims=1&lang=en-us) - Austin, TX _(Simplify)_
-
-## Nov 21, 07:35 PM ET
 
