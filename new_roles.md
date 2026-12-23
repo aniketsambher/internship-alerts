@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 23, 06:35 PM ET
+
+- **Adobe**: [GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) - San Jose, CA _(Simplify)_
+
 ## Dec 23, 02:35 PM ET
 
 - **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Veolia/744000168774989) - Boulder, CO _(Simplify)_
@@ -1495,8 +1499,4 @@
 - **Artefact**: [AI Engineer Intern](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958074002) - NYC _(Simplify)_
 
 ## Nov 22, 09:35 PM ET
-
-- **Sierra Space**: [Software Engineering Intern - Software Engineering](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1) - Madison, WI / Centennial, CO / Durham, NC / Louisville, CO / Broomfield, CO _(Simplify)_
-
-## Nov 22, 07:05 PM ET
 
