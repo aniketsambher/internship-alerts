@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 24, 03:05 PM ET
+
+- **Public Service Enterprise Group**: [IT Intern - EAPS Integration](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors) - Newark, NJ _(Simplify)_
+- **Brooklyn Public Library**: [Web Applications Intern - Web Applications](https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438) - Brooklyn, NY _(Simplify)_
+
 ## Dec 24, 10:35 AM ET
 
 - **Summit Credit Union**: [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) - Cottage Grove, WI _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Shield AI**: [Software Engineering Intern](https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503/application?embed=true) - Dallas, TX _(Simplify)_
 
 ## Nov 23, 06:35 PM ET
-
-- **John Deere**: [Simulation Engineering Student Intern - Product Engineering](https://johndeere.eightfold.ai/careers/job/137484510505) - Urbandale, IA _(Simplify)_
-- **Amazon**: [Software Development Engineer Intern - Artificial General Intelligence](https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027) - Boston, MA / Seattle, WA / Bellevue, WA / Sunnyvale, CA _(Simplify)_
-- **Blueprint AI (Mental Health)**: [Product Engineering Intern](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) - Remote in USA _(Simplify)_
-- **CornerStone Partners**: [AI and Automation Intern](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027) - Charlottesville, VA _(Simplify)_
