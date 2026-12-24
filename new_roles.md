@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 23, 07:35 PM ET
+
+- **Silna Health**: [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) - NYC _(Simplify)_
+
 ## Dec 23, 07:05 PM ET
 
 - **Genentech**: [Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079) - South SF _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 22, 10:35 PM ET
 
 - **Artefact**: [AI Engineer Intern](https://job-boards.greenhouse.io/artefactnoram/jobs/8958076002) - NYC _(Simplify)_
-
-## Nov 22, 10:05 PM ET
-
-- **TikTok**: [Client Security & Data Foundation Software Engineer Intern - BRIC](https://lifeattiktok.com/search/7705023349533346101) - San Jose, CA _(Simplify)_
