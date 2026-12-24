@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 23, 07:05 PM ET
+
+- **Genentech**: [Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079) - South SF _(Simplify)_
+
 ## Dec 23, 06:35 PM ET
 
 - **Adobe**: [GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) - San Jose, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 22, 10:05 PM ET
 
 - **TikTok**: [Client Security & Data Foundation Software Engineer Intern - BRIC](https://lifeattiktok.com/search/7705023349533346101) - San Jose, CA _(Simplify)_
-- **Artefact**: [AI Engineer Intern](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958074002) - NYC _(Simplify)_
-
-## Nov 22, 09:35 PM ET
-
