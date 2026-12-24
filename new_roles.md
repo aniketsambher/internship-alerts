@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 24, 10:35 AM ET
+
+- **Summit Credit Union**: [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) - Cottage Grove, WI _(Simplify)_
+
 ## Dec 24, 09:05 AM ET
 
 - **Guardant Health**: [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) - Palo Alto, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Amazon**: [Software Development Engineer Intern - Artificial General Intelligence](https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027) - Boston, MA / Seattle, WA / Bellevue, WA / Sunnyvale, CA _(Simplify)_
 - **Blueprint AI (Mental Health)**: [Product Engineering Intern](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) - Remote in USA _(Simplify)_
 - **CornerStone Partners**: [AI and Automation Intern](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027) - Charlottesville, VA _(Simplify)_
-- **Lifeway**: [Front-End Engineer Intern](https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false) - Nashville, TN / Remote in USA _(Simplify)_
-- **Lifeway**: [Software Engineer Intern - Full Stack - Back-End](https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false) - Remote in USA _(Simplify)_
-
-## Nov 23, 03:45 PM ET
