@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 24, 08:05 AM ET
+
+- **Guardant Health**: [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) - Palo Alto, CA _(Simplify)_
+- **Guardant Health**: [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) - Palo Alto, CA _(Simplify)_
+
 ## Dec 24, 07:05 AM ET
 
 - **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) - Palo Alto, CA _(Simplify)_
@@ -1495,8 +1500,3 @@
 
 ## Nov 23, 12:00 PM ET
 
-- **CrowdStrike**: [Product Engineering Intern - Threat Detection](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Threat-Detection_R30621) - 2 Locations _(careers page)_
-
-## Nov 23, 11:05 AM ET
-
-- **APEX Analytix**: [Software Engineer Intern - Platform Tooling](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) - Greensboro, NC _(Simplify)_
