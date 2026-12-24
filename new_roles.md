@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 24, 09:05 AM ET
+
+- **Guardant Health**: [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) - Palo Alto, CA _(Simplify)_
+- **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1) - Palo Alto, CA _(Simplify)_
+
 ## Dec 24, 08:05 AM ET
 
 - **Guardant Health**: [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) - Palo Alto, CA _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Lifeway**: [Software Engineer Intern - Full Stack - Back-End](https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false) - Remote in USA _(Simplify)_
 
 ## Nov 23, 03:45 PM ET
-
-- **IBM**: [Back-End Developer Intern 2027 -Tucson, AZ](https://careers.ibm.com/careers/JobDetail?jobId=131072) - TUCSON, US _(careers page)_
-
-## Nov 23, 12:00 PM ET
-
