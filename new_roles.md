@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 24, 05:35 AM ET
+
+- **Shield AI**: [Summer Intern - Human Machine Teaming](https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true) - Arlington County, Arlington, VA _(Simplify)_
+
 ## Dec 23, 09:35 PM ET
 
 - **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) - United States _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 23, 10:35 AM ET
 
 - **Benchling**: [Software Engineer Intern](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application?embed=true) - SF _(Simplify)_
-
-## Nov 23, 03:05 AM ET
-
-- **First Resonance**: [Software Engineer Intern - Platform](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7/application?embed=true) - LA _(Simplify)_
