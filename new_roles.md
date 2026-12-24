@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 23, 09:35 PM ET
+
+- **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) - United States _(Simplify)_
+
 ## Dec 23, 07:35 PM ET
 
 - **Silna Health**: [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) - NYC _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 23, 03:05 AM ET
 
 - **First Resonance**: [Software Engineer Intern - Platform](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7/application?embed=true) - LA _(Simplify)_
-
-## Nov 22, 10:35 PM ET
-
-- **Artefact**: [AI Engineer Intern](https://job-boards.greenhouse.io/artefactnoram/jobs/8958076002) - NYC _(Simplify)_
