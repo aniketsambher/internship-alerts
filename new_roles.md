@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 24, 07:05 AM ET
+
+- **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) - Palo Alto, CA _(Simplify)_
+
 ## Dec 24, 05:35 AM ET
 
 - **Shield AI**: [Summer Intern - Human Machine Teaming](https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true) - Arlington County, Arlington, VA _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 23, 11:05 AM ET
 
 - **APEX Analytix**: [Software Engineer Intern - Platform Tooling](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) - Greensboro, NC _(Simplify)_
-
-## Nov 23, 10:35 AM ET
-
-- **Benchling**: [Software Engineer Intern](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application?embed=true) - SF _(Simplify)_
