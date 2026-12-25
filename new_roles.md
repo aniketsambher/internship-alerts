@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 25, 10:35 AM ET
+
+- **Ruan**: [Application Development Intern](https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306) - Des Moines, IA _(Simplify)_
+- **Brady**: [Software Development Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506) - Milwaukee, WI _(Simplify)_
+- **Brady**: [Software Development Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800) - Milwaukee, WI _(Simplify)_
+
 ## Dec 25, 06:35 AM ET
 
 - **Co-operators**: [Full-Stack Developer Co-op](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) - Kitchener, ON, Canada _(Simplify)_
@@ -1494,9 +1500,3 @@
 
 ## Nov 23, 10:05 PM ET
 
-- **Illumio**: [Engineering Intern - Architecture Platform](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true) - Sunnyvale, CA _(Simplify)_
-- **Illumio**: [Security Platforms Engineer Intern - Security Platforms](https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45/application?embed=true) - Sunnyvale, CA _(Simplify)_
-
-## Nov 23, 07:35 PM ET
-
-- **Strava**: [Software Engineer Intern - Server - Next Sports](https://jobs.ashbyhq.com/Strava/0a1c94e3-c19c-47a4-9974-5cc86b74e3e9/application?embed=true) - SF _(Simplify)_
