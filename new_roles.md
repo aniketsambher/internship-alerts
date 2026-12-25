@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 24, 10:05 PM ET
+
+- **Airborne Maintenance and Engineering Services**: [Software Engineer Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) - Wilmington, OH _(Simplify)_
+
 ## Dec 24, 07:35 PM ET
 
 - **Vibrantz Technologies**: [Applied AI & Automation Intern](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Applied-AI---Automation-Intern_REQ269124) - Houston, TX _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Strava**: [Software Engineer Intern - Server - Comms](https://jobs.ashbyhq.com/Strava/96968b02-dde9-4e0d-b6a8-d2363f550126/application?embed=true) - SF _(Simplify)_
 - **Strava**: [Software Engineer Intern - Android - Subscriptions](https://jobs.ashbyhq.com/Strava/02999001-164a-45c2-a763-03dedf458f0c/application?embed=true) - SF _(Simplify)_
 
-## Nov 23, 07:05 PM ET
-
-- **Illinois Tool Works**: [Software or Computer Engineer Intern](https://careers.itw.com/global/en/job/JR11356) - Fairmont, MN _(Simplify)_
-- **Runna**: [AI Engineer Intern](https://jobs.ashbyhq.com/runna/59bd8bad-51db-4ac3-b557-ff65b6dbb56f/application?embed=true) - London, UK _(Simplify)_
