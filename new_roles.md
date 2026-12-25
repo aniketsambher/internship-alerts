@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 25, 06:35 AM ET
+
+- **Co-operators**: [Full-Stack Developer Co-op](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) - Kitchener, ON, Canada _(Simplify)_
+
 ## Dec 24, 10:05 PM ET
 
 - **Airborne Maintenance and Engineering Services**: [Software Engineer Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) - Wilmington, OH _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Nov 23, 07:35 PM ET
 
 - **Strava**: [Software Engineer Intern - Server - Next Sports](https://jobs.ashbyhq.com/Strava/0a1c94e3-c19c-47a4-9974-5cc86b74e3e9/application?embed=true) - SF _(Simplify)_
-- **Strava**: [Software Engineer Intern - Server - User Lifecycle](https://jobs.ashbyhq.com/Strava/12d85f67-5fac-4dfa-8fd7-a4f886b4a10a/application?embed=true) - SF _(Simplify)_
-- **Strava**: [Software Engineer Intern - Server - Comms](https://jobs.ashbyhq.com/Strava/96968b02-dde9-4e0d-b6a8-d2363f550126/application?embed=true) - SF _(Simplify)_
-- **Strava**: [Software Engineer Intern - Android - Subscriptions](https://jobs.ashbyhq.com/Strava/02999001-164a-45c2-a763-03dedf458f0c/application?embed=true) - SF _(Simplify)_
-
