@@ -1,5 +1,13 @@
 # New internships, newest first
 
+## Dec 25, 03:35 PM ET
+
+- **Deloitte**: [Praticien en ingénierie Intern - Eai&D, Ingénierie](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) - Montreal, QC, Canada / Toronto, ON, Canada _(Simplify)_
+- **Deloitte**: [Software Engineer Intern - Innovation CoE](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors) - Toronto, ON, Canada _(Simplify)_
+- **SMS group**: [Systems Engineering Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58) - Pittsburgh, PA _(Simplify)_
+- **SMS group**: [Software Developer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131) - Pittsburgh, PA _(Simplify)_
+- **Randa Apparel & Accessories**: [IT Product/Project Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) - Rosemont, IL _(Simplify)_
+
 ## Dec 25, 03:05 PM ET
 
 - **Lockheed Martin**: [Software Engineer Intern - Simulation, RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478289395) - Orlando, FL _(Simplify)_
@@ -1492,11 +1500,3 @@
 - **Apex**: [Software Engineering Operating Systems Intern](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true) - LA _(Simplify)_
 - **Xona Space Systems**: [Software Engineer Intern - Engineering Productivity](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab/application?embed=true) - Burlingame, CA _(Simplify)_
 - **CodeRabbit**: [Software Engineer Intern](https://jobs.ashbyhq.com/coderabbit/c30ab34a-98f3-4c41-b4ba-179bdbab32c9/application?embed=true) - SF _(Simplify)_
-
-## Nov 25, 06:35 PM ET
-
-- **ManTech**: [C++ Developer Intern](https://mantech.avature.net/en_US/careers/JobDetail/67268) - Lexington Park, MD _(Simplify)_
-- **Staples**: [Full Stack Software Engineer Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145) - Austin, TX _(Simplify)_
-- **Tecsys**: [Developer Intern](https://apply.workable.com/tecsys/j/B6D2B7128A/apply) - Montreal, QC, Canada _(Simplify)_
-- **Cantor Fitzgerald**: [Technology Summer Intern - Development](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250630) - NYC _(Simplify)_
-- **Starkey**: [Software Engineer Intern](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a) - Eden Prairie, MN _(Simplify)_
