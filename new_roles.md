@@ -1,5 +1,15 @@
 # New internships, newest first
 
+## Dec 25, 11:35 AM ET
+
+- **Investment Company Institute**: [Software Development & CRM Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2) - Washington, DC _(Simplify)_
+- **Siemens**: [Software Engineer Intern - Strategic Student Program](https://siemens.avature.net/en_US/externaljobs/JobDetail/531076) - Altrincham, UK _(Simplify)_
+- **Great West Casualty Company**: [Systems Developer Intern - IT](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106) - Iowa / South Dakota / Minnesota / Nebraska / South Sioux City, NE _(Simplify)_
+- **Siemens**: [Software Developer Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531804) - Burlington, MA _(Simplify)_
+- **Siemens**: [Software Developer Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531925) - Burlington, MA _(Simplify)_
+- **Siemens**: [Software Development Intern - Lifecycle Collaboration Software](https://siemens.avature.net/en_US/externaljobs/JobDetail/532096) - Troy, MI / Livonia, MI _(Simplify)_
+- **Cornerstone**: [AI and Automation Intern](https://cornerstonenetwork.wd107.myworkdayjobs.com/cornerstone/job/United-Kingdom-Office-Based/AI-and-Automation-Intern_VN1116-1) - United Kingdom _(Simplify)_
+
 ## Dec 25, 11:05 AM ET
 
 - **Siemens**: [Software Development Intern - EDA](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926) - Burlington, MA _(Simplify)_
@@ -1489,14 +1499,4 @@
 ## Nov 24, 11:35 AM ET
 
 - **RF-SMART**: [Software Developer Intern](https://job-boards.greenhouse.io/rfsmart/jobs/5446867008) - Highlands Ranch, CO / Jacksonville, FL _(Simplify)_
-
-## Nov 24, 11:05 AM ET
-
-- **BEUMER Group**: [AI Development Intern](https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739) - Somerset County, NJ _(Simplify)_
-
-## Nov 24, 10:35 AM ET
-
-- **iCapital Network**: [SI and Annuities Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002) - NYC _(Simplify)_
-
-## Nov 24, 06:35 AM ET
 
