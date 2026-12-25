@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 24, 07:35 PM ET
+
+- **Vibrantz Technologies**: [Applied AI & Automation Intern](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Applied-AI---Automation-Intern_REQ269124) - Houston, TX _(Simplify)_
+- **Vibrantz Technologies**: [Applied AI & Automation Intern](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Applied-AI---Automation-Intern_REQ269123) - Houston, TX _(Simplify)_
+
 ## Dec 24, 03:05 PM ET
 
 - **Public Service Enterprise Group**: [IT Intern - EAPS Integration](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors) - Newark, NJ _(Simplify)_
@@ -1495,8 +1500,3 @@
 
 - **Illinois Tool Works**: [Software or Computer Engineer Intern](https://careers.itw.com/global/en/job/JR11356) - Fairmont, MN _(Simplify)_
 - **Runna**: [AI Engineer Intern](https://jobs.ashbyhq.com/runna/59bd8bad-51db-4ac3-b557-ff65b6dbb56f/application?embed=true) - London, UK _(Simplify)_
-- **Runna**: [Full Stack Engineer Intern - Growth](https://jobs.ashbyhq.com/runna/0ec22638-34d3-405f-b8d4-418bd9db21a1/application?embed=true) - London, UK _(Simplify)_
-- **Runna**: [Full Stack Engineer Intern - Core App](https://jobs.ashbyhq.com/runna/3639d900-9433-4e57-b9f8-ad74340c4bad/application?embed=true) - London, UK _(Simplify)_
-- **Shield AI**: [Software Engineering Intern](https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503/application?embed=true) - Dallas, TX _(Simplify)_
-
-## Nov 23, 06:35 PM ET
