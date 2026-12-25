@@ -1,5 +1,27 @@
 # New internships, newest first
 
+## Dec 25, 11:05 AM ET
+
+- **Siemens**: [Software Development Intern - EDA](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926) - Burlington, MA _(Simplify)_
+- **Siemens**: [3D Tech Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/532094) - Huntsville, AL _(Simplify)_
+- **Siemens**: [Infrastructure & Security Software Engineer Intern - Electronic Board Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) - Remote in USA _(Simplify)_
+- **Siemens**: [Software Development Intern - Simulation and Test Solutions](https://siemens.avature.net/en_US/externaljobs/JobDetail/531928) - Remote in USA _(Simplify)_
+- **Siemens**: [AI Software Developer Intern - T&I](https://siemens.avature.net/en_US/externaljobs/JobDetail/531443) - Mason, OH _(Simplify)_
+- **Siemens**: [Software Engineer Intern - Product Engineering Software](https://siemens.avature.net/en_US/externaljobs/JobDetail/532917) - Costa Mesa, CA _(Simplify)_
+- **Shape Corp**: [Computer Science Engineer Intern](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500) - Grand Haven, MI _(Simplify)_
+- **IBM**: [Application Developer Intern - Contact Centre Solutions](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) - Bedford, NS, Canada _(Simplify)_
+- **IBM**: [Quantum Control Distributed Runtime Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145) - Cambridge, MA / Yorktown Heights, NY _(Simplify)_
+- **IBM**: [Microsoft Agentic AI Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) - Toronto, ON, Canada _(Simplify)_
+- **IBM**: [Intern Applied AI Specialist - Cloud Full Stack Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) - Bedford, NS, Canada _(Simplify)_
+- **IBM**: [Customer Experience Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) - Toronto, ON, Canada _(Simplify)_
+- **IBM**: [Digital & Technology Solutions Apprentice](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140065) - Leicester, UK _(Simplify)_
+- **IBM**: [Federal Software Engineer Intern - Software Engineering](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) - Ottawa, ON, Canada _(Simplify)_
+- **Siemens**: [Software Development Intern - LCS](https://siemens.avature.net/en_US/externaljobs/JobDetail/526187) - Mason, OH _(Simplify)_
+- **Siemens**: [Software Developer Intern - Lifecycle Collaboration Software](https://siemens.avature.net/en_US/externaljobs/JobDetail/531442) - Mason, OH _(Simplify)_
+- **Siemens**: [Software Development Intern - LCS](https://siemens.avature.net/en_US/externaljobs/JobDetail/532095) - Mason, OH _(Simplify)_
+- **Southern First Bank**: [Development/Programming Intern](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321) - Greenville, SC _(Simplify)_
+- **iA**: [Software Development Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1) - Binghamton, NY _(Simplify)_
+
 ## Dec 25, 10:35 AM ET
 
 - **Ruan**: [Application Development Intern](https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306) - Des Moines, IA _(Simplify)_
@@ -1477,26 +1499,4 @@
 - **iCapital Network**: [SI and Annuities Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002) - NYC _(Simplify)_
 
 ## Nov 24, 06:35 AM ET
-
-- **CarGurus**: [Software Engineer Intern - Full Stack](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) - Boston, MA _(Simplify)_
-- **CarGurus**: [Software Engineer Intern - Full Stack](https://job-boards.greenhouse.io/ecjobb/jobs/8230763) - Boston, MA _(Simplify)_
-- **CarGurus**: [Software Development Engineer Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) - Boston, MA _(Simplify)_
-
-## Nov 24, 05:35 AM ET
-
-- **ISO New England**: [Operations Process Automation Developer Intern](https://job-boards.greenhouse.io/studentinternships/jobs/4455610009) - Holyoke, MA _(Simplify)_
-- **ISO New England**: [Market Analysis Tool Intern - Market Analysis Tool](https://job-boards.greenhouse.io/studentinternships/jobs/4456528009) - Holyoke, MA _(Simplify)_
-- **John Deere**: [Application Engineering Intern - JDPS Application Engineering - Product Engineering](https://johndeere.eightfold.ai/careers/job/137483157846) - Waterloo, IA _(Simplify)_
-
-## Nov 24, 03:05 AM ET
-
-- **Esri**: [Software Engineer Intern](https://job-boards.greenhouse.io/studentprogram/jobs/5286753007) - St. Louis, MO _(Simplify)_
-- **Esri**: [Software Engineer Intern](https://job-boards.greenhouse.io/studentprogram/jobs/5246038007) - Cardiff, UK _(Simplify)_
-- **Esri**: [Software Development Engineer Intern](https://job-boards.greenhouse.io/studentprogram/jobs/5217883007) - Redlands, CA _(Simplify)_
-
-## Nov 24, 02:35 AM ET
-
-- **Veolia**: [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969) - Boulder, CO _(Simplify)_
-
-## Nov 23, 10:05 PM ET
 
