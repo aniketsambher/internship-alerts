@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 25, 02:35 PM ET
+
+- **Lam Research**: [Computational Software Engineer Intern](https://lamresearch.eightfold.ai/careers/job/1099557272232) - Waltham, MA _(Simplify)_
+- **SetPoint Medical**: [Software/Firmware Engineer Intern/Co-op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) - Valencia, Santa Clarita, CA _(Simplify)_
+- **WoodmenLife**: [Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007) - Omaha, NE _(Simplify)_
+
 ## Dec 25, 11:35 AM ET
 
 - **Investment Company Institute**: [Software Development & CRM Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2) - Washington, DC _(Simplify)_
@@ -1493,10 +1499,4 @@
 - **QinetiQ**: [Software Engineer Intern](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) - Fort Belvoir, VA _(Simplify)_
 
 ## Nov 24, 06:35 PM ET
-
-- **Amazon**: [Front-End Engineer Intern](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) - Seattle, WA / Chicago, IL / Bellevue, WA _(Simplify)_
-
-## Nov 24, 11:35 AM ET
-
-- **RF-SMART**: [Software Developer Intern](https://job-boards.greenhouse.io/rfsmart/jobs/5446867008) - Highlands Ranch, CO / Jacksonville, FL _(Simplify)_
 
