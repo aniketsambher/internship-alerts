@@ -1,5 +1,32 @@
 # New internships, newest first
 
+## Dec 25, 03:05 PM ET
+
+- **Lockheed Martin**: [Software Engineer Intern - Simulation, RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478289395) - Orlando, FL _(Simplify)_
+- **Drive Medical**: [Software Engineer 1 Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) - Somerset, PA _(Simplify)_
+- **Lockheed Martin**: [Software Intern - Technical, RMS Sikorsky Core](https://lockheedmartin.eightfold.ai/careers/job/996478410895) - Jupiter, FL _(Simplify)_
+- **Lockheed Martin**: [Engineering Intern - RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478131488) - Mt Laurel Township, NJ _(Simplify)_
+- **Lockheed Martin**: [AI Software Engineer Intern - Enterprise Business Services](https://lockheedmartin.eightfold.ai/careers/job/996478549532) - Georgia _(Simplify)_
+- **Lockheed Martin**: [AI Software Engineer Intern - Enterprise Business Services](https://lockheedmartin.eightfold.ai/careers/job/996478497993) - Atlanta, GA _(Simplify)_
+- **Lockheed Martin**: [Cyber Software Engineer Intern - Space](https://lockheedmartin.eightfold.ai/careers/job/996477642584) - Herndon, VA _(Simplify)_
+- **Lockheed Martin**: [Software Engineer Intern - Technical, Space](https://lockheedmartin.eightfold.ai/careers/job/996477645556) - Herndon, VA _(Simplify)_
+- **Lockheed Martin**: [Cyber Software Engineer Intern - Space](https://lockheedmartin.eightfold.ai/careers/job/996477645419) - Herndon, VA _(Simplify)_
+- **Lockheed Martin**: [Software Engineer Intern - Space](https://lockheedmartin.eightfold.ai/careers/job/996477854794) - Littleton, CO _(Simplify)_
+- **Lockheed Martin**: [Software Engineer Intern - RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478761923) - Orlando, FL _(Simplify)_
+- **Lockheed Martin**: [Software Engineer Intern - RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478758564) - Orlando, FL _(Simplify)_
+- **Glenmede**: [Automation and AI Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) - Philadelphia, PA _(Simplify)_
+- **Los Angeles Capital**: [Business Systems Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071757717_5&requisitionId=9201071757717_5) - LA _(Simplify)_
+- **Hidden Level**: [Full Stack Software Engineer Intern - Summer 2027](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1) - Syracuse, NY _(Simplify)_
+- **Autodesk**: [Software Developer Intern](https://autodesk.eightfold.ai/careers/job/1443153772173) - Toronto, ON, Canada _(Simplify)_
+- **Autodesk**: [Software Engineer Intern - JavaScript, Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154045294) - Sheffield, UK _(Simplify)_
+- **Autodesk**: [Software Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154567435) - Montreal, QC, Canada _(Simplify)_
+- **Autodesk**: [Cloud Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154510155) - Montreal, QC, Canada _(Simplify)_
+- **Autodesk**: [Software Engineer Intern - C++/.Net, Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154045299) - Sheffield, UK _(Simplify)_
+- **Autodesk**: [Software Engineer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443153846546) - Birmingham, UK _(Simplify)_
+- **Harmonic**: [Software Engineer Intern](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188) - San Jose, CA _(Simplify)_
+- **New York Life Insurance Company**: [IBM i Developer Intern](https://newyorklife.eightfold.ai/careers/job/45406361) - Tampa, FL _(Simplify)_
+- **BetaNXT**: [Product Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99) - Cary, NC _(Simplify)_
+
 ## Dec 25, 02:35 PM ET
 
 - **Lam Research**: [Computational Software Engineer Intern](https://lamresearch.eightfold.ai/careers/job/1099557272232) - Waltham, MA _(Simplify)_
@@ -1473,30 +1500,3 @@
 - **Tecsys**: [Developer Intern](https://apply.workable.com/tecsys/j/B6D2B7128A/apply) - Montreal, QC, Canada _(Simplify)_
 - **Cantor Fitzgerald**: [Technology Summer Intern - Development](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250630) - NYC _(Simplify)_
 - **Starkey**: [Software Engineer Intern](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a) - Eden Prairie, MN _(Simplify)_
-
-## Nov 25, 10:35 AM ET
-
-- **Waters**: [IT Digital Intern](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) - Milford, MA _(Simplify)_
-
-## Nov 25, 06:05 AM ET
-
-- **Artefact**: [AI Builder Intern](https://job-boards.greenhouse.io/artefactnoram/jobs/8958081002) - NYC _(Simplify)_
-- **Artefact**: [AI Builder Intern](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958079002) - NYC _(Simplify)_
-
-## Nov 24, 10:05 PM ET
-
-- **Bandwidth**: [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414430) - Raleigh, NC _(Simplify)_
-- **Bandwidth**: [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414440) - Raleigh, NC _(Simplify)_
-- **Bandwidth**: [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414426) - Raleigh, NC _(Simplify)_
-- **Bandwidth**: [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414436) - Raleigh, NC _(Simplify)_
-- **Bandwidth**: [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414444) - Raleigh, NC _(Simplify)_
-- **Bandwidth**: [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414452) - Raleigh, NC _(Simplify)_
-- **Bandwidth**: [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414448) - Raleigh, NC _(Simplify)_
-- **SambaNova Systems**: [Runtime Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) - Austin, TX / San Jose, CA _(Simplify)_
-
-## Nov 24, 08:35 PM ET
-
-- **QinetiQ**: [Software Engineer Intern](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) - Fort Belvoir, VA _(Simplify)_
-
-## Nov 24, 06:35 PM ET
-
