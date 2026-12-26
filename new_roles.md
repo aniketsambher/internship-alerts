@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 26, 02:35 PM ET
+
+- **Publishers Circulation Fulfillment**: [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) - Remote in USA _(Simplify)_
+- **Roto**: [Creative Developer Intern](https://www.paycomonline.net/v4/ats/web.php/portal/377a7509b27beb339c9f247923b149f0/jobs/141319) - Dublin, OH _(Simplify)_
+- **Lynco Products**: [Front End Developer Intern](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460) - Milan, IL _(Simplify)_
+- **Lynco Products**: [Full Stack Software Development Intern](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363) - Milan, IL _(Simplify)_
+
 ## Dec 26, 11:35 AM ET
 
 - **RevSpring**: [Software Co-op](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) - Boston, MA _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 - **Baker Hughes**: [Software Developer Intern](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441) - Cramlington, UK _(Simplify)_
 - **Signet Jewelers**: [Software Engineer Intern - Digital Commerce](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84709) - Irving, TX _(Simplify)_
-- **Signet Jewelers**: [Software Engineer Intern - Digital Commerce](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703) - Irving, TX _(Simplify)_
-- **Alexion**: [Business Partner Intern - Business Partner](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Intern---Business-Partner_R-264992) - Boston, MA _(Simplify)_
-- **Rockwell Automation**: [Software Engineer Intern](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2) - Milwaukee, WI _(Simplify)_
-- **ASML**: [AI Engineer Co-op Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475) - San Diego, CA _(Simplify)_
-- **ASML**: [AI Engineer Co-op Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477) - San Jose, CA _(Simplify)_
-- **The Aerospace Corporation**: [Software Systems Engineer and Acquisition Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175) - Chantilly, VA / El Segundo, CA _(Simplify)_
-- **The Aerospace Corporation**: [Software Tools and Assurance Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) - El Segundo, CA _(Simplify)_
