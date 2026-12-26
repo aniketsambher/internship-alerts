@@ -1,5 +1,25 @@
 # New internships, newest first
 
+## Dec 26, 06:35 AM ET
+
+- **Berkshire Hathaway Specialty Insurance**: [Technology Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1) - Stevens Point, WI _(Simplify)_
+- **JPL**: [Interactive / Web Development Intern](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027) - Harrisburg, PA _(Simplify)_
+- **MACOM**: [Linear Photonics Software Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech) - Hamilton Township, NJ _(Simplify)_
+- **Huntington Ingalls Industries**: [Software Engineer Intern](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors) - Columbia, MD _(Simplify)_
+- **Huntington Ingalls Industries**: [Software Engineer Intern](https://jobs.hii-tsd.com/job/Crane,-IN-Software-Engineer,-Intern-Summer-2027-30942-Indi/1445119200/?ats=successfactors) - Crane, IN _(Simplify)_
+- **Huntington Ingalls Industries**: [Software Engineer Intern](https://jobs.hii-tsd.com/job/Roanoke,-VA-Software-Engineer-(SkillBridge-Intern)-23875-Virg/1306553600/?ats=successfactors) - Roanoke, VA _(Simplify)_
+- **Precision Drilling Corporation**: [Rig Automation Software Engineer Intern](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) - Nisku, AB, Canada _(Simplify)_
+- **DwyerOmega**: [Applied AI Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) - Remote in USA _(Simplify)_
+- **Lanteris Space Systems**: [Verification and Validation Infrastructure Intern](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639) - San Jose, CA _(Simplify)_
+- **Lloyds Bank**: [Software Engineering Industrial Placement Intern](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Bristol/Software-Engineering-Industrial-Placement--Bristol-_163354-1) - Edinburgh, UK / Leeds, UK / Bristol, UK / Manchester, UK _(Simplify)_
+- **Lloyds Bank**: [Software Engineer Intern](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Edinburgh/Software-Engineering-Industrial-Placement---Edinburgh-_163359-1) - Edinburgh, UK _(Simplify)_
+- **Helm Operations**: [Software Developer Co-op](https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1) - British Columbia, Canada _(Simplify)_
+- **Visa**: [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3) - Cambridge, UK _(Simplify)_
+- **Price Industries**: [Systems Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144) - Winnipeg, MB, Canada _(Simplify)_
+- **Veracity Insurance Solutions**: [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) - Remote in USA / Pleasant Grove, UT _(Simplify)_
+- **Lloyds Bank**: [Work Placement Intern - Regional](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Leeds-Wellington-Place/Imperial-Work-Placements---Regional_166436) - Edinburgh, UK / Leeds, UK / Bristol, UK / Halifax, UK _(Simplify)_
+- **Lloyds Bank**: [Software Engineering Intern](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/London/Imperial-Work-Placements_166432) - London, UK _(Simplify)_
+
 ## Dec 26, 06:05 AM ET
 
 - **Landis+Gyr**: [Software Engineering Intern - IoT & Device Data Analytics](https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/?ats=successfactors) - Alpharetta, GA _(Simplify)_
@@ -1480,23 +1500,3 @@
 - **State Street**: [Agentic AI Engineering Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282) - Quincy, MA / Burlington, MA _(Simplify)_
 - **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) - Boston, MA _(Simplify)_
 - **State Street**: [AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) - Cambridge, MA _(Simplify)_
-- **State Street**: [Agentic AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) - Quincy, MA / Burlington, MA _(Simplify)_
-- **T.D. Williamson**: [Software Engineer Intern](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) - Tulsa, OK _(Simplify)_
-- **Marvell**: [AI Infrastructure Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) - Santa Clara, CA _(Simplify)_
-- **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238) - Quincy, MA _(Simplify)_
-- **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) - Quincy, MA _(Simplify)_
-- **State Street**: [Full Stack Development Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) - Quincy, MA _(Simplify)_
-- **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241) - Quincy, MA _(Simplify)_
-- **State Street**: [Software Engineer Intern - Jan - June 2027](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) - Quincy, MA _(Simplify)_
-- **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236) - Quincy, MA _(Simplify)_
-- **State Street**: [Software Engineer Intern - Integration Services](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) - Quincy, MA _(Simplify)_
-- **Bloomberg Industry Group**: [Engineering Intern](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145703) - Arlington County, Arlington, VA _(Simplify)_
-- **Leonardo**: [Software Engineer Intern](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Basildon/Industrial-Placement-Software-Engineer_R0034283) - Basildon, UK _(Simplify)_
-
-## Nov 27, 07:35 PM ET
-
-- **General Dynamics Information Technology**: [Artificial Intelligence/Machine Learning Software Development and Engineer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) - Bossier City, LA _(Simplify)_
-- **Trinzic**: [Defense & Intel Software Engineer Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Software-Engineering-Internship_R3001235) - Orlando, FL / King of Prussia, PA / Colorado Springs, CO / Lexington, MA / Chantilly, VA / Ann Arbor, MI / Lexington Park, MD / Beavercreek, OH / Huntsville, AL / Kihei, HI / El Segundo, CA _(Simplify)_
-
-## Nov 27, 07:05 PM ET
-
