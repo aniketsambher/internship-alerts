@@ -1,5 +1,17 @@
 # New internships, newest first
 
+## Dec 26, 07:05 AM ET
+
+- **New York Power Authority**: [AI Engineer Intern](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) - White Plains, NY _(Simplify)_
+- **QinetiQ**: [Software Engineering Year In Industry Placement Intern](https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors) - Farnborough, UK _(Simplify)_
+- **QinetiQ**: [Software Engineering Intern](https://careers.qinetiq.com/job/Malvern-Sofware-Engineering-Year-In-Industry-Malvern-UKI-2027-Engl/1466759933/?ats=successfactors) - Malvern, UK _(Simplify)_
+- **Sargent & Lundy**: [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857) - Wilmington, DE _(Simplify)_
+- **Sargent & Lundy**: [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) - Chicago, IL _(Simplify)_
+- **Sargent & Lundy**: [Software Engineer Intern - Summer 2027](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) - Chicago, IL _(Simplify)_
+- **E-gineering**: [Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) - Indianapolis, IN _(Simplify)_
+- **Millennial Software Solutions**: [Engineering Intern - Forge Automated Code Assessment](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634228) - Chantilly, VA _(Simplify)_
+- **The Imagine Group**: [Software Development Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538) - Shakopee, MN _(Simplify)_
+
 ## Dec 26, 06:35 AM ET
 
 - **Berkshire Hathaway Specialty Insurance**: [Technology Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1) - Stevens Point, WI _(Simplify)_
@@ -1488,15 +1500,3 @@
 - **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091) - Bellevue, WA _(Simplify)_
 - **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100) - Bellevue, WA _(Simplify)_
 - **Micron Technology**: [Advanced Modeling and AI Solutions Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern--Advanced-Modeling-and-AI-Solutions_JR118093) - Boise, ID _(Simplify)_
-- **Jabil**: [IT Programmer Analyst Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) - Florence, KY _(Simplify)_
-- **SOTI**: [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2) - Mississauga, ON, Canada _(Simplify)_
-- **Illinois Tool Works**: [Software Engineer Intern](https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) - Fairmont, MN _(Simplify)_
-- **Cadence Design Systems**: [Software Engineer Intern - Circuit Simulation](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251) - Austin, TX _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Intern_REQ380511) - Bellevue, WA _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459) - Frisco, TX / Bellevue, WA / Overland Park, KS _(Simplify)_
-- **KLA**: [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953) - Milpitas, CA _(Simplify)_
-- **SOTI**: [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718) - Mississauga, ON, Canada _(Simplify)_
-- **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) - Boston, MA _(Simplify)_
-- **State Street**: [Agentic AI Engineering Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282) - Quincy, MA / Burlington, MA _(Simplify)_
-- **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) - Boston, MA _(Simplify)_
-- **State Street**: [AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) - Cambridge, MA _(Simplify)_
