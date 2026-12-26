@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 26, 03:05 PM ET
+
+- **MonoSol**: [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) - Chicago, IL _(Simplify)_
+- **Dimensional Innovations**: [Creative Technology Intern](https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288) - Overland Park, KS _(Simplify)_
+
 ## Dec 26, 02:35 PM ET
 
 - **Publishers Circulation Fulfillment**: [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) - Remote in USA _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Michaels Stores**: [Software Engineer Intern](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731) - Irving, TX _(Simplify)_
 - **Michaels Stores**: [Digital Software Engineer Intern](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727) - Irving, TX _(Simplify)_
 - **GlobalFoundries**: [Tapeout Engineering Business Products & Engineer Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) - Austin, TX _(Simplify)_
-
-## Nov 27, 08:35 PM ET
-
-- **Baker Hughes**: [Software Developer Intern](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441) - Cramlington, UK _(Simplify)_
-- **Signet Jewelers**: [Software Engineer Intern - Digital Commerce](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84709) - Irving, TX _(Simplify)_
