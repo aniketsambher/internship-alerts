@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 26, 10:35 AM ET
+
+- **Electronic Theatre Controls (ETC)**: [Software Engineer Intern](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) - Middleton, WI _(Simplify)_
+- **Farm Bureau Financial Services**: [Information Technology Intern](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs) - West Des Moines, IA _(Simplify)_
+- **Edible Brands**: [Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66) - Sandy Springs, GA _(Simplify)_
+
 ## Dec 26, 07:05 AM ET
 
 - **New York Power Authority**: [AI Engineer Intern](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) - White Plains, NY _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **NVIDIA**: [AI and Quant Devtech Engineering Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) - Canada / Santa Clara, CA / United States _(Simplify)_
 - **NVIDIA**: [Software Engineer Intern - Simulation Technology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) - Canada / Santa Clara, CA / United States _(Simplify)_
 - **NVIDIA**: [Finance AI Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) - Canada / Santa Clara, CA / United States _(Simplify)_
-- **NVIDIA**: [Accounting AI Solution Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) - Canada / Santa Clara, CA / United States _(Simplify)_
-- **First PREMIER Bank**: [IT Architecture Intern](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547) - Sioux Falls, SD _(Simplify)_
-- **SOTI**: [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735) - Mississauga, ON, Canada _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091) - Bellevue, WA _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100) - Bellevue, WA _(Simplify)_
-- **Micron Technology**: [Advanced Modeling and AI Solutions Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern--Advanced-Modeling-and-AI-Solutions_JR118093) - Boise, ID _(Simplify)_
