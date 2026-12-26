@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 26, 11:35 AM ET
+
+- **RevSpring**: [Software Co-op](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) - Boston, MA _(Simplify)_
+- **Americo Financial Life and Annuity**: [Software Development Intern](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) - Kansas City, MO _(Simplify)_
+- **NorthPoint Development**: [Software Engineer Intern](https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply) - Kansas City, MO _(Simplify)_
+
 ## Dec 26, 11:05 AM ET
 
 - **Linde**: [AI/Digital Intern](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde) - Tonawanda, NY _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **ASML**: [AI Engineer Co-op Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477) - San Jose, CA _(Simplify)_
 - **The Aerospace Corporation**: [Software Systems Engineer and Acquisition Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175) - Chantilly, VA / El Segundo, CA _(Simplify)_
 - **The Aerospace Corporation**: [Software Tools and Assurance Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) - El Segundo, CA _(Simplify)_
-- **McKesson**: [CMM Technology Intern](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549) - Columbus, OH _(Simplify)_
-- **The New School**: [Front End Developer & UI/UX Designer Intern](https://newschool.wd1.myworkdayjobs.com/external/job/N---66-Fifth-Avenue/Front-End-Developer---UI-UX-Designer---Student-Assistant-Specialist_JR109390-1) - NYC _(Simplify)_
-- **ASML**: [Artificial Intelligence Intern - Integrate GUI and LLM](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Integrate-GUI-and-LLM_J-00357014) - San Jose, CA _(Simplify)_
-- **Saab**: [Software Engineer Co-op](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer-Co-Op--Summer-2027-_R-03264-1) - East Syracuse, NY _(Simplify)_
-- **Saab**: [Software Engineer Co-op](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1) - East Syracuse, NY _(Simplify)_
-- **Parsons**: [Engineering Internship/Co-op](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Engineering-Internship---Co-Op-Summer-2027_R185683) - Charlotte, NC / Centreville, VA _(Simplify)_
