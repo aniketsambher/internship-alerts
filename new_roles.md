@@ -1,5 +1,15 @@
 # New internships, newest first
 
+## Dec 26, 11:05 AM ET
+
+- **Linde**: [AI/Digital Intern](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde) - Tonawanda, NY _(Simplify)_
+- **Chartway Credit Union**: [Core Developer Intern - Core Developer](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway) - Virginia Beach, VA _(Simplify)_
+- **StataCorp**: [Statistics Intern](https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply) - College Station, TX _(Simplify)_
+- **StataCorp**: [Econometrics Intern](https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply) - College Station, TX _(Simplify)_
+- **Brim Financial**: [Engineer Intern](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) - Remote in Canada _(Simplify)_
+- **MedPro Group**: [Application Developer Intern](https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou) - Fort Wayne, IN _(Simplify)_
+- **Design Ready Controls**: [Software Developer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715) - Brooklyn Park, MN _(Simplify)_
+
 ## Dec 26, 10:35 AM ET
 
 - **Electronic Theatre Controls (ETC)**: [Software Engineer Intern](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) - Middleton, WI _(Simplify)_
@@ -1490,13 +1500,3 @@
 - **Saab**: [Software Engineer Co-op](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer-Co-Op--Summer-2027-_R-03264-1) - East Syracuse, NY _(Simplify)_
 - **Saab**: [Software Engineer Co-op](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1) - East Syracuse, NY _(Simplify)_
 - **Parsons**: [Engineering Internship/Co-op](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Engineering-Internship---Co-Op-Summer-2027_R185683) - Charlotte, NC / Centreville, VA _(Simplify)_
-- **Capital One**: [Technology Intern](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Technology-Summer-Internship_R999269) - Nottingham, UK _(Simplify)_
-
-## Nov 27, 08:05 PM ET
-
-- **State Street**: [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) - Boston, MA _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381315) - Overland Park, KS _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineer-Internship_REQ381357) - Overland Park, KS _(Simplify)_
-- **NVIDIA**: [AI and Quant Devtech Engineering Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) - Canada / Santa Clara, CA / United States _(Simplify)_
-- **NVIDIA**: [Software Engineer Intern - Simulation Technology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) - Canada / Santa Clara, CA / United States _(Simplify)_
-- **NVIDIA**: [Finance AI Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) - Canada / Santa Clara, CA / United States _(Simplify)_
