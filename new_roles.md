@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 26, 06:35 PM ET
+
+- **Advanced Assembly Products**: [AI & Automation Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) - Van Buren Twp, MI _(Simplify)_
+
 ## Dec 26, 03:05 PM ET
 
 - **MonoSol**: [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) - Chicago, IL _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **AVEVA**: [Software Developer Intern](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082) - Cambridge, UK _(Simplify)_
 - **AVEVA**: [Software Developer Intern](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084) - Cambridge, UK _(Simplify)_
 - **PTC**: [Performance Engineer Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929) - Boston, MA _(Simplify)_
-- **Colliers**: [Information Technology/Application Development Intern](https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Minneapolis-Minnesota-United-States-of-America/Information-Technology-Application-Development-Internship_JR18838) - Minneapolis, MN _(Simplify)_
-- **Michaels Stores**: [Software Engineer Intern](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731) - Irving, TX _(Simplify)_
-- **Michaels Stores**: [Digital Software Engineer Intern](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727) - Irving, TX _(Simplify)_
-- **GlobalFoundries**: [Tapeout Engineering Business Products & Engineer Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) - Austin, TX _(Simplify)_
