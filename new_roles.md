@@ -1,5 +1,21 @@
 # New internships, newest first
 
+## Dec 26, 05:35 AM ET
+
+- **MIT Lincoln Laboratory**: [Summer Research Program Intern - Air Traffic Control Systems, Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) - Lexington, MA _(Simplify)_
+- **MIT Lincoln Laboratory**: [Student-Applied AI Engineer Co-op - Group](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) - Lexington, MA _(Simplify)_
+- **Purdue University**: [Undergraduate Realtime Simulation Programmer Intern](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) - West Lafayette, IN _(Simplify)_
+- **Miller Industries, LLC**: [Design Automation Development Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) - Fenton, MI _(Simplify)_
+- **Yazaki**: [Software Engineer Intern - EI Software](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors) - Canton, MI _(Simplify)_
+- **Yazaki**: [Software Engineer Intern - EI Software](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors) - Canton, MI _(Simplify)_
+- **SPX Technologies**: [Software Engineer Generative AI Intern](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors) - Elk Grove Village, IL _(Simplify)_
+- **ENFOS**: [Software Engineer Intern](https://job-boards.greenhouse.io/enfos/jobs/4547269009) - Durham, NC / Chicago, IL _(Simplify)_
+- **ENFOS**: [Software Engineer Intern](https://job-boards.greenhouse.io/enfos/jobs/4469165009) - Durham, NC / Chicago, IL _(Simplify)_
+- **MiTek**: [Software Engineer Intern](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6) - Chesterfield, MO _(Simplify)_
+- **MiTek**: [Software Engineer Intern](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1) - Greenwood Village, CO _(Simplify)_
+- **Lennar**: [AI Engineer Intern](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288) - Irving, TX _(Simplify)_
+- **Lennar**: [Software Engineer Intern](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291) - Miami, FL _(Simplify)_
+
 ## Dec 25, 03:35 PM ET
 
 - **Deloitte**: [Praticien en ingénierie Intern - Eai&D, Ingénierie](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) - Montreal, QC, Canada / Toronto, ON, Canada _(Simplify)_
@@ -1484,19 +1500,3 @@
 - **ICONIQ Capital**: [AI Engineer Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455) - NYC _(Simplify)_
 
 ## Nov 25, 11:05 PM ET
-
-- **Blizzard Entertainment**: [Tech Art Intern](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) - Irvine, CA _(Simplify)_
-
-## Nov 25, 09:35 PM ET
-
-- **OpenSesame**: [Software Engineer Intern](https://boards.greenhouse.io/opensesame/jobs/8418272) - Remote in USA _(Simplify)_
-
-## Nov 25, 07:05 PM ET
-
-- **Total Quality Logistics**: [Software Development Intern](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763) - Cincinnati, OH _(Simplify)_
-- **Best Egg**: [Software Engineer Intern](https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392/apply) - Wilmington, DE _(Simplify)_
-- **Veeva Systems**: [Software Engineer Intern](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) - Pleasanton, CA _(Simplify)_
-- **Veeva Systems**: [Software Engineer Intern](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) - Boston, MA _(Simplify)_
-- **Apex**: [Software Engineering Operating Systems Intern](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true) - LA _(Simplify)_
-- **Xona Space Systems**: [Software Engineer Intern - Engineering Productivity](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab/application?embed=true) - Burlingame, CA _(Simplify)_
-- **CodeRabbit**: [Software Engineer Intern](https://jobs.ashbyhq.com/coderabbit/c30ab34a-98f3-4c41-b4ba-179bdbab32c9/application?embed=true) - SF _(Simplify)_
