@@ -1,5 +1,23 @@
 # New internships, newest first
 
+## Dec 26, 06:05 AM ET
+
+- **Landis+Gyr**: [Software Engineering Intern - IoT & Device Data Analytics](https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/?ats=successfactors) - Alpharetta, GA _(Simplify)_
+- **Kimball International**: [Information Technology Integration Engineer Intern](https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006) - Jasper, IN _(Simplify)_
+- **Hubbell**: [Engineering Intern - Software](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors) - St. Louis, MO _(Simplify)_
+- **Hubbell**: [Engineering Intern - AI Software](https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors) - Herndon, VA _(Simplify)_
+- **London Computer Systems**: [Software Development Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202089036254_22&requisitionId=9202089036254_22) - Cincinnati, OH _(Simplify)_
+- **Canadian National Railway**: [Software Engineering Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) - Canada _(Simplify)_
+- **Canadian National Railway**: [Onboard and Network Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors) - Canada _(Simplify)_
+- **Canadian National Railway**: [Software Engineering Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608952617/?ats=successfactors) - Canada _(Simplify)_
+- **Canadian National Railway**: [Software Engineer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) - Canada _(Simplify)_
+- **Canadian National Railway**: [Software Engineering Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) - Canada _(Simplify)_
+- **Lam Research**: [Computational Software Engineering Intern](https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors) - Waltham, MA _(Simplify)_
+- **Ruan**: [Application Development Intern](https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124) - Des Moines, IA _(Simplify)_
+- **Regeneron Pharmaceuticals**: [IT & Systems Intern - IOPS](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1) - Rensselaer, NY _(Simplify)_
+- **Interclypse**: [Junior Full Stack Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595767) - Annapolis Junction, MD _(Simplify)_
+- **Toyota**: [TFS Data & Technology Intern](https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324) - Plano, TX _(Simplify)_
+
 ## Dec 26, 05:35 AM ET
 
 - **MIT Lincoln Laboratory**: [Summer Research Program Intern - Air Traffic Control Systems, Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) - Lexington, MA _(Simplify)_
@@ -1482,21 +1500,3 @@
 
 ## Nov 27, 07:05 PM ET
 
-- **Intercept**: [Solutions Engineer Co-op](https://intercept.bamboohr.com/careers/49/) - Toronto, ON, Canada _(Simplify)_
-
-## Nov 27, 06:45 PM ET
-
-- **IBM**: [Software Developer Intern (IBM Enterprise AI & Infrastructure) - Poughkeepsie - 2027](https://careers.ibm.com/careers/JobDetail?jobId=146392) - POUGHKEEPSIE, US _(careers page)_
-
-## Nov 27, 06:35 PM ET
-
-- **Apple**: [Software Engineer Interview Intern - Apple Services](https://jobs.apple.com/en-us/details/200696753) - London, UK _(Simplify)_
-
-## Nov 26, 09:35 PM ET
-
-- **Atoms**: [Software Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) - Seattle, WA / SF / LA / NYC / Mountain View, CA _(Simplify)_
-- **PQShield**: [Software Engineer Intern](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) - Oxford, UK _(Simplify)_
-- **ICONIQ Capital**: [Engineering Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060) - SF _(Simplify)_
-- **ICONIQ Capital**: [AI Engineer Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455) - NYC _(Simplify)_
-
-## Nov 25, 11:05 PM ET
