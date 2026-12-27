@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 26, 07:05 PM ET
+
+- **Cuyahoga Community College**: [Computer Science Intern](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) - Parma, OH _(Simplify)_
+- **ACS Technologies**: [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) - Florence, SC / South Carolina / Greenville, SC _(Simplify)_
+
 ## Dec 26, 06:35 PM ET
 
 - **Advanced Assembly Products**: [AI & Automation Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) - Van Buren Twp, MI _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Hewlett Packard Enterprise**: [AI Engineering Technical Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California/AI-Engineering-Technical-Intern_1218702) - Sunnyvale, CA _(Simplify)_
 - **Copart**: [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1) - Dallas, TX _(Simplify)_
 - **Copart**: [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593) - Dallas, TX _(Simplify)_
-- **Unum Group**: [IT Intern](http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795) - Chattanooga, TN / Columbia, SC / Portland, ME _(Simplify)_
-- **Nelnet**: [IT Software Engineer Intern](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---IT-Software-Engineer--Summer-2027-_R23352) - Lincoln, NE _(Simplify)_
-- **AVEVA**: [Software Developer Intern](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082) - Cambridge, UK _(Simplify)_
-- **AVEVA**: [Software Developer Intern](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084) - Cambridge, UK _(Simplify)_
-- **PTC**: [Performance Engineer Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929) - Boston, MA _(Simplify)_
