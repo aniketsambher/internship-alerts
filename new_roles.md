@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 27, 06:05 AM ET
+
+- **American Industrial Transport**: [Software Development & Quality Assurance Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) - St Charles, MO _(Simplify)_
+- **CLEAR**: [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848) - NYC _(Simplify)_
+
 ## Dec 26, 10:05 PM ET
 
 - **Spotlight**: [Software Development Intern](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor) - Kansas City, MO _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **ZOLL Medical**: [Software Engineer Intern](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923) - Chelmsford, MA _(Simplify)_
 - **GlobalFoundries**: [AI-Enabled PDK Development Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-PDK-Development-Intern--Summer-2027-_JR-2604440) - Malta, NY _(Simplify)_
 - **GlobalFoundries**: [Fab Systems Setup & Routing Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) - Essex Junction, VT _(Simplify)_
-- **PTC**: [Full-Stack Engineer Intern - Cloud Data Management - CAD](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015) - Boston, MA _(Simplify)_
-- **Elevance Health**: [Innovation Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Innovation-Intern--Summer-2027_JR210979) - Indianapolis, IN _(Simplify)_
-- **Cadence Design Systems**: [Software Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170) - Edinburgh, UK _(Simplify)_
-- **Cadence Design Systems**: [Software Engineer Intern - Circuit Simulation infrastructure](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) - San Jose, CA _(Simplify)_
-- **Cadence Design Systems**: [Software Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1) - Edinburgh, UK _(Simplify)_
