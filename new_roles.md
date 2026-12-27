@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 26, 10:05 PM ET
+
+- **Spotlight**: [Software Development Intern](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor) - Kansas City, MO _(Simplify)_
+
 ## Dec 26, 07:05 PM ET
 
 - **Cuyahoga Community College**: [Computer Science Intern](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) - Parma, OH _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Cadence Design Systems**: [Software Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170) - Edinburgh, UK _(Simplify)_
 - **Cadence Design Systems**: [Software Engineer Intern - Circuit Simulation infrastructure](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) - San Jose, CA _(Simplify)_
 - **Cadence Design Systems**: [Software Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1) - Edinburgh, UK _(Simplify)_
-- **Leidos**: [Software Developer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1) - Fort Belvoir, VA _(Simplify)_
-- **Hewlett Packard Enterprise**: [AI Engineering Technical Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California/AI-Engineering-Technical-Intern_1218702) - Sunnyvale, CA _(Simplify)_
-- **Copart**: [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1) - Dallas, TX _(Simplify)_
-- **Copart**: [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593) - Dallas, TX _(Simplify)_
