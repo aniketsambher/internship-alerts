@@ -1,5 +1,16 @@
 # New internships, newest first
 
+## Dec 28, 05:35 AM ET
+
+- **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-2) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-2) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Junior Mainframe Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Junior Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2) - Toronto, ON, Canada _(Simplify)_
+- **Bank of Montreal**: [Junior Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2) - Toronto, ON, Canada _(Simplify)_
+- **Trellix**: [Undergraduate Intern - Technical](https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/England-Aylesbury/Undergraduate-Intern---Technical_JR0038191) - Aylesbury, UK _(Simplify)_
+- **Trellix**: [Undergraduate Intern - Technical](https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/England-Aylesbury/Undergraduate-Intern---Technical_JR0038190) - Aylesbury, UK _(Simplify)_
+
 ## Dec 27, 07:35 PM ET
 
 - **Milwaukee Bucks**: [Digital Platforms Developer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) - Milwaukee, WI _(Simplify)_
@@ -1489,14 +1500,3 @@
 - **PayPal**: [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
 
 ## Nov 27, 10:05 PM ET
-
-- **Draper**: [Simulation Engineer Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) - Cambridge, MA _(Simplify)_
-
-## Nov 27, 09:35 PM ET
-
-- **Revvity**: [Software Engineer Intern - In Vivo Imaging](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) - Morrisville, NC _(Simplify)_
-- **Samsung**: [Software Development Engineer Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018) - Mountain View, CA _(Simplify)_
-- **Samsung**: [5G vRAN Automation Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025) - Plano, TX _(Simplify)_
-
-## Nov 27, 09:05 PM ET
-
