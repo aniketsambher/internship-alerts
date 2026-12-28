@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 28, 06:35 PM ET
+
+- **Boston Children's Hospital**: [Software Engineer Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762) - Boston, MA _(Simplify)_
+- **Boston Children's Hospital**: [Innovation Intern - COACH College Program](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) - Boston, MA _(Simplify)_
+- **Codal**: [Full Stack Software Engineer Intern](http://codal.jobs/?gh_jid=5520773008) - Chicago, IL _(Simplify)_
+
 ## Dec 28, 03:35 PM ET
 
 - **Murata Americas**: [Test Engineering Software Development Intern](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) - Nashua, NH _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **Ralliant**: [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) - Beaverton, OR _(Simplify)_
 - **Ralliant**: [Software Platform Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) - Beaverton, OR _(Simplify)_
 - **Amazon**: [Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) - San Jose, CA / San José Province, San José, Costa Rica _(Simplify)_
-- **Keysight Technologies**: [Signal Monitoring & Signal Intelligence Intern](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) - Santa Rosa, CA _(Simplify)_
-- **KPMG**: [AI Builder Intern/Co-op](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) - Montreal, QC, Canada / Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada _(Simplify)_
-- **Intuitive Surgical**: [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059) - Sunnyvale, CA _(Simplify)_
-- **CareSource**: [Software Engineer Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) - Remote in USA _(Simplify)_
-- **Mariner Finance**: [.NET Developer Intern](https://careers-marinerfinance.icims.com/jobs/2644/job?mobile=true&needsRedirect=false) - Nottingham, MD _(Simplify)_
-- **Dairyland Power Cooperative**: [Software Engineer Intern](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) - La Crosse, WI _(Simplify)_
