@@ -1,5 +1,14 @@
 # New internships, newest first
 
+## Dec 28, 03:35 PM ET
+
+- **Murata Americas**: [Test Engineering Software Development Intern](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) - Nashua, NH _(Simplify)_
+- **Murata Americas**: [Test Engineering Software Development Intern](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors) - Nashua, NH _(Simplify)_
+- **Our National Conversation**: [Software Development Intern](https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440) - LA _(Simplify)_
+- **Beli**: [Software Engineer Intern](https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true) - NYC _(Simplify)_
+- **Cypherpunk**: [Software Engineer Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true) - NYC _(Simplify)_
+- **Concept**: [Member of Technical Staff Intern](https://jobs.ashbyhq.com/concept/d1b12245-1be0-4665-a61c-0d43db8804a6/application?embed=true) - SF _(Simplify)_
+
 ## Dec 28, 03:05 PM ET
 
 - **Boehringer Ingelheim**: [IT Advanced Applications Co-op - AI](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) - Athens, GA _(Simplify)_
@@ -1491,12 +1500,3 @@
 - **CareSource**: [Software Engineer Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) - Remote in USA _(Simplify)_
 - **Mariner Finance**: [.NET Developer Intern](https://careers-marinerfinance.icims.com/jobs/2644/job?mobile=true&needsRedirect=false) - Nottingham, MD _(Simplify)_
 - **Dairyland Power Cooperative**: [Software Engineer Intern](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) - La Crosse, WI _(Simplify)_
-- **CIBC**: [Software Engineer Intern](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135-1) - Chicago, IL _(Simplify)_
-- **CIBC**: [Software Engineer Intern](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135) - Chicago, IL _(Simplify)_
-- **Nightwing Intelligence Solutions**: [Cyber Engineering Intern](https://nwis.wd12.myworkdayjobs.com/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293) - Greenville, SC _(Simplify)_
-- **Nightwing Intelligence Solutions**: [Cyber Engineer Intern](https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294) - Sterling, VA _(Simplify)_
-- **Barclays**: [Technology Analyst Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498) - Northampton, UK _(Simplify)_
-
-## Nov 30, 12:45 PM ET
-
-- **IBM**: [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=145992) - New York, US _(careers page)_
