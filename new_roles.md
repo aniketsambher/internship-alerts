@@ -1,5 +1,15 @@
 # New internships, newest first
 
+## Dec 28, 03:05 PM ET
+
+- **Boehringer Ingelheim**: [IT Advanced Applications Co-op - AI](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) - Athens, GA _(Simplify)_
+- **Miller Industries, LLC**: [Software Development Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f) - Fenton, MI _(Simplify)_
+- **Maximus**: [Software Engineer Intern - Digital Solutions](https://maximus.avature.net/careers/Job-Description/45786) - Princeton, NJ _(Simplify)_
+- **Trinzic**: [Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S)](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) - Remote in USA / Silver Spring, MD _(Simplify)_
+- **Trinzic**: [Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S)](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) - Remote in USA / Silver Spring, MD _(Simplify)_
+- **Trinzic**: [Software Application Developer Intern - GOES-R Series Satellites](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) - Remote in USA / Silver Spring, MD _(Simplify)_
+- **Trinzic**: [Software Application Developer Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) - Remote in USA / Silver Spring, MD _(Simplify)_
+
 ## Dec 28, 02:35 PM ET
 
 - **Brightstar Lottery**: [AI & Automation Analyst Intern](https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors) - Providence, RI _(Simplify)_
@@ -1490,13 +1500,3 @@
 ## Nov 30, 12:45 PM ET
 
 - **IBM**: [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=145992) - New York, US _(careers page)_
-
-## Nov 30, 11:05 AM ET
-
-- **RTX**: [Software Developer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) - Tewksbury, MA _(Simplify)_
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065) - Portsmouth, RI _(Simplify)_
-
-## Nov 30, 10:35 AM ET
-
-- **Rochester Regional Health**: [Web Applications Co-op](https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333) - Rochester, NY / Remote in USA _(Simplify)_
-
