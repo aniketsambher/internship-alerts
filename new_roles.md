@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 28, 06:35 AM ET
+
+- **Applied Technical Services**: [Agentic AI Developer Intern](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564) - Marietta, GA _(Simplify)_
+
 ## Dec 28, 05:35 AM ET
 
 - **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-2) - Toronto, ON, Canada _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 ## Nov 28, 09:35 PM ET
 
-- **PayPal**: [Mobile Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
-- **PayPal**: [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586) - Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ _(Simplify)_
-
-## Nov 27, 10:05 PM ET
