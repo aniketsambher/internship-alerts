@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 27, 07:35 PM ET
+
+- **Milwaukee Bucks**: [Digital Platforms Developer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) - Milwaukee, WI _(Simplify)_
+
 ## Dec 27, 07:05 PM ET
 
 - **RouteOne**: [Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) - Farmington Hills, MI _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 ## Nov 27, 09:05 PM ET
 
-- **The Home Depot**: [Product & Engineering Co-op](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Product---Engineering-Co-Op_Req199629) - Atlanta, GA _(Simplify)_
-- **Genentech**: [Clinical Pharmacology Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129678) - South SF _(Simplify)_
-- **Cadence Design Systems**: [Software Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57246) - Edinburgh, UK _(Simplify)_
-- **RTX**: [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983) - Fort Wayne, IN _(Simplify)_
