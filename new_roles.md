@@ -1,5 +1,15 @@
 # New internships, newest first
 
+## Dec 28, 02:35 PM ET
+
+- **Brightstar Lottery**: [AI & Automation Analyst Intern](https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors) - Providence, RI _(Simplify)_
+- **MTSI**: [Software Development Intern](https://mtsi-va.eightfold.ai/careers/job/1133916568075) - St. Louis, MO _(Simplify)_
+- **NorthPoint Development**: [Software Engineer Intern](https://northpoint.clearcompany.com/careers/jobs/e4308b39-9076-8167-8524-d03a47194905/apply) - Kansas City, MO _(Simplify)_
+- **Ingersoll Rand**: [AI SAP Center of Excellence Intern](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors) - Davidson, NC _(Simplify)_
+- **RWE**: [AI Engineer Intern](https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors) - Austin, TX / Chicago, IL _(Simplify)_
+- **CoxHealth**: [General Intern - IT Software Engineer](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) - Springfield, MO _(Simplify)_
+- **Genentech**: [Applied AI for In Vivo Scientific Workflows Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248) - South SF _(Simplify)_
+
 ## Dec 28, 07:05 AM ET
 
 - **Bank of Montreal**: [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1) - Toronto, ON, Canada _(Simplify)_
@@ -1489,14 +1499,4 @@
 ## Nov 30, 10:35 AM ET
 
 - **Rochester Regional Health**: [Web Applications Co-op](https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333) - Rochester, NY / Remote in USA _(Simplify)_
-
-## Nov 30, 03:05 AM ET
-
-- **Nucor**: [Software Engineer Intern](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors) - Rock Hill, SC _(Simplify)_
-
-## Nov 30, 02:35 AM ET
-
-- **Trimble**: [Software Engineer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214) - Lake Oswego, OR _(Simplify)_
-
-## Nov 29, 09:35 PM ET
 
