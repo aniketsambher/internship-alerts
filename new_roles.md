@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 29, 11:35 AM ET
+
+- **Co-operators**: [Systems Developer Intern - Digital Technology](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) - Guelph, ON, Canada _(Simplify)_
+
 ## Dec 29, 11:06 AM ET
 
 - **Woven**: [Software Engineer Intern - Tooling](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) - Ann Arbor, MI _(Simplify)_
@@ -1496,7 +1500,3 @@
 ## Dec 01, 06:35 AM ET
 
 - **Microsoft**: [UX Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557078228) - Redmond, WA _(Simplify)_
-
-## Dec 01, 06:05 AM ET
-
-- **Robinhood**: [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735) - Menlo Park, CA _(Simplify)_
