@@ -1,5 +1,12 @@
 # New internships, newest first
 
+## Dec 29, 06:35 PM ET
+
+- **Loop**: [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe) - NYC _(Simplify)_
+- **Loop**: [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706) - SF _(Simplify)_
+- **Loop**: [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) - Chicago, IL _(Simplify)_
+- **Copart**: [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) - Dallas, TX _(Simplify)_
+
 ## Dec 29, 03:35 PM ET
 
 - **Sharp Electronics**: [AI & Automation Intern](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) - Montvale, NJ _(Simplify)_
@@ -1493,10 +1500,3 @@
 
 - **University of Virginia**: [Undergraduate / Graduate Research Assistant Intern - VR/AR Developer](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) - Charlottesville, VA _(Simplify)_
 
-## Dec 01, 11:05 AM ET
-
-- **Tokio Marine North America Services**: [Information Technology Intern](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209) - Bala Cynwyd, PA _(Simplify)_
-- **QTS**: [Software Engineering & DevOps Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) - Ashburn, VA _(Simplify)_
-- **ASML**: [Software Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) - San Diego, CA _(Simplify)_
-
-## Dec 01, 10:35 AM ET
