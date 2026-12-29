@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 29, 11:06 AM ET
+
+- **Woven**: [Software Engineer Intern - Tooling](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) - Ann Arbor, MI _(Simplify)_
+- **Jack Henry**: [AI Platform Support Engineer Intern](https://jackhenry.avature.net/careers/JobDetail/17712) - Allen, TX / Springfield, MO _(Simplify)_
+
 ## Dec 29, 10:35 AM ET
 
 - **OMERS**: [Software Engineer Co-op](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) - Toronto, ON, Canada _(Simplify)_
@@ -1495,8 +1500,3 @@
 ## Dec 01, 06:05 AM ET
 
 - **Robinhood**: [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735) - Menlo Park, CA _(Simplify)_
-
-## Dec 01, 03:05 AM ET
-
-- **RaceTrac**: [Software Developer Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) - Atlanta, GA _(Simplify)_
-
