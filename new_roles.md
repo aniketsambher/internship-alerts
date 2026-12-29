@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 29, 03:35 PM ET
+
+- **Sharp Electronics**: [AI & Automation Intern](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) - Montvale, NJ _(Simplify)_
+
 ## Dec 29, 03:05 PM ET
 
 - **Forj Medical**: [Design Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) - St Paul, MN _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **ASML**: [Software Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) - San Diego, CA _(Simplify)_
 
 ## Dec 01, 10:35 AM ET
-
-- **West Bend Insurance**: [IT Intern - IT Software Engineer](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) - Madison, WI / West Bend, WI _(Simplify)_
-
-## Dec 01, 07:35 AM ET
