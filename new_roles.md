@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 29, 10:35 AM ET
+
+- **OMERS**: [Software Engineer Co-op](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) - Toronto, ON, Canada _(Simplify)_
+- **OMERS**: [Full-Stack Developer Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) - Toronto, ON, Canada _(Simplify)_
+
 ## Dec 28, 09:05 PM ET
 
 - **United States Steel**: [Software Engineer Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) - Pittsburgh, PA _(Simplify)_
@@ -1495,8 +1500,3 @@
 
 - **RaceTrac**: [Software Developer Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) - Atlanta, GA _(Simplify)_
 
-## Nov 30, 09:35 PM ET
-
-- **Uber Freight**: [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) - Chicago, IL _(Simplify)_
-
-## Nov 30, 07:35 PM ET
