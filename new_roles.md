@@ -1,5 +1,31 @@
 # New internships, newest first
 
+## Dec 28, 09:05 PM ET
+
+- **United States Steel**: [Software Engineer Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) - Pittsburgh, PA _(Simplify)_
+- **United States Steel**: [IT / Software Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) - Fairfield, AL _(Simplify)_
+- **Progress Rail**: [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) - La Grange, IL _(Simplify)_
+- **Progress Rail**: [Software Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) - Southlake, TX _(Simplify)_
+- **Progress Rail**: [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) - Southlake, TX _(Simplify)_
+- **Progress Rail**: [Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) - Southlake, TX _(Simplify)_
+- **BAE Systems**: [Technical 3 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180) - United States _(Simplify)_
+- **BAE Systems**: [Software Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042) - Manchester, NH / Nashua, NH / Hudson, NH / Merrimack, NH _(Simplify)_
+- **BAE Systems**: [Technical Intern 4](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) - Manchester, NH / Nashua, NH / Hudson, NH / Merrimack, NH _(Simplify)_
+- **BAE Systems**: [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) - Manchester, NH / Nashua, NH / Hudson, NH / Merrimack, NH _(Simplify)_
+- **BAE Systems**: [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764) - Fort Wayne, IN _(Simplify)_
+- **BAE Systems**: [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) - Durham, NC _(Simplify)_
+- **BAE Systems**: [Software Engineer 1 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347) - United States _(Simplify)_
+- **General Atomics**: [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) - Tyngsborough, MA _(Simplify)_
+- **General Atomics**: [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636) - United States _(Simplify)_
+- **General Atomics**: [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) - Charlottesville, VA _(Simplify)_
+- **Cologix**: [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) - Columbus, OH _(Simplify)_
+- **Paylocity**: [Implementation Software Engineer Intern](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49510) - Schaumburg, IL _(Simplify)_
+- **Paylocity**: [Implementation Software Engineer Intern](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634) - Pittsford, NY _(Simplify)_
+- **Paylocity**: [Machine Learning Engineer Intern](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853) - Rochester, NY _(Simplify)_
+- **iCIMS**: [Software Engineer Intern](https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq) - Holmdel, NJ _(Simplify)_
+- **Paylocity**: [Software Engineer Intern - AI Labs](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121) - Pittsford, NY _(Simplify)_
+- **SWBC**: [Software Engineer Intern](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482) - San Antonio, TX _(Simplify)_
+
 ## Dec 28, 06:35 PM ET
 
 - **Boston Children's Hospital**: [Software Engineer Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762) - Boston, MA _(Simplify)_
@@ -1474,29 +1500,3 @@
 - **Uber Freight**: [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) - Chicago, IL _(Simplify)_
 
 ## Nov 30, 07:35 PM ET
-
-- **Zynga**: [Technical Art Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004) - Toronto, ON, Canada _(Simplify)_
-- **Zynga**: [Software Engineering Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004) - Toronto, ON, Canada _(Simplify)_
-- **Zynga**: [Software Engineer Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004) - Toronto, ON, Canada _(Simplify)_
-
-## Nov 30, 07:05 PM ET
-
-- **Gusto**: [Software Engineer Intern](https://job-boards.greenhouse.io/gusto/jobs/8415853) - SF / NYC _(Simplify)_
-- **University Corporation for Atmospheric Research**: [EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) - Boulder, CO _(Simplify)_
-- **Netic**: [Software Engineer Intern](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true) - SF _(Simplify)_
-- **Trimble**: [Software Engineering Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965) - Portsmouth, NH _(Simplify)_
-- **Blacksmith**: [Software Engineer Intern](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374/application?embed=true) - NYC _(Simplify)_
-- **Jonas Software**: [Software Engineer Intern](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584) - Remote in USA _(Simplify)_
-- **Signet Jewelers**: [AWS Developer Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) - Dallas, TX _(Simplify)_
-- **Signet Jewelers**: [Developer Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) - Dallas, TX _(Simplify)_
-- **Stand Insurance**: [Applied Science Software Engineer Intern](https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true) - SF _(Simplify)_
-
-## Nov 30, 06:35 PM ET
-
-- **Honeywell**: [Software Engineer Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336) - Des Moines, IA _(Simplify)_
-- **BCM One**: [AI Automation Intern](https://bcmone.bamboohr.com/careers/628/) - Grand Rapids, MI / Alpharetta, GA / Blue Bell, PA / Herndon, VA _(Simplify)_
-- **Qualcomm**: [Embedded Software Engineering Intern - Interim Engineering Intern - Systems](https://qualcomm.eightfold.ai/careers/job/446722433802) - Markham, ON, Canada _(Simplify)_
-- **Paccar**: [Advanced Controls Automated Vehicle Diagnostics Intern 1](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors) - Mount Vernon, WA _(Simplify)_
-- **Ralliant**: [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) - Beaverton, OR _(Simplify)_
-- **Ralliant**: [Software Platform Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) - Beaverton, OR _(Simplify)_
-- **Amazon**: [Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) - San Jose, CA / San José Province, San José, Costa Rica _(Simplify)_
