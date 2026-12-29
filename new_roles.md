@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 29, 03:05 PM ET
+
+- **Forj Medical**: [Design Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) - St Paul, MN _(Simplify)_
+- **Forj Medical**: [Software Engineer Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) - Vadnais Heights, MN _(Simplify)_
+- **Lindy**: [Software Engineer Intern](https://careers.lindy.ai/jobs/656963-software-engineer-internship?ats=teamtailor) - SF _(Simplify)_
+
 ## Dec 29, 02:35 PM ET
 
 - **Altis**: [Software Engineering Intern](https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true) - NYC _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **West Bend Insurance**: [IT Intern - IT Software Engineer](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) - Madison, WI / West Bend, WI _(Simplify)_
 
 ## Dec 01, 07:35 AM ET
-
-- **Intel**: [Compiler Engineer Graduate Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520) - Folsom, CA _(Simplify)_
-
-## Dec 01, 07:05 AM ET
-
-- **Daycos**: [Software Engineer Intern](https://daycos.bamboohr.com/careers/32/) - Norfolk, NE _(Simplify)_
