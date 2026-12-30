@@ -1,5 +1,11 @@
 # New internships, newest first
 
+## Dec 30, 03:05 PM ET
+
+- **United Airlines**: [Digital Technology Intern](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602) - Houston, TX / Chicago, IL _(Simplify)_
+- **Terac**: [Engineering Intern](https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true) - SF _(Simplify)_
+- **Haemonetics**: [Software Development Intern - R&D](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) - Boston, MA _(Simplify)_
+
 ## Dec 30, 02:35 PM ET
 
 - **Rocket Lab Corporation**: [Information Systems Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) - Albuquerque, NM _(Simplify)_
@@ -1494,9 +1500,3 @@
 - **Direct Agents**: [AI Development Intern](https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern) - NYC _(Simplify)_
 - **Keysight Technologies**: [Software Engineer Intern](https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us) - Santa Rosa, CA _(Simplify)_
 - **Solidigm**: [Competitive Intelligence Undergraduate Intern](https://jobs.smartrecruiters.com/Solidigm/744000164654760) - Rancho Cordova, CA _(Simplify)_
-- **Formlabs**: [Business Systems Engineer Intern](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) - Somerville, MA _(Simplify)_
-- **Moloco**: [Software Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220100003) - Seattle, WA / Menlo Park, CA _(Simplify)_
-- **PricewaterhouseCoopers (PwC)**: [State and Local Tax Intern - Salt - Data Engineering](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) - Houston, TX / Washington, DC / Dallas, TX / Rosemont, IL / Chicago, IL / NYC _(Simplify)_
-- **Centene**: [Software Engineer Intern - Undergraduate](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1) - Missouri _(Simplify)_
-- **Proofpoint**: [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069) - Pittsburgh, PA _(Simplify)_
-- **By Light Professional IT Services**: [AI Intern](https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false) - Orlando, FL _(Simplify)_
