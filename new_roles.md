@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 30, 05:05 PM ET
+
+- **Mechanize**: [Software Engineering Intern](https://www.mechanize.work/apply/software-engineer/?role=intern) - SF _(Simplify)_
+
 ## Dec 30, 03:05 PM ET
 
 - **United Airlines**: [Digital Technology Intern](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602) - Houston, TX / Chicago, IL _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **RaceTrac**: [Retail Technologies Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) - Atlanta, GA _(Simplify)_
 
 ## Dec 01, 06:35 PM ET
-
-- **Direct Agents**: [AI Development Intern](https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern) - NYC _(Simplify)_
-- **Keysight Technologies**: [Software Engineer Intern](https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us) - Santa Rosa, CA _(Simplify)_
-- **Solidigm**: [Competitive Intelligence Undergraduate Intern](https://jobs.smartrecruiters.com/Solidigm/744000164654760) - Rancho Cordova, CA _(Simplify)_
