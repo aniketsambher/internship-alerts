@@ -1,5 +1,16 @@
 # New internships, newest first
 
+## Dec 30, 06:35 PM ET
+
+- **CAPITAL Services**: [Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28) - Sioux Falls, SD _(Simplify)_
+- **Kinetic Vision**: [Interactive Applications Development Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) - Cincinnati, OH _(Simplify)_
+- **Kinetic Vision**: [Web and Cloud Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1) - Cincinnati, OH _(Simplify)_
+- **Kinetic Vision**: [Engineering Applications Development Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1) - Cincinnati, OH _(Simplify)_
+- **MITRE**: [AI Solutions Architect Intern](https://careers.mitre.org/us/en/job/R117733) - McLean, VA / Bedford, MA / San Diego, CA _(Simplify)_
+- **Genmab**: [Clinical Biomarker Data Analytics Intern](https://careers.genmab.com/global/en/job/R19035) - Princeton, NJ _(Simplify)_
+- **Colorfuel**: [Software Developer Intern](https://colorfuel.bamboohr.com/careers/59/) - Minneapolis, MN _(Simplify)_
+- **UVA Health**: [Undergraduate / Graduate Research Assistant Intern - VR/AR Developer](https://careers.uvahealth.org/us/en/job/R0089451) - Charlottesville, VA _(Simplify)_
+
 ## Dec 30, 05:05 PM ET
 
 - **Mechanize**: [Software Engineering Intern](https://www.mechanize.work/apply/software-engineer/?role=intern) - SF _(Simplify)_
@@ -1489,14 +1500,3 @@
 
 ## Dec 01, 07:05 PM ET
 
-- **Ralliant**: [Software Architecture Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) - Beaverton, OR _(Simplify)_
-- **Vertiv**: [Software Engineering Placement Student Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865) - Londonderry, UK _(Simplify)_
-- **Tensordyne**: [System Software / Embedded Intern](https://job-boards.greenhouse.io/tensordyne/jobs/8967812002) - Sunnyvale, CA _(Simplify)_
-- **Engelhart**: [AI & Agentic Platform Intern](https://job-boards.greenhouse.io/engelhart/jobs/8429849) - London, UK _(Simplify)_
-- **Curtiss-Wright**: [Systems Engineer Intern](https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR14355) - Idaho Falls, ID _(Simplify)_
-- **Leidos**: [Aviation Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1) - Huntsville, AL _(Simplify)_
-- **S&P Global**: [Summer Intern - Index Design](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) - Dallas, TX _(Simplify)_
-- **Simons Foundation**: [Software Engineer Intern](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210) - NYC _(Simplify)_
-- **RaceTrac**: [Retail Technologies Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) - Atlanta, GA _(Simplify)_
-
-## Dec 01, 06:35 PM ET
