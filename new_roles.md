@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 30, 02:35 PM ET
+
+- **Rocket Lab Corporation**: [Information Systems Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) - Albuquerque, NM _(Simplify)_
+
 ## Dec 29, 07:05 PM ET
 
 - **Qualitest**: [Enablement/Center of Excellence Intern](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) - Remote in USA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Centene**: [Software Engineer Intern - Undergraduate](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1) - Missouri _(Simplify)_
 - **Proofpoint**: [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069) - Pittsburgh, PA _(Simplify)_
 - **By Light Professional IT Services**: [AI Intern](https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false) - Orlando, FL _(Simplify)_
-- **ASML**: [Virtual Training Simulation Engineering Intern - Virtual Training Development](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) - San Diego, CA _(Simplify)_
-- **Simpson Strong-Tie**: [Continuous Improvement Intern](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/West-Chicago-IL/Continuous-Improvement---Intern_R8054) - West Chicago, IL _(Simplify)_
-- **Live Oak Bank**: [Architecture/Engineering Intern](https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/Live_Oak/job/Wilmington-NC/Summer-2027-Intern--Architecture-Engineering_R-002630) - Wilmington, NC _(Simplify)_
-- **Enact Mortgage Insurance**: [Software Engineer Intern](https://gnw.wd1.myworkdayjobs.com/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367) - Raleigh, NC _(Simplify)_
