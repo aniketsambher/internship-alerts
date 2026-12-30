@@ -1,5 +1,10 @@
 # New internships, newest first
 
+## Dec 29, 07:05 PM ET
+
+- **Qualitest**: [Enablement/Center of Excellence Intern](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) - Remote in USA _(Simplify)_
+- **Qualitest**: [Enablement Intern - AI Center of Excellence](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) - Remote in USA _(Simplify)_
+
 ## Dec 29, 06:35 PM ET
 
 - **Loop**: [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe) - NYC _(Simplify)_
@@ -1495,8 +1500,3 @@
 - **Simpson Strong-Tie**: [Continuous Improvement Intern](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/West-Chicago-IL/Continuous-Improvement---Intern_R8054) - West Chicago, IL _(Simplify)_
 - **Live Oak Bank**: [Architecture/Engineering Intern](https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/Live_Oak/job/Wilmington-NC/Summer-2027-Intern--Architecture-Engineering_R-002630) - Wilmington, NC _(Simplify)_
 - **Enact Mortgage Insurance**: [Software Engineer Intern](https://gnw.wd1.myworkdayjobs.com/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367) - Raleigh, NC _(Simplify)_
-
-## Dec 01, 11:35 AM ET
-
-- **University of Virginia**: [Undergraduate / Graduate Research Assistant Intern - VR/AR Developer](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) - Charlottesville, VA _(Simplify)_
-
