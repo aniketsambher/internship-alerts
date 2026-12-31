@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 31, 11:35 AM ET
+
+- **UBS**: [AI & Automation Intern](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) - Birmingham, MI _(Simplify)_
+
 ## Dec 31, 05:05 AM ET
 
 - **National Laboratory of the Rockies**: [Graduate Intern - Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630) - Golden, CO _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **General Dynamics Mission Systems**: [Engineer Intern](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
 
 ## Dec 02, 10:35 AM ET
-
-- **First PREMIER Bank**: [Software Development Intern](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) - Sioux Falls, SD _(Simplify)_
-
-## Dec 02, 09:45 AM ET
