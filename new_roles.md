@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 30, 07:35 PM ET
+
+- **Midland Scientific**: [Agentic AI Developer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) - La Vista, NE _(Simplify)_
+
 ## Dec 30, 07:05 PM ET
 
 - **Qualitest**: [Software Development Intern](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) - Remote in USA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **IBM**: [Confluent Software Engineering Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=147693) - Multiple Cities _(careers page)_
 
 ## Dec 02, 05:05 AM ET
-
-- **Renishaw**: [Work Experience Intern](https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513) - New Mills, High Peak, UK / Miskin, Pontyclun, UK _(Simplify)_
-
-## Dec 02, 03:05 AM ET
