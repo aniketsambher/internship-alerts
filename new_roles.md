@@ -1,5 +1,21 @@
 # New internships, newest first
 
+## Dec 30, 07:05 PM ET
+
+- **Qualitest**: [Software Development Intern](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) - Remote in USA _(Simplify)_
+- **ROC**: [SDK Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1) - Denver, CO _(Simplify)_
+- **Sungrow**: [Service Innovation & Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) - Houston, TX _(Simplify)_
+- **Woven**: [Software Engineer Intern - Full Stack](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply) - Ann Arbor, MI _(Simplify)_
+- **Idaho National Laboratory**: [Gamma/Neutron Imaging Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) - Idaho Falls, ID _(Simplify)_
+- **Idaho National Laboratory**: [Automated Spectrum Test System Development Intern - Aspect](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) - Idaho Falls, ID _(Simplify)_
+- **ITI Engineering**: [Applied AI Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) - Winter Springs, FL _(Simplify)_
+- **Activision-Blizzard**: [Engine Programming Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420) - Montreal, QC, Canada _(Simplify)_
+- **Activision-Blizzard**: [Gameplay Programmer Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424) - Montreal, QC, Canada _(Simplify)_
+- **Activision-Blizzard**: [Software Engineering Co-op - Software Development](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404) - Vancouver, BC, Canada _(Simplify)_
+- **Activision-Blizzard**: [UI Programming Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423) - Québec City, QC, Canada _(Simplify)_
+- **Activision-Blizzard**: [Programming and Automation Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1) - Québec City, QC, Canada _(Simplify)_
+- **Activision-Blizzard**: [Summer Intern UI/UX Tech Design - UI/UX Tech Design](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) - Middleton, WI _(Simplify)_
+
 ## Dec 30, 06:35 PM ET
 
 - **CAPITAL Services**: [Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28) - Sioux Falls, SD _(Simplify)_
@@ -1484,19 +1500,3 @@
 - **Renishaw**: [Work Experience Intern](https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513) - New Mills, High Peak, UK / Miskin, Pontyclun, UK _(Simplify)_
 
 ## Dec 02, 03:05 AM ET
-
-- **NVIDIA**: [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) - Toronto, ON, Canada / Canada / Remote in Canada _(Simplify)_
-
-## Dec 01, 09:35 PM ET
-
-- **Intuitive Surgical**: [AI Solutions Engineer Intern - Global Operations](https://jobs.smartrecruiters.com/Intuitive/744000164668000) - Sunnyvale, CA _(Simplify)_
-- **Intuitive Surgical**: [Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668929) - Sunnyvale, CA _(Simplify)_
-- **Proofpoint**: [Software Engineer Intern - Agentic Security](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072) - Sunnyvale, CA _(Simplify)_
-- **ASML**: [Operational Efficiency Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) - San Diego, CA _(Simplify)_
-
-## Dec 01, 07:35 PM ET
-
-- **Genworth Financial**: [Software Engineer Intern](https://gnw.wd1.myworkdayjobs.com/GNW/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1) - Raleigh, NC _(Simplify)_
-
-## Dec 01, 07:05 PM ET
-
