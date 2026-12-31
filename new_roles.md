@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 31, 03:05 PM ET
+
+- **Synopsys**: [Technical-Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20525) - Sunnyvale, CA _(Simplify)_
+
 ## Dec 31, 11:35 AM ET
 
 - **UBS**: [AI & Automation Intern](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) - Birmingham, MI _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Northrop Grumman**: [Software Engineer Intern - Aeronautics Systems](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255) - Melbourne, FL _(Simplify)_
 
 ## Dec 02, 11:05 AM ET
-
-- **General Dynamics Mission Systems**: [Engineer Intern](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) - Scottsdale, AZ _(Simplify)_
-
-## Dec 02, 10:35 AM ET
