@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 31, 05:05 AM ET
+
+- **National Laboratory of the Rockies**: [Graduate Intern - Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630) - Golden, CO _(Simplify)_
+
 ## Dec 30, 07:35 PM ET
 
 - **Midland Scientific**: [Agentic AI Developer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) - La Vista, NE _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **First PREMIER Bank**: [Software Development Intern](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) - Sioux Falls, SD _(Simplify)_
 
 ## Dec 02, 09:45 AM ET
-
-- **IBM**: [Confluent Software Engineering Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=147693) - Multiple Cities _(careers page)_
-
-## Dec 02, 05:05 AM ET
