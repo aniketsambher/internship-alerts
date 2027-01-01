@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Dec 31, 07:35 PM ET
+
+- **Stuller**: [Design Technologist Intern](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) - Lafayette, LA _(Simplify)_
+
 ## Dec 31, 03:05 PM ET
 
 - **Synopsys**: [Technical-Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20525) - Sunnyvale, CA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Helcim**: [Software Intern](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) - Calgary, AB, Canada _(Simplify)_
 - **Texas Capital Bank**: [Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) - Richardson, TX _(Simplify)_
 - **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1) - Chandler, AZ _(Simplify)_
-- **M&T Bank**: [Technology Intern](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) - Buffalo, NY _(Simplify)_
-- **Northrop Grumman**: [Software Engineer Intern - Aeronautics Systems](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255) - Melbourne, FL _(Simplify)_
-
-## Dec 02, 11:05 AM ET
