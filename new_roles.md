@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Jan 01, 05:35 AM ET
+
+- **Adidas**: [AI & Automation Engineering Intern - Software Engineering](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) - Portland, OR _(Simplify)_
+
 ## Dec 31, 07:35 PM ET
 
 - **Stuller**: [Design Technologist Intern](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) - Lafayette, LA _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Synopsys**: [Computational Mechanics & Meshing Intern](https://synopsys.avature.net/careers/JobDetail/19909) - Sunnyvale, CA _(Simplify)_
 - **Synopsys**: [R&D Intern - Hav](https://synopsys.avature.net/careers/JobDetail/19943) - Sunnyvale, CA _(Simplify)_
 - **Eaton**: [Software Development Intern - Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687240602537) - Brossard, QC, Canada _(Simplify)_
-- **Tesla**: [CAE Engineer Intern - Drive Systems](https://www.tesla.com/careers/search/job/291767) - Palo Alto, CA _(Simplify)_
-- **Helcim**: [Software Intern](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) - Calgary, AB, Canada _(Simplify)_
-- **Texas Capital Bank**: [Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) - Richardson, TX _(Simplify)_
-- **Northrop Grumman**: [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1) - Chandler, AZ _(Simplify)_
