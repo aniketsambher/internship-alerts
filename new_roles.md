@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Jan 01, 06:35 AM ET
+
+- **Eutelsat**: [Technical Lead Intern](https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Technical-Lead-92130/1355513357/?ats=successfactors) - London, UK / Issy-les-Moulineaux, France / Turin, Metropolitan City of Turin, Italy _(Simplify)_
+
 ## Jan 01, 05:35 AM ET
 
 - **Adidas**: [AI & Automation Engineering Intern - Software Engineering](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) - Portland, OR _(Simplify)_
@@ -1496,7 +1500,3 @@
 - **Qualitest**: [AI & Data Center of Excellence Intern](https://careers.quality-ai.com/job/Santa-Clara-Intern-(AI-&-Data-CoE)-CA-95054/62051044/?ats=successfactors) - Santa Clara, CA _(Simplify)_
 
 ## Dec 02, 06:35 PM ET
-
-- **Synopsys**: [Computational Mechanics & Meshing Intern](https://synopsys.avature.net/careers/JobDetail/19909) - Sunnyvale, CA _(Simplify)_
-- **Synopsys**: [R&D Intern - Hav](https://synopsys.avature.net/careers/JobDetail/19943) - Sunnyvale, CA _(Simplify)_
-- **Eaton**: [Software Development Intern - Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687240602537) - Brossard, QC, Canada _(Simplify)_
