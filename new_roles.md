@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Jan 01, 07:05 PM ET
+
+- **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) - United States _(Simplify)_
+
 ## Jan 01, 03:35 PM ET
 
 - **Asbury Automotive Group**: [Software Development Intern](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) - Sandy Springs, GA _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **Podium**: [Software Engineer Intern](https://job-boards.greenhouse.io/podium81/jobs/8396524) - Lehi, UT _(Simplify)_
 - **SOTI**: [Software Developer Intern - Full-Stack Development](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) - Mississauga, ON, Canada _(Simplify)_
-- **Blackberry**: [Open Source Software Developer Co-op](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369) - Ottawa, ON, Canada _(Simplify)_
-- **T-Mobile**: [Software Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974) - Atlanta, GA _(Simplify)_
-- **T-Mobile**: [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981) - Overland Park, KS _(Simplify)_
-
