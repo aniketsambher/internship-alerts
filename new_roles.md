@@ -1,5 +1,9 @@
 # New internships, newest first
 
+## Jan 02, 07:06 AM ET
+
+- **WoodmenLife**: [Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048) - Omaha, NE _(Simplify)_
+
 ## Jan 01, 07:05 PM ET
 
 - **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) - United States _(Simplify)_
@@ -1496,7 +1500,3 @@
 
 - **GoFundMe**: [Software Engineer Intern](https://job-boards.greenhouse.io/gofundme/jobs/8380406) - SF _(Simplify)_
 
-## Dec 02, 07:35 PM ET
-
-- **Podium**: [Software Engineer Intern](https://job-boards.greenhouse.io/podium81/jobs/8396524) - Lehi, UT _(Simplify)_
-- **SOTI**: [Software Developer Intern - Full-Stack Development](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) - Mississauga, ON, Canada _(Simplify)_
